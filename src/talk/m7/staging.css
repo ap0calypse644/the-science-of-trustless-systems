@@ -1,0 +1,34 @@
+.m7-sheet h1 {
+  top: 51px;
+  left: 82px;
+  right: 82px;
+  text-align: center;
+  font: 400 72px/1.1 Kalam, var(--support);
+}
+
+.m7-sheet .art text { fill: #25262b; font: 600 36px var(--support); }
+.m7-sheet .art .handwritten { font: 400 52px Kalam, var(--support); }
+.m7-sheet .art .handwritten.closing-line { font-size: 80px; }
+.m7-sheet .art .dialogue { font: 400 39px var(--font); }
+.m7-sheet .art .small { font-size: 29px; }
+.m7-sheet .art .number { font-size: 53px; font-weight: 670; }
+.m7-sheet .art .record-mark { font-size: 49px; }
+.m7-sheet .art .cipher { fill: #584876; font-size: 35px; font-weight: 650; }
+.m7-sheet .art .left { text-anchor: start; }
+.m7-sheet .art .right { text-anchor: end; }
+.m7-sheet .art .public-text { fill: #275a75; }
+.m7-sheet .art .private-text { fill: #584876; }
+.m7-sheet .art .valid-text { fill: #376046; }
+.m7-sheet .art .muted { fill: #555f6c; }
+
+.m7-sheet .art .m7-ink { fill: none; stroke: #394451; stroke-width: 3.5px; }
+.m7-sheet .art .m7-flow { fill: none; stroke: #637689; stroke-width: 4.2px; }
+.m7-sheet .art .m7-rule { fill: none; stroke: #bcc6d0; stroke-width: 2.5px; }
+.m7-sheet .art .m7-boundary { fill: none; stroke: #8b779f; stroke-width: 2.7px; stroke-dasharray: 8 8; }
+.m7-sheet .art .m7-public { fill: #eaf3f8; stroke: #466989; stroke-width: 3.8px; }
+.m7-sheet .art .m7-private { fill: #f1eaf6; stroke: #795d90; stroke-width: 3.8px; }
+.m7-sheet .art .m7-valid { fill: #e7f1e9; stroke: #537e61; stroke-width: 3.8px; }
+.m7-sheet .art .m7-paper { fill: #fbf4e5; stroke: #73634f; stroke-width: 3.8px; }
+.m7-sheet .art .m7-glass { fill: #e7f2f8; fill-opacity: .76; stroke: #59819c; stroke-width: 4px; }
+.m7-sheet .art .m7-glass-seam { fill: none; stroke: #9ebecd; stroke-width: 2.5px; }
+.m7-sheet .art .m7-inactive { fill: #fff; stroke: #737c89; stroke-width: 3px; stroke-dasharray: 7 5; }

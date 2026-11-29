@@ -1,6 +1,6 @@
 # Project continuation - 30 November 2026
 
-> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Owner authorization in draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) locks the 25 M6g holds and authorizes production for slides 58–61. Production is in draft PR #46 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
+> **Active checkpoint (30 Nov 2026)** - The 61 production slides and print pages are approved and merged through [M6g PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46) at `30634affb58f091eb434c6ffa9c0d00ee5c641ae`. Issue #45 is closed. [Issue #47](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/47) authorizes M7 visual staging for the final two numbered slides, 62–63. Production requires separate authorization. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
 
 
 This is the canonical restart point for a new ChatGPT or local Codex session. Read [AGENTS.md](AGENTS.md), [README.md](README.md), [ROADMAP.md](ROADMAP.md), [DESIGN.md](DESIGN.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [STORYBOARD.md](STORYBOARD.md). This file records owner-approved creative decisions and supersedes conflicting older prototype visual ideas. It is a planning checkpoint, not permission to implement everything.
@@ -33,7 +33,8 @@ Owner approves creative direction, visual results and milestones. ChatGPT is the
 - The 26 approved M6e stills remain at `/talk/m6e/`. Production for slides 49–53 and their print pages merged in [PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. Issue #41 closed. The [M6e review guide](src/talk/m6e/REVIEW.md) records approved holds, playback timings and print layouts.
 
 - M6f archives the 10 approved holds for slides 54–57 at `/talk/m6f/`. The [M6f review guide](src/talk/m6f/REVIEW.md) links the holds and lists the playback timings and print compositions for merged PR #44. Issue #43 closed.
-- M6g visual staging at /talk/m6g/ covers slides 58–61 in 25 approved holds and ends on the six applications returning as distinct constraints. The [M6g review guide](src/talk/m6g/REVIEW.md) records the authored fixtures and review links. The four production and print additions await independent and owner review in draft PR #46. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
+- M6g visual staging at /talk/m6g/ covers slides 58–61 in 25 approved holds and ends on the six applications returning as distinct constraints. The [M6g review guide](src/talk/m6g/REVIEW.md) records the authored fixtures and review links. Production and print merged through PR #46 at `30634af`. Issue #45 closed. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
+- M7 review has seven stills at /talk/m7/. The [M7 review guide](src/talk/m7/REVIEW.md) links the unbranded transfer case study and the closing. Production awaits separate authorization.
 
 ## Visual rules (approved)
 
@@ -322,4 +323,4 @@ The [M5i integration report](docs/m5i-part-i-review.md) records the review of al
 
 ## Active restart - final creative checkpoint (30 Nov 2026)
 
-All 63 concepts are locked. Read [the final creative checkpoint](docs/final-creative-checkpoint.md) for 49-63; [the earlier checkpoint](docs/m6-creative-checkpoint.md) for 33-48. M6f is merged at `2a338e7`. The owner authorized production for the 25 locked M6g holds. Production for slides 58–61 and their print pages await independent and owner review in draft PR #46. No company name or logo in slide 62. Slide 63 exact approved closing in final checkpoint. AMA and references remain to be planned.
+All 63 concepts are locked. Read [the final creative checkpoint](docs/final-creative-checkpoint.md) for 49-63; [the earlier checkpoint](docs/m6-creative-checkpoint.md) for 33-48. M6g is merged at `30634af`. Issue #47 authorizes visual staging for 62–63. Slide 62 stays unbranded. The exact three-line closing on slide 63 ends the numbered lecture, followed by verbal AMA. AMA and references require separate planning and authorization.

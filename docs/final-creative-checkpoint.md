@@ -1,8 +1,8 @@
 # Final creative checkpoint - 30 November 2026
 
-> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Owner authorization in draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) locks the 25 M6g holds and authorizes production for slides 58–61. Production is in draft PR #46 for independent and owner review. The briefs below record the locked concepts.
+> **Active checkpoint (30 Nov 2026)** - The 61 production slides and print pages are approved and merged through [M6g PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46) at `30634affb58f091eb434c6ffa9c0d00ee5c641ae`. Issue #45 is closed. [Issue #47](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/47) authorizes M7 visual staging for the final two numbered slides, 62–63. Production requires separate authorization. The briefs below record the locked concepts.
 
-Owner approved all 63 lecture concepts. Slides 1-48 remain locked, implemented and merged at baseline 8a905ad604e95a09770ea2b87158b1c25a3cb906. Read [the earlier M6 checkpoint](m6-creative-checkpoint.md) for 33-48 and CONTINUATION.md for Part I. MPC ends at 48; deleted field-theory slide is not deferred. New slides 49-63 are concept-approved ONLY. No visual staging or production motion has been implemented. The owner requested this documentation checkpoint and a fresh chat before production.
+Owner approved all 63 lecture concepts. Slides 1-48 remain locked, implemented and merged at baseline 8a905ad604e95a09770ea2b87158b1c25a3cb906. Read [the earlier M6 checkpoint](m6-creative-checkpoint.md) for 33-48 and CONTINUATION.md for Part I. MPC ends at 48; deleted field-theory slide is not deferred. Slides 49–61 are implemented and merged. The final two concepts are approved for visual staging under issue #47.
 
 ## Common creative and engineering requirements
 Pure white #FFFFFF, M2 expressive minimalism D, original editable SVG/HTML/CSS, existing local fonts and palette. Alice/Bob/Charlie established designs; historical figures on 55-56 are intentional exceptions, original Renaissance-style stick figures. No demographic jokes, samosas or unnecessary company branding. Hyphens preferred. Keep slides sparse, projector-readable, with technically meaningful labels; caveats and sources in speaker notes except essential toy-model limits. Concept sketches in chat are references, not production assets. Do not embed chat widgets, live inputs, runtime cryptography, random live challenges or external dependencies. Precompute all examples, disclose authored simulations verbally and in notes. Presenter-paced playback/seek/reset, offline assets, print stills, existing diagnostic/staging routes, prior slides, Firefox primary and Chromium regression. All production scopes separately authorized; GitHub issues and draft PRs as briefs/reports, Codex local implementation, owner reviews stills before motion, owner reviews rendered motion and ChatGPT reviews actual source before merge. No copying huge logs to chat.
@@ -63,13 +63,21 @@ The owner removed the fourth hold and approved the remaining 25 staging holds ac
 ### 62 - Putting It All Together / Confidential Transfers (animated)
 Actual engineering case study, deliberately unbranded. Owner's exact sequence: 1 decentralize away from centralized currency/control (Ethereum example); 2 transparency problem, hide balances and transfer amounts using homomorphic encryption; 3 prove sufficient balance using ZKP; 4 compliance-related threshold-encrypted transactions can be audited under defined special circumstances by authorized cooperating parties using MPC. A: central institution -> decentralized Ethereum network; reduce dependence on central authority, not remove all trust. B: callback to glass-house ledger 32; sample public balances Alice 5000 Bob 3000 Charlie 8000 -> encrypted ledger; Alice pays Bob, symbolic encrypted debit/credit; ensure ciphertexts compatible with relevant keys/encoding, not assume arbitrary independent-key addition. C: Alice proves sufficient balance and other transaction constraints bound to encrypted values; network verifies proof, does not compare ciphertext ordering directly. D: threshold encrypted relevant transaction info, example 3-of-5 key-share holders (illustrative, not production configuration); under authorization policy threshold cooperates to decrypt selected record; no unilateral decryption, threshold can collude, policy enforcement separate from threshold cryptography. E: final four ideas list Blockchain (decentralized settlement), Homomorphic Encryption (confidential balances/computation), Zero-Knowledge Proofs (verifiable validity), MPC (threshold-controlled auditability). End exactly with Confidential Transfers / Four ideas. One system. Owner explicitly removed Fairblock name; no logo, company reveal or advertisement. Notes: additive HE suffices for described balance updates, not necessarily FHE; metadata not all hidden, authorization/issuer/threshold assumptions; no implementation specifics or claim particular audit guarantee/configuration absent verification. Print final four-layer composition.
 
-### 63 - Closing (static, owner chose option D)
-Pure white, large handwritten typography, centered, ample space, no characters or logos; gold short divider before final line. Exact text:
+### 63 - Closing (static, revised owner decision)
+
+Pure white, large centered handwritten typography and ample space. The owner
+removed the fourth line and the gold divider. The exact three lines are:
+
+```text
 Agree without a central authority.
 Compute without revealing.
 Verify without knowing.
-That's the power of cryptography.
-Keep caveats implicit from prior lecture; cryptography works alongside distributed systems assumptions. Print same. Then verbal AMA; AMA and references still require planning/approval, not additional approved numbered slide concepts.
+```
+
+Use this same composition for print. Keep the prior caveats in the speaker
+notes. Cryptography works alongside distributed systems assumptions. This
+is the final numbered slide. Continue with verbal AMA. AMA and reference
+planning require separate authorization. [Owner revision in issue #47](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/47)
 
 ## Production resume
-M6e (49–53) and M6f (54–57) have merged. M6g (58–61) production is in draft PR #46 and awaits independent and owner review. M7 covers 62–63 and separate AMA and reference planning. M8 covers integrated review, physical projector and dual-display rehearsal, and offline/PDF delivery. Follow the current repository instructions and keep the separate review gates for later scopes.
+M6 is merged through slide 61. M7 visual staging covers slides 62–63 and awaits owner review before production. AMA and reference planning remain separately gated. M8 covers integrated review, physical projector and dual-display rehearsal, and offline/PDF delivery. Follow the current repository instructions and keep the separate review gates for later scopes.
