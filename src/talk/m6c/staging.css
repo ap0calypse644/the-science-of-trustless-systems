@@ -1,0 +1,52 @@
+.talk-sheet.m6c-sheet.m6a-sheet h1 {
+  top: 51px;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 400 83px/1.08 Kalam, var(--support);
+  white-space: nowrap;
+}
+
+.m6c-sheet .art { --stroke: 4px; }
+.m6c-sheet .art .person-name { font: 400 39px var(--font); }
+.m6c-sheet .art .tech-label { font: 650 32px var(--support); }
+.m6c-sheet .art .story-label { font: 400 38px var(--font); }
+.m6c-sheet .art .display-label { font: 400 45px Kalam, var(--support); }
+.m6c-sheet .art .m6c-detail { font: 500 27px var(--support); fill: #49454a; }
+.m6c-sheet .art .code-text { font: 650 32px ui-monospace, monospace; }
+.m6c-sheet .art .message-text { font: 700 33px var(--support); letter-spacing: .025em; }
+.m6c-sheet .art .slip-text { font: 700 28px var(--support); letter-spacing: .025em; }
+.m6c-sheet .art .muted-line { stroke: #b8b3ad; stroke-width: 3.2px; }
+.m6c-sheet .art .flow-line { stroke: #576f84; stroke-width: 4.5px; }
+.m6c-sheet .art .key-route { stroke: #8b692b; stroke-width: 4px; stroke-dasharray: 10 9; }
+.m6c-sheet .art .desk-line { stroke: #796e61; stroke-width: 4px; }
+.m6c-sheet .art .shared-key { fill: #f9dfa0; stroke: #795719; }
+.m6c-sheet .art .private-key { fill: #cfe2d2; stroke: #355d46; }
+.m6c-sheet .art .key-shadow { fill: #f5ead3; stroke: none; }
+.m6c-sheet .art .lock-case { fill: #eadff1; stroke: #645272; }
+.m6c-sheet .art .lock-seam { stroke: #977bac; stroke-width: 3px; }
+.m6c-sheet .art .lock-shackle { stroke: #596168; stroke-width: 12px; }
+.m6c-sheet .art .lock-glint { stroke: #fff; stroke-width: 3px; }
+.m6c-sheet .art .keyhole { fill: #473852; stroke: none; }
+.m6c-sheet .art .device-case { fill: #dbe4eb; stroke: #425664; }
+.m6c-sheet .art .device-screen { stroke: #597085; stroke-width: 3px; }
+.m6c-sheet .art .device-base { fill: #afc4d1; stroke: #425664; }
+.m6c-sheet .art .device-detail { stroke: #597085; stroke-width: 3px; }
+.m6c-sheet .art .plain-fill { fill: #eef5f8; }
+.m6c-sheet .art .decoded-fill { fill: #eaf4e9; }
+.m6c-sheet .art .cipher-fill { fill: #f1eaf5; stroke: #826892; }
+.m6c-sheet .art .read-line { fill: #fff; stroke: #839e8a; stroke-width: 2.5px; }
+.m6c-sheet .art .missing { fill: #9a433b; }
+.m6c-sheet .art .vignette-paper { fill: #fffdf7; stroke: #bfae91; stroke-width: 2.5px; }
+.m6c-sheet .art .parcel-front { fill: #f2dbb9; stroke: #715939; }
+.m6c-sheet .art .parcel-side { fill: #d5b98e; stroke: #715939; }
+.m6c-sheet .art .parcel-inner { fill: #f9ebd3; stroke: #715939; }
+.m6c-sheet .art .parcel-edge { stroke: #8d714b; stroke-width: 3px; }
+.m6c-sheet .art .box-paper { fill: #fffaf0; stroke: #9d8151; stroke-width: 3px; }
+.m6c-sheet .art .landscape-line { stroke: #938874; stroke-width: 3.3px; }
+.m6c-sheet .art .landscape-detail { stroke: #b9ac97; stroke-width: 2.8px; }
+.m6c-sheet .art .building { fill: #ebf0f2; stroke: #9baeb4; stroke-width: 3px; }
+.m6c-sheet .art .chart-bar { fill: #74628e; stroke: none; }
+.m6c-sheet .art .chart-rule { stroke: #837991; stroke-width: 3px; }
+.m6c-sheet .art .signature { stroke: #476474; stroke-width: 3px; }
+.m6c-sheet .art .chart-glyph { font: 650 18px var(--support); }
+.m6c-sheet .art [data-era] .lettering { font: 650 19px var(--support); fill: #473b31; }
