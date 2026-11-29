@@ -5,7 +5,7 @@ import { arrow, boundary, chip, key, still, text } from './art';
 const dilemmaTitle = 'Can you calculate what you cannot see?';
 const dilemmaNotes = `Tell the audience this is a staged, fictional handoff. Alice has private numbers; Charlie is merely curious. The scribbles represent unreadable ciphertext. The ordinary calculator has no way to interpret these symbols as inputs to the desired calculation. Leave the question open at the freeze.`;
 
-function sheet(x: number, y: number, angle: number, encrypted: boolean): string {
+export function sheet(x: number, y: number, angle: number, encrypted: boolean): string {
   return `<g data-story-paper="${encrypted ? 'ciphertext' : 'private-numbers'}" transform="translate(${x} ${y}) rotate(${angle})">
     <path class="paper" d="M-70-82L42-84 72-53 69 82-68 86Z"/><path class="paper-rule" d="M42-84l1 32 29-1"/>
     ${text(0, -12, encrypted ? '◇ ⌁ ▪' : '18   27', encrypted ? 'cipher-code' : 'number')}
@@ -21,7 +21,7 @@ function calculator(x: number, y: number): string {
   </g>`;
 }
 
-function handoff(alice: CharacterOptions, charlie: CharacterOptions, props: string): string {
+export function handoff(alice: CharacterOptions, charlie: CharacterOptions, props: string): string {
   return `<path class="floor" d="M370 707Q800 700 1240 707"/>
     ${character('alice', { x: 505, y: 357, scale: 1.95, ...alice })}
     ${character('charlie', { x: 1100, y: 357, scale: 1.95, facing: 'left', ...charlie })}
@@ -54,7 +54,7 @@ const addNotes = `Disclose aloud that the marks, token IDs, dialogue and ciphert
 
 Assume matching keys and encoding, adequate plaintext range and correct evaluation. Charlie receives ciphertexts and keeps an encrypted result until he returns it. Only Alice retains the secret key. The last strip explains E(5), E(7) and the encrypted result to the audience. The ciphertexts do not carry the input or result as plaintext labels. The evaluated result decrypts to 12 and need not match the bits of a fresh encryption of 12. Source: https://www.cs.tau.ac.il/~fiat/crypt07/papers/Pai99pai.pdf`;
 
-function addBoard(alice: string, charlie: string, transfer = '', audience = ''): string {
+export function addBoard(alice: string, charlie: string, transfer = '', audience = ''): string {
   return `${boundary(196, 631)}
     <g data-party="alice">${text(392, 227, 'Alice · keyholder', 'section-label')}
       ${character('alice', { x: 239, y: 315, scale: 1.16, pose: 'point' })}

@@ -10,7 +10,7 @@ The 26 primary stills follow the proposed 5 + 6 + 6 + 4 + 5 sequence. Slide 49
 reserves the heading for the frozen dilemma. Slides 50 and 52 put symbolic
 meanings in labeled audience strips, while opaque token IDs identify evaluator
 data. Slide 53 uses a fictional internal plan and a synthetic review response.
-Owner review covers each composition and the proposed treatment of slide 53.
+The owner approved every staging composition at `7916499` and authorized scripted production on all five slides. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087)
 
 | Hold | Visual beat |
 | --- | --- |
@@ -41,15 +41,30 @@ Owner review covers each composition and the proposed treatment of slide 53.
 | [53D](http://127.0.0.1:4175/talk/m6e/#/53-encrypted-response) | The encrypted response returns to Alice. |
 | [53E](http://127.0.0.1:4175/talk/m6e/#/53-local-decryption) | Alice reads the result after local decryption. |
 
-## Proposed motion and print
+## Production motion and print
 
-| Slide | Motion for separate authorization | Proposed print composition |
+The [production deck](http://127.0.0.1:4175/talk/) and the [print view](http://127.0.0.1:4175/talk/?print) each contain 53 slides. Space plays to the next pause. J/K step between checkpoints, R resets, and S opens speaker notes. The opening poses at 0 s on slides 49, 51 and 53 lead into their first approved holds. Slides 50 and 52 start at their first approved holds.
+
+| Production slide | Approved holds at elapsed seconds | Print composition |
 | --- | --- | --- |
-| 49 | Move one sheet between the two characters, pull it back, change the marks and hand it over again. Hold Charlie’s reaction before bringing in the title. | Final frozen dilemma with both actors, encrypted sheet, calculator and question. |
-| 50 | Transform the two local number cards into ciphertext tokens, carry them across, combine them, and return the result along the reverse route. Reveal 12 only after local decryption, then show the audience annotation. | Complete flow with the two lanes, private inputs, ciphertext combination, reverse result arrow, local decryption and separate symbolic strip. |
-| 51 | Reveal the key rules, encrypt both inputs, then show multiplication, decryption and the plaintext check in order. Align the two rows under the correspondence arrows for the final hold. | Keys and exponentiation rules above the parallel products; keep the visible insecure-toy label. |
-| 52 | Rearrange the arithmetic expression into its tree. Preserve the topology while switching domains. Send the final ciphertext to the keyholder and add the larger gates after the result. | The encrypted tree with both intermediate tokens, the separate symbolic strip and the final local decryption. |
-| 53 | Review the five holds first. A scripted version could reuse directional paths and keep the key fixed through local encryption, evaluation, return and decryption. The owner can also approve the static progression. | Complete encrypted flow with both transfer directions, the client/server boundary, the local key, and the server computation and local decryption labels. |
+| [49 Can you calculate what you cannot see?](http://127.0.0.1:4175/talk/#/49-can-you-calculate) | 5 handoff · 13 pullback · 22 encrypted handoff · 31 calculator · 36 title | Frozen dilemma and question |
+| [50 Add first, decrypt later](http://127.0.0.1:4175/talk/#/50-add-first-decrypt-later) | 0 private inputs · 8 local encryption · 19 addition · 27 return · 35 decrypt · 41 audience recap | Private inputs, both encrypted transfers, addition, local decryption and audience annotation |
+| [51 How Is That Even Possible?](http://127.0.0.1:4175/talk/#/51-textbook-rsa) | 7 keys and rules · 16 encrypt · 24 multiply · 31 decrypt · 42 correspondence · 51 parallel rows | Keys, exponentiation rules, parallel products and visible toy caveat |
+| [52 What If We Could Do Both?](http://127.0.0.1:4175/talk/#/52-fully-homomorphic-encryption) | 0 recap · 10 plaintext tree · 25 encrypted tree · 38 expanded circuit | Encrypted tree, audience mapping and final decryption |
+| [53 FHE in the Real World](http://127.0.0.1:4175/talk/#/53-fhe-in-the-real-world) | 8 readable exposure · 17 local encryption · 27 evaluation · 36 encrypted response · 46 local decryption | Full encrypted workflow, both directions and local key custody |
+
+Between holds, slide 49 turns the sheet on Alice’s side and raises the
+calculator before revealing the title. Slide 50 keeps the key at one position
+and sends only ciphertext across the boundary. Slide 51 reveals whole terms
+in the formulas and aligns the two products under the encryption arrows.
+Slide 52 aligns the same gates before and after the switch to ciphertexts,
+then transfers only the final result to the keyholder. Slide 53 clears the
+ordinary example before starting the alternative. The secret key stays fixed
+through evaluation and response delivery. After local decryption it moves
+within Alice’s lane to the position in the approved final still.
+
+Production awaits owner visual and motion review and independent source review.
+[Draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42)
 
 ## Technical notes and provenance
 
@@ -88,5 +103,4 @@ SVG. Kalam and Patrick Hand are bundled locally with their existing notices.
 [Final creative checkpoint](../../../docs/final-creative-checkpoint.md) ·
 [Font notices](../../review/fonts/)
 
-Run `npm test -- tests/m6e-staging.spec.ts` for the scoped Firefox and Chromium
-suite. The draft PR records capture paths, regression results and limitations.
+Run `npm test -- tests/m6e-staging.spec.ts tests/m6e-production.spec.ts` for the scoped Firefox and Chromium suite. The draft PR records capture paths, regression results and limitations.

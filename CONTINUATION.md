@@ -1,6 +1,6 @@
 # Project continuation - 30 November 2026
 
-> **Active checkpoint (30 Nov 2026)** - All 63 lecture slide concepts are approved. Slides 1-48 and their print pages remain implemented, approved and merged at baseline `8a905ad`. Slides 49-63 are concept-approved only; see [final creative checkpoint](docs/final-creative-checkpoint.md) for their locked briefs. MPC ends at 48; deleted field-theory slide must not return. Resume M6e visual staging (49-53) on owner authorization, then separately gated M6f (54-57), M6g (58-61), M7 (62-63 and AMA/references), M8 rehearsal/delivery. No new slides implemented yet. Older provisional numbering and status below are historical where conflicting.
+> **Active checkpoint (30 Nov 2026)** - All 63 slide concepts are approved. Slides 1–48 and their print pages are merged. The owner approved the 26 M6e stills at `7916499` and authorized production for slides 49–53 in [draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087). M6e production is pending owner motion review and independent source review. The [final creative checkpoint](docs/final-creative-checkpoint.md) records the briefs for slides 49–63. Subsequent batches require separate authorization.
 
 
 This is the canonical restart point for a new ChatGPT or local Codex session. Read [AGENTS.md](AGENTS.md), [README.md](README.md), [ROADMAP.md](ROADMAP.md), [DESIGN.md](DESIGN.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [STORYBOARD.md](STORYBOARD.md). This file records owner-approved creative decisions and supersedes conflicting older prototype visual ideas. It is a planning checkpoint, not permission to implement everything.
@@ -29,6 +29,8 @@ Owner approves creative direction, visual results and milestones. ChatGPT is the
 - M6c production and the speaker-preview synchronization fix merged in PR #37 at `16f1bb1`. Issue #36 closed. The nine approved [M6c review stills](src/talk/m6c/REVIEW.md) remain at `/talk/m6c/`.
 
 - The owner approved the 17 retained M6d stills for slides 45–48 at `/talk/m6d/`. The [review guide](src/talk/m6d/REVIEW.md) includes the exact graph sequence, playback timings and print compositions. M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed.
+
+- The 26 approved M6e stills remain at `/talk/m6e/`. Slides 49–53 add presenter-paced production and five print sheets in draft PR #42. The [M6e review guide](src/talk/m6e/REVIEW.md) records the exact approved holds, playback timings and print layouts. Owner motion review and independent source review are pending.
 
 ## Visual rules (approved)
 

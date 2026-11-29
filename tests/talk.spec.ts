@@ -16,8 +16,10 @@ const ids = [
   '37-better-secret', '38-patterns-never-lie', '39-frequency-analysis', '40-changing-cipher', '41-enigma-machine',
   '42-key-distribution', '43-two-keys', '44-caesar-to-cyberspace',
   '45-salary-problem', '46-splitting-a-secret', '47-secret-sharing', '48-points-determine-curve',
+  '49-can-you-calculate', '50-add-first-decrypt-later', '51-textbook-rsa',
+  '52-fully-homomorphic-encryption', '53-fhe-in-the-real-world',
 ];
-const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem']);
+const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem', '49-can-you-calculate']);
 
 async function openTalk(page: Page): Promise<void> {
   await page.goto('/talk/');

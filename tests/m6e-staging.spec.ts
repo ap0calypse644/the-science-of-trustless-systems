@@ -24,7 +24,7 @@ async function offline(context: BrowserContext, baseURL: string): Promise<string
     void socket.close();
   });
   context.on('weberror', (error) => failures.push(error.error().message));
-  context.on('requestfailed', (request) => failures.push(request.url()));
+  context.on('requestfailed', (request) => failures.push(`${request.url()} (${request.failure()?.errorText})`));
   context.on('response', (response) => { if (response.status() >= 400) failures.push(response.url()); });
   return failures;
 }
@@ -216,41 +216,54 @@ test('the AI example isolates readable content and key custody across both direc
 
 test('speaker preview follows direct staging navigation and all prior deck entries load offline', async ({ page, context, baseURL }) => {
   const failures = await offline(context, baseURL!);
+  const loadedFonts = async (element: Element) => {
+    element.getBoundingClientRect();
+    await element.ownerDocument.fonts.ready;
+  };
   await page.goto(`${route}#/52-encrypted-tree`);
   await expect(page.locator('.reveal.ready section.present')).toHaveAttribute('id', '52-encrypted-tree');
+  await page.locator('section.present .talk-sheet').evaluate(loadedFonts);
   const popup = page.waitForEvent('popup');
   await page.keyboard.press('s');
   const speaker = await popup;
   const preview = speaker.frameLocator('#current-slide iframe');
   await expect(preview.locator('section.present')).toHaveAttribute('id', '52-encrypted-tree');
   await expect(speaker.getByText(/Fully homomorphic encryption supports evaluation/)).toBeVisible();
+  await preview.locator('section.present .talk-sheet').evaluate(loadedFonts);
   await page.bringToFront();
   await page.keyboard.press('ArrowRight');
   await expect(preview.locator('section.present')).toHaveAttribute('id', '52-fully-homomorphic');
+  await preview.locator('section.present .talk-sheet').evaluate(loadedFonts);
   await page.keyboard.press('ArrowRight');
   await expect(preview.locator('section.present')).toHaveAttribute('id', '53-normal-exposure');
   await expect(speaker.getByText(/CryptoNets is a primary research example/)).toBeVisible();
+  await preview.locator('section.present .talk-sheet').evaluate(loadedFonts);
   await speaker.close();
 
   await page.goto('/talk/#/48-points-determine-curve');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(48);
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(53);
   await expect(page.locator('section.present')).toHaveAttribute('id', '48-points-determine-curve');
   await page.keyboard.press('k');
   await expect(page.locator('.playback-state')).toContainText('One bold cubic');
   await page.keyboard.press('r');
   await expect(page.locator('.playback-state')).toContainText('0.00 /');
+  await page.locator('section.present .talk-sheet:visible').evaluate(loadedFonts);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(48);
-  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '48-points-determine-curve');
-  await expect(page.locator('.m6e-sheet')).toHaveCount(0);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(53);
+  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '53-fhe-in-the-real-world');
+  await expect(page.locator('.m6e-sheet')).toHaveCount(5);
+  await page.locator('.print-deck').evaluate(loadedFonts);
   for (const path of ['/', '/review/', '/library/', '/engine/']) {
     const response = await page.goto(path);
     expect(response?.ok(), path).toBe(true);
     await expect(page.locator('main'), path).toBeVisible();
+    await page.locator('main').evaluate(loadedFonts);
   }
   for (const archive of ['staging', 'm5a', 'm5b', 'm5c', 'm5d', 'm5e', 'm5f', 'm5g', 'm5h', 'm6a', 'm6b', 'm6c', 'm6d']) {
     await page.goto(`/talk/${archive}/`);
-    await expect(page.locator('.reveal.ready section.present .talk-sheet'), archive).toBeVisible();
+    const artwork = page.locator('.reveal.ready section.present .talk-sheet');
+    await expect(artwork, archive).toBeVisible();
+    await artwork.evaluate(loadedFonts);
   }
   expect(failures).toEqual([]);
 });

@@ -11,7 +11,7 @@ Supported models and encodings, arithmetic approximations, depth and evaluation 
 
 type Document = 'plain' | 'cipher-input' | 'cipher-response' | 'answer';
 
-function documentCard(x: number, y: number, kind: Document): string {
+export function documentCard(x: number, y: number, kind: Document): string {
   const encrypted = kind === 'cipher-input' || kind === 'cipher-response';
   const content = kind === 'plain' ? ['Draft plan', 'Internal use'] : kind === 'answer' ? ['Review topics', 'Budget · timeline'] :
     kind === 'cipher-input' ? ['◇ ▪ ⌁', '▧ ⋮ ⊙'] : ['⊙ ◇ ▧', '▪ ⌁ ⋮'];
@@ -22,7 +22,7 @@ function documentCard(x: number, y: number, kind: Document): string {
   </g>`;
 }
 
-function lane(alice: string, charlie: string, handoff: string, takeaway?: string, ordinary = false): string {
+export function lane(alice: string, charlie: string, handoff: string, takeaway?: string, ordinary = false): string {
   return `${boundary(188, 710)}
     <g data-service-party="alice">
       ${text(339, 229, 'Alice · client', 'section-label')}

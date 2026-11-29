@@ -3,7 +3,7 @@ import { arrow, still, text } from './art';
 const title = 'How Is That Even Possible?';
 const caveat = text(800, 835, 'Textbook RSA · insecure toy example', 'section-label visible-risk');
 
-const rsa = {
+export const rsa = {
   n: 33,
   e: 3,
   d: 7,
@@ -36,6 +36,8 @@ const privateKey = `<g data-rsa-key="private">
   ${formula(1145, 560, `D(c) = ${power('c', rsa.d)} mod ${rsa.n}`, 'decrypt', 'math-compact')}
 </g>`;
 
+export const rsaKeyRules = publicKey + privateKey;
+
 const encryptions = rsa.messages.map((message, i) => `<g data-rsa-message="${message}" data-rsa-ciphertext="${rsa.ciphertexts[i]}">
   ${formula(800, 413 + 160 * i, `E(${message}) = ${power(message, rsa.e)} mod ${rsa.n} = ${rsa.ciphertexts[i]}`, 'encrypt-output')}
 </g>`).join('');
@@ -43,7 +45,7 @@ const product = `${rsa.ciphertexts.join(' × ')} = ${rsa.combined}`;
 
 export const rsaStills = [
   still('51-textbook-rsa-keys', title, 'The public and private keys and the textbook RSA encryption and decryption rules.',
-    text(800, 215, `Modulus n = ${rsa.n}`, 'section-label') + publicKey + privateKey + caveat, notes),
+    text(800, 215, `Modulus n = ${rsa.n}`, 'section-label') + rsaKeyRules + caveat, notes),
   still('51-encrypt-2-and-4', title, 'Textbook RSA encrypts 2 to 8 and 4 to 31 under the public key.',
     text(800, 271, 'Encrypt with the public key', 'handwritten') + encryptions + caveat, notes),
   still('51-multiply-ciphertexts', title, 'Multiplying the ciphertexts 8 and 31 modulo 33 gives the ciphertext 17.',

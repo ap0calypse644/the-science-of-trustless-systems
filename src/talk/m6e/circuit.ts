@@ -9,7 +9,7 @@ type Node = { readonly id: string; readonly x: number; readonly y: number; reado
 type Input = Node & { readonly token: string };
 type Gate = Node & { readonly op: '+' | '×'; readonly in: readonly [string, string]; readonly token: string };
 
-const circuitInputs: readonly Input[] = [
+export const circuitInputs: readonly Input[] = [
   { id: 'a', x: 305, y: 352, value: 3, token: 'c₁' },
   { id: 'b', x: 603, y: 352, value: 4, token: 'c₂' },
   { id: 'c', x: 997, y: 352, value: 5, token: 'c₃' },
@@ -28,7 +28,7 @@ function gate(x: number, y: number, op: '+' | '×', encrypted = false): string {
     ${text(x, y + 12, encrypted ? (op === '+' ? '⊕' : '⊗') : op, 'number')}`;
 }
 
-function tree(encrypted: boolean): string {
+export function tree(encrypted: boolean): string {
   const kind = encrypted ? 'cipher' : 'plain';
   const edges = circuitGates.flatMap((target) => target.in.map((id, i) => {
     const source = nodes.find((node) => node.id === id)!;
