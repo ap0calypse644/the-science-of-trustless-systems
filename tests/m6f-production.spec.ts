@@ -115,13 +115,16 @@ test('the duel seals a private method before checking the first result and accel
   await expect(lock).toHaveCSS('opacity', '1');
   await expect(root.locator('[data-duel-example], [data-expanded-formula]')).toHaveCount(0);
   await seek(page, 27);
+  await expect(root).not.toContainText('Illustrative modern equation');
   const lines = root.locator('[data-duel-example] > text');
   await expect(lines.first()).toHaveText('x³ + 2x = 12');
   await expect(lines.last()).toHaveCSS('opacity', '0');
   await seek(page, 32);
+  await expect(root).not.toContainText('Illustrative modern equation');
   await expect(lines).toHaveText(['x³ + 2x = 12', 'Try x = 2', '2³ + 2(2) = 12']);
   await expect(lines.last()).toHaveCSS('opacity', '1');
   await seek(page, 35.3);
+  await expect(root).not.toContainText('Illustrative modern equation');
   const rows = root.locator('[data-duel-example]');
   await expect(rows.nth(0)).toHaveCSS('opacity', '1');
   await expect(rows.nth(1)).not.toHaveCSS('opacity', '0');
@@ -131,8 +134,9 @@ test('the duel seals a private method before checking the first result and accel
   await expect(root.locator('[data-duel-tally] > .claim')).toHaveText(/^(?:[1-9]|[12][0-9])\/30$/);
   await seek(page, 42);
   await expect(root.locator('[data-duel-tally]')).toContainText('30/30 Tartaglia’s reported tally');
-  await expect(root.locator('svg > .small')).toContainText('Illustrative modern equations');
+  await expect(root).not.toContainText('Illustrative modern equation');
   await seek(page, 46.2);
+  await expect(root).not.toContainText('Illustrative modern equation');
   await expect(root.locator('[data-from-frame]')).toHaveCSS('opacity', '0');
   await expect(root.locator('[data-to-frame] > .handwritten').first()).toHaveCSS('opacity', '0');
   await seek(page, 52);
@@ -141,6 +145,7 @@ test('the duel seals a private method before checking the first result and accel
   ]);
   await expect(root.locator('[data-locked-formula]')).toHaveCount(1);
   await expect(current(page).locator('.notes')).toContainText('not a formal zero-knowledge proof');
+  await expect(current(page).locator('.notes')).toContainText('They are not transcriptions of the historical contest questions.');
 });
 
 test('absolute-time seeks are repeatable across forward, backward and rapid visits', async ({ page }) => {
@@ -245,7 +250,7 @@ test('keyboard playback, speaker preview and complete print pages work with off-
   await expect(page.locator('.m6f-sheet')).toHaveCount(4);
   const duel = page.locator(section(ids[1]));
   await expect(duel.locator('[data-print-challenge] [data-problem-stack="30"]')).toBeVisible();
-  await expect(duel.locator('[data-print-verification]')).toContainText('Illustrative modern equation');
+  await expect(duel).not.toContainText('Illustrative modern equation');
   await expect(duel.locator('[data-print-verification]')).toContainText('2³ + 2(2) = 12');
   await expect(duel.locator('[data-locked-formula] > rect.gold')).toBeVisible();
   const print = page.locator([ids[0], ids[2], ids[3]].map((id) => section(id) + ' .talk-sheet').join(', '));

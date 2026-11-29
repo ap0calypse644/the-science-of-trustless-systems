@@ -11,7 +11,6 @@ export const duelPrint = withArt(duelStills[0], `
   <path class="field-rule" d="M778 260V784"/>
   <g data-print-verification>
     ${text(1170, 267, 'Check the first answer', 'statement')}
-    ${text(1170, 315, 'Illustrative modern equation', 'small gold-text')}
     ${text(1170, 409, problem(examples[0]), 'math')}
     ${text(1170, 500, substitution, 'math blue-text')}
   </g>

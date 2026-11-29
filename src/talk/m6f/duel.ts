@@ -16,7 +16,6 @@ export const examples = [
 export const problem = (example: typeof examples[number]): string => `x³ + ${example.coefficient}x = ${example.result}`;
 const first = examples[0];
 export const substitution = `${first.root}³ + ${first.coefficient}(${first.root}) = ${first.result}`;
-const illustrative = text(800, 208, 'Illustrative modern equations · written for this lecture', 'small gold-text');
 
 function problemStack(): string {
   return `<g data-problem-stack="30" transform="translate(840 467) rotate(-9)">
@@ -54,8 +53,7 @@ export const duelStills = [
   still('55-secret-method', title, 'Tartaglia works late, sees how to proceed, rolls the parchment and locks it away.',
     desk(), notes),
   still('55-first-verification', title, 'A classroom equation demonstrates how an answer can be checked by substitution.',
-    `${illustrative}
-    <g data-duel-example data-coefficient="${first.coefficient}" data-root="${first.root}" data-rhs="${first.result}">
+    `<g data-duel-example data-coefficient="${first.coefficient}" data-root="${first.root}" data-rhs="${first.result}">
       ${text(735, 388, problem(first), 'math')}
       ${text(735, 490, `Try x = ${first.root}`, 'statement blue-text')}
       ${text(735, 609, substitution, 'math')}
@@ -63,8 +61,7 @@ export const duelStills = [
     ${lockedScroll(1224, 508, .86)}
     ${text(1224, 620, 'Method stays sealed', 'voice')}`, notes),
   still('55-thirty-solved', title, 'Four illustrative answers show the sequence while the tally reaches thirty out of thirty.',
-    `${illustrative}
-     <g data-duel-tally="30/30">
+    `<g data-duel-tally="30/30">
        ${text(1195, 458, '30/30', 'claim blue-text')}
        ${text(1195, 516, 'Tartaglia’s reported tally', 'small muted')}
      </g>

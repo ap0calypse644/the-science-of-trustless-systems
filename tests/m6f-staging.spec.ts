@@ -107,12 +107,13 @@ test('the historical reenactment separates the reported tally from four verified
   await expect(desk.locator('[data-desk], [data-realization], [data-locked-formula]')).toHaveCount(3);
   for (const panel of await page.locator('.slides > section[id^="55-"]').all()) {
     await expect(panel.locator('[data-character], [data-expanded-formula]')).toHaveCount(0);
+    await expect(panel.locator('.art')).not.toContainText('Illustrative modern equation');
   }
   const first = page.locator(section('55-first-verification'));
   await expect(first.locator('[data-duel-example]')).toContainText('2³ + 2(2) = 12');
+  await expect(first.locator('.notes')).toContainText('They are not transcriptions of the historical contest questions.');
   const solved = page.locator(section('55-thirty-solved'));
-  await expect(solved.locator('[data-duel-tally]')).toContainText('30/30');
-  await expect(solved.locator('.art')).toContainText('Illustrative modern equations');
+  await expect(solved.locator('[data-duel-tally]')).toContainText('30/30 Tartaglia’s reported tally');
   await expect(solved.locator('[data-duel-example]')).toHaveText([
     /x³ \+ 2x = 12.*→ 2/s, /x³ \+ 5x = 42.*→ 3/s, /x³ \+ 3x = 76.*→ 4/s, /x³ \+ 7x = 160.*→ 5/s,
   ]);

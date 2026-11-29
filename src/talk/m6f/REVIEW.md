@@ -41,6 +41,10 @@ advances. Slides 56 and 57 appear complete on entry. The print deck contains
 | [56](http://127.0.0.1:4175/talk/#/56-cubic-formula) | Static. | Same expanded formula and two small figures. |
 | [57](http://127.0.0.1:4175/talk/#/57-what-can-you-prove) | Static. | Same six claims, privacy captions and closing line. |
 
+The slide 55 correction removes the example caption from 55C, 55C2, their
+animated transitions and the print layout. The presenter discloses that
+the examples were authored for the lecture. [Owner correction](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7263031340)
+
 ## Technical and historical notes
 
 - Slide 54 uses a fictional credential and the scenario date of 30 November
