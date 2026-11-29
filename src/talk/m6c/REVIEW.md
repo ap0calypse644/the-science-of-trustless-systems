@@ -16,11 +16,24 @@ through the nine stills. S opens the speaker notes. [Owner authorization in issu
 | [43D](http://127.0.0.1:4175/talk/m6c/#/43-encrypt-and-decrypt) | Plaintext becomes ciphertext with Bob’s authentic public key. The ciphertext becomes plaintext with Bob’s private key. |
 | [44](http://127.0.0.1:4175/talk/m6c/#/44-caesar-to-cyberspace) | A single white landscape connects Caesar, Substitution, Enigma and Modern cryptography. |
 
-## Motion and print proposals
+## Production motion and print
 
-- **42** Open from the Enigma settings question onto the two modern devices. Keep the ciphertext readable as ciphertext in 42A and pause for a prediction. In 42B route K1 to Bob, fork a copy to Eve and then reveal the readable conversation on both screens. In 42C reveal one wrapping row at a time after Bob asks for the missing key. Carry the same key shapes into the pile payoff at 42D. For print, place the recursion and key pile together on one page.
-- **43** Hand the open lock to Alice while the private key stays with Bob. Send three visually identical copies down the branches in 43B. In 43C follow one box through loading, snapping the same lock closed, Charlie’s handoff, Eve’s failed attempt and Bob’s unlock. In 43D carry the lock, key and message forward into their matching diagram positions. Pause at the four review holds. Use the flow for print.
-- **44** Use the same static panoramic composition for projection and print. Point out the four eras in order and deliver the transition aloud.
+Open the [44-slide production deck](http://127.0.0.1:4175/talk/) or the
+[44-page print view](http://127.0.0.1:4175/talk/?print). Space plays to the next
+pause or pauses playback. J/K move between pauses, R resets, and S opens
+speaker notes. The seek slider accepts intermediate positions.
+
+| Production slide | Approved holds at elapsed seconds | Print composition |
+| --- | --- | --- |
+| [42 The Key Distribution Problem](http://127.0.0.1:4175/talk/#/42-key-distribution) | 0 Bob lacks K1 · 13 Eve copies K1 · 30 Each new key needs another key · 45 Alice under the key mountain | Recursive wrapping beside the pile |
+| [43 Two Keys Are Better Than One](http://127.0.0.1:4175/talk/#/43-two-keys) | 6 Open snap-lock handoff · 18 Three public locks and one private key · 47 One box from Alice to Bob · 62 Encrypt and decrypt | Approved encryption flow |
+| [44 From Caesar to Cyberspace](http://127.0.0.1:4175/talk/#/44-caesar-to-cyberspace) | Static panorama | Approved panorama |
+
+- **42** Alice keeps her original K1 as the moving key branches to Bob and Eve. Their screens decode only after both copies arrive. The first key request pauses at 19.55 s for prediction. The recursive rows are then built in order before the keys fall into the pile.
+- **43** At 0 s Bob offers the open snap-lock. It moves toward Alice and the three identical copies fan out from Bob. The same moving box loads, closes, changes hands, and opens for Bob. Presenter pauses at 28 s (locked box) and 36.5 s (Eve's failed attempt) sit inside the box sequence. The recovered message, padlock, and key move into the final flow.
+- **44** The panorama is static. Use the closing question in notes as a verbal transition.
+
+Owner visual approval of the nine stills is recorded in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37#issuecomment-7255698112). Production awaits visual and motion review and technical approval. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37#issuecomment-7255708865)
 
 ## Artwork and teaching notes
 
@@ -41,6 +54,5 @@ examples and identify the castle as a storytelling device. [NIST SP 800-57 Part 
 
 ## Verification
 
-Run `npm test -- tests/m6c-staging.spec.ts` for the staging checks in Firefox and
-Chromium. See the draft PR for capture locations, regression results and review
+Run `npm test -- tests/m6c-staging.spec.ts tests/m6c-production.spec.ts` for staging and production checks in Firefox and Chromium. See the draft PR for capture locations, regression results and review
 limits.

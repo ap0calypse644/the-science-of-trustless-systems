@@ -157,7 +157,7 @@ test('wheel direction, unrolling, wrapping, glyph traces and inverse trials surv
   await expect(scene(page)).toHaveAttribute('data-m6a-frame', '36-wheel-aligned');
 });
 
-test('production plays offline with focus, notes, cleanup and 41 print pages', async ({ page, context, baseURL }) => {
+test('production plays offline with focus, notes, cleanup and 44 print pages', async ({ page, context, baseURL }) => {
   const origin = new URL(baseURL!).origin;
   const failures: string[] = [];
   await context.route('**/*', (route) => {
@@ -212,7 +212,7 @@ test('production plays offline with focus, notes, cleanup and 41 print pages', a
     .toBeCloseTo(0, 0);
   await page.setViewportSize({ width: 1536, height: 864 });
   await page.emulateMedia({ media: 'print' });
-  await expect(page.locator('.print-deck section')).toHaveCount(41);
+  await expect(page.locator('.print-deck section')).toHaveCount(44);
   const evidence = ['Charlie’s theory', 'Reused address + $345 coffee clue', 'Eve reads and returns the original', '25 nontrivial shifts'];
   for (const [index, id] of ids.entries()) {
     const sheet = page.locator(`[id="${id}"] .talk-sheet`);

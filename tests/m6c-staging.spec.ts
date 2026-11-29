@@ -137,7 +137,7 @@ test('the panorama connects four eras on one landscape', async ({ page }) => {
   await expect(present.locator('.notes')).toContainText('Secure communication is only the beginning.');
 });
 
-test('the speaker preview follows staging while production and print still end at slide 41', async ({ page, context, baseURL }) => {
+test('the speaker preview follows staging and production and print end at slide 44', async ({ page, context, baseURL }) => {
   const failures = await offline(context, baseURL!);
   await page.goto(`${route}#/43-encrypt-and-decrypt`);
   await expect(page.locator('section.present')).toHaveAttribute('id', '43-encrypt-and-decrypt');
@@ -147,12 +147,12 @@ test('the speaker preview follows staging while production and print still end a
   await expect(speaker.getByText(/Bob keeps the private key to himself/)).toBeVisible();
   await speaker.close();
 
-  await page.goto('/talk/#/41-enigma-machine');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(41);
-  await expect(page.locator('section.present')).toHaveAttribute('id', '41-enigma-machine');
+  await page.goto('/talk/#/44-caesar-to-cyberspace');
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(44);
+  await expect(page.locator('section.present')).toHaveAttribute('id', '44-caesar-to-cyberspace');
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(41);
-  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '41-enigma-machine');
-  await expect(page.locator('.m6c-sheet')).toHaveCount(0);
+  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(44);
+  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '44-caesar-to-cyberspace');
+  await expect(page.locator('.m6c-sheet')).toHaveCount(3);
   expect(failures).toEqual([]);
 });

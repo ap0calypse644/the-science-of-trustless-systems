@@ -53,7 +53,7 @@ function onTheWire(): string {
     ${coffee(1049, 792, .64)}`;
 }
 
-const wrappedKeys = [
+export const wrappedKeys = [
   { key: 'Key 1', needs: 'Key 2', response: 'I need Key 2.' },
   { key: 'Key 2', needs: 'Key 3', response: 'Now I need Key 3.' },
   { key: 'Key 3', needs: 'Key 4', response: 'And Key 4?' },

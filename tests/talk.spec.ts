@@ -14,6 +14,7 @@ const ids = [
   '30-blockchain-beyond-currency', '31-agree-on', '32-privacy-bridge',
   '33-evidence-board', '34-whats-in-a-name', '35-caesar-messenger', '36-caesar-cipher',
   '37-better-secret', '38-patterns-never-lie', '39-frequency-analysis', '40-changing-cipher', '41-enigma-machine',
+  '42-key-distribution', '43-two-keys', '44-caesar-to-cyberspace',
 ];
 
 async function openTalk(page: Page): Promise<void> {

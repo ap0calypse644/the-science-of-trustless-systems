@@ -42,7 +42,7 @@ function publicCopies(): string {
     ${text(1333, 850, 'Eve', 'person-name')}`;
 }
 
-function box(x: number, y: number, state: 'loading' | 'closed' | 'recovered'): string {
+export function box(x: number, y: number, state: 'loading' | 'closed' | 'recovered'): string {
   const open = state !== 'closed';
   return translate(x, y, `<g data-box="${state}">
     ${open
@@ -55,7 +55,7 @@ function box(x: number, y: number, state: 'loading' | 'closed' | 'recovered'): s
   </g>`);
 }
 
-function messageSlip(x: number, y: number): string {
+export function messageSlip(x: number, y: number): string {
   return translate(x, y, `<g data-message-slip>
     <path class="box-paper" d="M-129-23Q0-29 130-23L127 23Q0 18-130 24Z"/>
     ${text(0, 9, plaintext, 'slip-text')}
