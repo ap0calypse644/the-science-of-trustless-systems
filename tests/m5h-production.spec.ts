@@ -124,7 +124,7 @@ test('paper handoff, surplus fields, the single café highlight and enclosing wa
   expect(await scene(page).innerHTML()).toBe(mid);
 });
 
-test('offline presenter controls and baseline preview survive rapid navigation; print has 32 sheets', async ({ page, context, baseURL, browserName }) => {
+test('offline presenter controls and baseline preview survive rapid navigation; print has 36 sheets', async ({ page, context, baseURL, browserName }) => {
   const origin = new URL(baseURL!).origin;
   const blocked: string[] = [];
   await context.route('**/*', (route) => {
@@ -163,7 +163,7 @@ test('offline presenter controls and baseline preview survive rapid navigation; 
   await expect(page.locator('[id="30-blockchain-beyond-currency"] .scene-root')).toBeEmpty();
   await page.goto('/talk/?print');
   await page.emulateMedia({ media: 'print' });
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(32);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(36);
   for (const [index, id] of ids.entries()) {
     const sheet = page.locator(`[id="${id}"] .talk-sheet`);
     await expect(sheet).toContainText(['Coordination', 'no mutually trusted administrator', 'Personal data'][index]);

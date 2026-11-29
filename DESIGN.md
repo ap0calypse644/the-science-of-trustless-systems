@@ -1,6 +1,6 @@
 # Visual design
 
-> **Active M6 checkpoint (28 Nov 2026):** [Approved slides 33–48 and scoped implementation queue](docs/m6-creative-checkpoint.md) is canonical for Part II. Owner removed standalone privacy vocabulary slide, removed transition-to-computation slide, rejected proposed slide 49 (Shamir/finite-field treatment), and ends MPC at slide 48. Acts IV–VI remain provisional. Slides 33–48 concepts approved; begin M6a visual staging only, with owner review before motion or later batches. Prior Part II numbering and “no Part II implementation authorized” statements below describe historical checkpoints, superseded only within this explicit scope. Part I unchanged.
+> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. The owner approved all 16 M6a staging stills and authorized production of slides 33–36 in [draft PR #33](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/33#issuecomment-7249086739). Production is pending owner visual and motion approval and technical review. Earlier Part II numbering and implementation gates below are historical. Later batches require separate authorization.
 
 
 The slides support a live speaker. Give each slide one visual question, reveal, or takeaway. Put derivations, caveats, and extended explanations in speaker notes. Use a comic beat or pop-culture reference when it reinforces the concept and works for students unfamiliar with the reference.

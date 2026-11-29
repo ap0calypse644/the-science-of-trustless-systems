@@ -12,6 +12,7 @@ const ids = [
   '22-expensive-history', '23-which-history', '24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal',
   '27-electricity-bill', '28-proof-of-stake', '29-stake-weighted-voting',
   '30-blockchain-beyond-currency', '31-agree-on', '32-privacy-bridge',
+  '33-evidence-board', '34-whats-in-a-name', '35-caesar-messenger', '36-caesar-cipher',
 ];
 
 async function openTalk(page: Page): Promise<void> {
@@ -105,6 +106,7 @@ test('local fonts, assets and synchronized speaker notes work with external traf
 });
 
 test('print view shows all representative 16:9 compositions', async ({ page }) => {
+  await page.setViewportSize({ width: 1536, height: 864 });
   await page.goto('/talk/?print');
   await page.emulateMedia({ media: 'print' });
   const sheets = page.locator('.print-deck .talk-sheet');

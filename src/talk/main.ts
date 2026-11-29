@@ -16,7 +16,8 @@ const staging = root.hasAttribute('data-staging');
 const print = !staging && params.has('print');
 const stage = root.dataset.staging;
 const m5a = stage === 'm5a' ? await import('./m5a/stills') : undefined;
-const review = stage === 'm5h' ? await import('./m5h/stills')
+const review = stage === 'm6a' ? await import('./m6a/stills')
+  : stage === 'm5h' ? await import('./m5h/stills')
   : stage === 'm5g' ? await import('./m5g/stills')
   : stage === 'm5f' ? await import('./m5f/stills')
   : stage === 'm5e' ? await import('./m5e/stills')
@@ -55,6 +56,9 @@ for (const { id, composition, notes, scene, print: printComposition } of entries
 
 if (print) {
   root.classList.replace('reveal', 'print-deck');
+  const fitPrintPreview = () => root.style.setProperty('--print-scale', String(Math.min(1, list.clientWidth / 1920)));
+  fitPrintPreview();
+  new ResizeObserver(fitPrintPreview).observe(list);
 } else {
   const notes = Notes();
   const deck = createDeck(notes);
