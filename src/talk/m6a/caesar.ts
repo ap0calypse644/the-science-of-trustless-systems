@@ -4,13 +4,13 @@ import { arrow, magnifier, still, text } from './art';
 import { eve } from './eve';
 import { ciphertext, historicalNote, plaintext } from './messenger';
 
-const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+export const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const shiftedAlphabet = 'DEFGHIJKLMNOPQRSTUVWXYZABC';
-const trials = ['OGGV CV FCYP', 'NFFU BU EBXO', plaintext] as const;
+export const trials = ['OGGV CV FCYP', 'NFFU BU EBXO', plaintext] as const;
 const title = 'The Caesar Cipher';
 const notes = `Disclose aloud that all strings, wheel endpoints and trials are pre-authored. Only the 26 uppercase English letters are shifted in this toy cipher, with spaces preserved. Encryption uses +3 and decryption reverses it with −3 using the same key. Shifts wrap after Z. Each distinct shift has one representative among 0–25, so there are 25 nontrivial keys, or 26 including identity. A short message can admit ambiguous guesses, but the readable classroom answer is deliberately recognizable. This cipher provides no modern confidentiality.\n\n${historicalNote}`;
 
-const step = 360 / alphabet.length;
+export const step = 360 / alphabet.length;
 
 function wheelRing(radius: number, turns: number, kind: 'outer' | 'inner', marked: readonly number[]): string {
   return `<g class="wheel-ring ${kind}" data-wheel-ring="${kind}">
@@ -43,7 +43,7 @@ function wheel(shifted: boolean): string {
   ${shifted ? text(1152, 717, 'Wraparound: X → A', 'mapping') : ''}`;
 }
 
-function strips(shifted: boolean, direction: 'forward' | 'reverse' = 'forward'): string {
+export function strips(shifted: boolean, direction: 'forward' | 'reverse' = 'forward'): string {
   const columns = shifted ? [0, 4, 12, 23] : [0, 1, 2];
   return `<g data-strips>
     ${text(141, 294, 'Plaintext', 'table-heading start')}
@@ -63,7 +63,7 @@ function strips(shifted: boolean, direction: 'forward' | 'reverse' = 'forward'):
   </g>`;
 }
 
-function conversion(decrypt: boolean): string {
+export function conversion(decrypt: boolean): string {
   return `<g data-conversion="${decrypt ? 'decryption' : 'encryption'}">
     ${text(361, 610, decrypt ? 'Ciphertext' : 'Plaintext', 'table-heading')}
     ${text(1240, 610, decrypt ? 'Plaintext' : 'Ciphertext', 'table-heading')}

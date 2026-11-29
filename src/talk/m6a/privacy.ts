@@ -28,7 +28,7 @@ function detective(x: number, y: number, scale: number, stance: 'board' | 'inspe
   const armAngle = inspecting ? -15 : 0;
   const magnifierAngle = inspecting ? -28 : 9;
   const { rightHand, rightShoulder } = poses.point;
-  return `<g transform="translate(${x} ${y}) scale(${scale})">
+  return `<g${inspecting ? ' data-detective' : ''} transform="translate(${x} ${y}) scale(${scale})">
     ${character('charlie', { pose: 'point', expression: 'suspicious', facing, angles: { rightArm: armAngle } })}
     <g data-prop="detective-hat" transform="scale(${direction} 1) rotate(-7)">
       <path class="detective-hat" d="M-43-32 Q-53-51-30-58 Q-16-77 13-66 Q35-66 41-42
@@ -113,9 +113,11 @@ export const privacyStills = [
     `${addressLedger('clue')}
       <path class="red-string" d="M1020 410 Q1101 399 1155 337"/>
       <circle class="pin" cx="1020" cy="410" r="7"/>
-      <path class="inference-slip" d="M1133 229 L1517 221 1522 455 1139 462Z"/>
-      ${text(1327, 289, 'Outside clue', 'column-title')}
-      ${coffee(1327, 348, .72)}${text(1327, 434, 'Alice paid $345 for coffee.', 'annotation')}
+      <g data-coffee-clue>
+        <path class="inference-slip" d="M1133 229 L1517 221 1522 455 1139 462Z"/>
+        ${text(1327, 289, 'Outside clue', 'column-title')}
+        ${coffee(1327, 348, .72)}${text(1327, 434, 'Alice paid $345 for coffee.', 'annotation')}
+      </g>
       ${detective(1294, 589, 1.13, 'inspect')}`,
     addressNotes),
   still('34-linked-records', title34, 'Red strings link the three matching records to Alice, who facepalms while Charlie smiles.',

@@ -79,19 +79,20 @@ body { background: var(--paper); }
 }
 
 .print-deck > .slides > section {
-  container-type: inline-size;
   width: min(1920px, 100%);
   aspect-ratio: 16 / 9;
   margin: 0 auto;
 }
 
-.print-deck .talk-sheet { transform: scale(calc(100cqw / 1920px)); transform-origin: top left; }
+.print-deck .talk-sheet { transform: scale(var(--print-scale, 1)); transform-origin: top left; }
 .print-deck > .slides > section { overflow: hidden; }
 
 @page { size: 16in 9in; margin: 0; }
 @media print {
   body { margin: 0; print-color-adjust: exact; }
-  .print-deck > .slides > section { break-inside: avoid; break-after: page; }
+  /* Scale the 1920 px composition to the 1536 CSS px used by the 16-inch page. */
+  .print-deck .talk-sheet { transform: scale(.8); }
+  .print-deck > .slides > section { width: 16in; break-inside: avoid; break-after: page; }
   .print-deck > .slides > section:last-child { break-after: auto; }
 }
 

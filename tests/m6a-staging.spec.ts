@@ -139,13 +139,32 @@ test('messenger and authored cipher examples agree with the wheel and strips', a
   );
 });
 
+test('Charlie holds the raised magnifier by its handle in both approved ledger stills', async ({ page }) => {
+  for (const id of ['34-reused-address', '34-coffee-clue']) {
+    await page.goto(`${route}#/${id}`);
+    const slide = page.locator(`section.present[id="${id}"]`);
+    await expect(slide.locator('[data-prop="magnifier"]')).toBeVisible();
+    const { lift, separation } = await slide.evaluate((section) => {
+      const lens = section.querySelector<SVGCircleElement>('.lens')!;
+      const handle = section.querySelector<SVGPathElement>('.lens-handle')!;
+      const hand = section.querySelector<SVGGElement>('[data-character="charlie"] [data-part="right-hand"]')!;
+      const center = new DOMPoint(lens.cx.baseVal.value, lens.cy.baseVal.value).matrixTransform(lens.getScreenCTM()!);
+      const grip = new DOMPoint().matrixTransform(handle.getScreenCTM()!);
+      const handEnd = new DOMPoint().matrixTransform(hand.getScreenCTM()!);
+      return { lift: handEnd.y - center.y, separation: Math.hypot(grip.x - handEnd.x, grip.y - handEnd.y) };
+    });
+    expect(lift).toBeGreaterThan(25);
+    expect(separation).toBeLessThan(.01);
+  }
+});
+
 test('Part I production, print, diagnostics and all archived staging routes are available', async ({ page }) => {
   await page.goto('/talk/');
   await expect(page.locator('.reveal')).toHaveClass(/ready/);
-  await expect(page.locator('.slides > section')).toHaveCount(32);
-  await expect(page.locator('.slides > section').last()).toHaveAttribute('id', /^32-/);
+  await expect(page.locator('.slides > section')).toHaveCount(36);
+  await expect(page.locator('.slides > section').nth(31)).toHaveAttribute('id', '32-privacy-bridge');
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(32);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(36);
   for (const diagnostic of ['/', '/review/', '/library/', '/engine/']) {
     const response = await page.goto(diagnostic);
     expect(response?.ok(), diagnostic).toBe(true);

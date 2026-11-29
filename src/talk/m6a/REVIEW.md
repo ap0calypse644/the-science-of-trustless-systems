@@ -2,7 +2,7 @@
 
 Scope is [issue #32](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/32) and the [canonical M6 creative checkpoint](../../../docs/m6-creative-checkpoint.md). The 16 editable stills use the existing white Expressive Minimalism canvas. Slide 33 is a single static evidence board. Slides 34 and 35 have four holds each. Seven cipher holds separate dial alignment, the shifted endpoint, the open strips, each direction of conversion, and the two stages of Eve’s search.
 
-Run `npm run build` and `npm run preview -- --port 4175 --strictPort`. Open [the deck](http://127.0.0.1:4175/talk/m6a/) in installed Firefox. Left/Right changes holds and S opens speaker notes. Each URL selects the specified still. The table describes the static composition and proposed production checkpoints for review.
+Run `npm run build` and `npm run preview -- --port 4175 --strictPort`. Open [the deck](http://127.0.0.1:4175/talk/m6a/) in installed Firefox. Left/Right changes holds and S opens speaker notes. Each URL selects the specified still. The table describes the approved compositions. Use the [production review instructions](../../../README.md#m6a-production-review) to see the motion between holds in draft PR #33.
 
 | Hold | Composition or intended motion |
 | --- | --- |
@@ -23,12 +23,12 @@ Run `npm run build` and `npm run preview -- --port 4175 --strictPort`. Open [the
 | [36F · First guesses](http://127.0.0.1:4175/talk/m6a/#/36-eve-tries) | Reveal the outputs of inverse shifts 1 and 2 in order. Pause before the third trial for a verbal prediction. |
 | [36G · Brute force](http://127.0.0.1:4175/talk/m6a/#/36-brute-force) | Shift 3 yields the authored plaintext. Hold Eve’s celebration, Alice’s facepalm and the keyspace count. |
 
-## Print candidates
+## Print compositions
 
 - **33** · The static investigation board with its records, red strings and tentative inferences.
 - **34** · The final linked ledger and Alice, with the $345 clue retained in the composition.
-- **35** · A chronological strip showing the first message and Eve’s first interception, then the changed message and Bob’s recovery.
-- **36** · The shifted strips, encryption/decryption example and abbreviated brute-force results.
+- **35** · A four-panel story showing the first message and Eve’s first interception, then the changed message and Bob’s recovery.
+- **36** · The shifted strips, encryption/decryption example and all three inverse trials.
 
 ## Teaching notes and sources
 

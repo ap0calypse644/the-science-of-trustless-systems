@@ -13,12 +13,12 @@ export class View {
   private key = '';
   private readonly cache = new Map<string, SVGElement[]>();
 
-  constructor(private readonly root: HTMLElement) {}
+  constructor(private readonly root: HTMLElement, private readonly frameAttribute = 'data-m5f-frame') {}
 
   show(key: string, composition: string | (() => string)): void {
     if (key === this.key) return;
     this.key = key;
-    this.root.dataset.m5fFrame = key;
+    this.root.setAttribute(this.frameAttribute, key);
     this.root.innerHTML = typeof composition === 'string' ? composition : composition();
     this.cache.clear();
   }
@@ -46,18 +46,18 @@ export class View {
 
   dispose(): void {
     this.cache.clear();
-    delete this.root.dataset.m5fFrame;
+    this.root.removeAttribute(this.frameAttribute);
   }
 }
 
-export function scene(holds: readonly Hold[]): AnimatedScene {
+export function scene(holds: readonly Hold[], frameAttribute?: string): AnimatedScene {
   const final = holds[holds.length - 1];
   return {
     duration: final.time,
     checkpoints: holds.map(({ time, label }) => ({ time, label })),
     pauseAtCheckpoints: true,
     mount(root) {
-      const view = new View(root);
+      const view = new View(root, frameAttribute);
       return {
         render(time) {
           const index = holds.findIndex((hold) => hold.time > time + .000001);

@@ -10,7 +10,7 @@ export const ciphertext = 'PHHW DW GDZQ';
 export const historicalNote = 'Historical source: Suetonius, Life of Julius Caesar 56.6, reports the D-for-A substitution. https://penelope.uchicago.edu/thayer/e/roman/texts/suetonius/12caesars/julius%2A.html#56';
 const notes = `Disclose aloud that this medieval messenger story and both messages are authored classroom examples. The setting is a callback to the earlier castle scenes, with no claim that it depicts Caesar’s time. Eve reads or copies the paper and returns the same original. Charlie and Bob remain unaware of the interception.\n\n${historicalNote}`;
 
-function parchment(x: number, y: number, words: string, label = '', width = 334): string {
+export function parchment(x: number, y: number, words: string, label = '', width = 334): string {
   const half = width / 2;
   return `<g data-letter transform="translate(${x} ${y})">
     <path class="parchment" d="M${-half} -50 Q0-60 ${half} -52 l-6 94 Q0 36 ${-half} 47 Q${-half + 8} 3 ${-half} -50Z"/>
@@ -32,11 +32,13 @@ function bush(x: number, y: number): string {
   </g>`;
 }
 
-function courier(x: number, y: number, scale: number): string {
-  return character('charlie', { x, y, scale, pose: 'run', expression: 'stand', headwear: 'courier', hands: { right: { kind: 'envelope' } } });
+export function courier(x: number, y: number, scale: number, withLetter = true): string {
+  return character('charlie', { x, y, scale, pose: 'run', expression: 'stand', headwear: 'courier',
+    hands: withLetter ? { right: { kind: 'envelope' } } : undefined });
 }
 
 const title = 'A Long Time Ago...';
+export const quill = '<path class="quill" d="M194 618 Q185 585 218 558 Q236 591 194 618Z M186 630l29-62"/>';
 
 export const messengerStills = [
   still('35-first-message', title, 'Alice writes MEET AT DAWN. Charlie carries the sealed letter from Alice’s castle to Bob’s castle.',
@@ -45,7 +47,7 @@ export const messengerStills = [
       ${character('alice', { x: 185, y: 515, scale: 1.16, headwear: 'plume', pose: 'hold' })}
       <path class="writing-desk" d="M143 628h340m-316 1-18 99m302-99 18 91"/>
       ${parchment(358, 572, plaintext, '', 326)}
-      <path class="quill" d="M194 618 Q185 585 218 558 Q236 591 194 618Z M186 630l29-62"/>
+      ${quill}
       ${courier(787, 528, 1.26)}
       ${character('bob', { x: 1379, y: 510, scale: 1.16, headwear: 'kettle', facing: 'left' })}
       ${bush(1084, 681)}
@@ -58,7 +60,7 @@ export const messengerStills = [
       ${eve(398, 478, 1.31, 'suspicious')}
       ${parchment(428, 324, plaintext)}
       <path class="inference-line" d="M514 376 Q549 471 480 501"/>
-      ${envelope(471, 521, .24, -14)}
+      <g data-original-letter>${envelope(471, 521, .24, -14)}</g>
       ${text(383, 778, 'Eve reads it…', 'annotation')}
       ${character('charlie', { x: 684, y: 487, scale: 1.16, headwear: 'courier', pose: 'point', angles: { head: -15 } })}
       ${speech(802, 371, 252, 'Look! A bird!')}
@@ -87,6 +89,6 @@ export const messengerStills = [
       ${character('bob', { x: 1175, y: 486, scale: 1.31, headwear: 'kettle', pose: 'hold', expression: 'excited' })}
       ${parchment(1308, 619, plaintext)}
       ${speech(1129, 382, 264, 'See you at dawn!')}
-      ${envelope(806, 627, .57, -11)}`,
+      <g data-original-letter>${envelope(806, 627, .57, -11)}</g>`,
     `${notes}\n\nAsk aloud: How did Bob recover the message? Explain the fixed transformation on the next slide.`),
 ];

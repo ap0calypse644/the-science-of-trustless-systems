@@ -28,3 +28,12 @@ export function magnifier(x: number, y: number, scale = 1, angle = 0): string {
 export function arrow(x: number, y: number, end: number): string {
   return `<path class="m6-arrow" d="M${x} ${y}H${end}m-15-10 15 10-15 10"/>`;
 }
+
+export function svgArt(slide: TalkSlide): string {
+  const { composition } = slide;
+  return composition.slice(composition.indexOf('>', composition.indexOf('<svg')) + 1, composition.lastIndexOf('</svg>'));
+}
+
+export function withArt(slide: TalkSlide, art: string): string {
+  return slide.composition.replace(svgArt(slide), () => art);
+}

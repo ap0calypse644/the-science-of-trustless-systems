@@ -56,6 +56,9 @@ for (const { id, composition, notes, scene, print: printComposition } of entries
 
 if (print) {
   root.classList.replace('reveal', 'print-deck');
+  const fitPrintPreview = () => root.style.setProperty('--print-scale', String(Math.min(1, list.clientWidth / 1920)));
+  fitPrintPreview();
+  new ResizeObserver(fitPrintPreview).observe(list);
 } else {
   const notes = Notes();
   const deck = createDeck(notes);
