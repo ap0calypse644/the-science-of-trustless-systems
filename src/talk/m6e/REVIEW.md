@@ -63,8 +63,7 @@ ordinary example before starting the alternative. The secret key stays fixed
 through evaluation and response delivery. After local decryption it moves
 within Alice’s lane to the position in the approved final still.
 
-Production awaits owner visual and motion review and independent source review.
-[Draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42)
+Production and print merged at `93d31f7`. [Merged PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42)
 
 ## Technical notes and provenance
 
@@ -103,4 +102,4 @@ SVG. Kalam and Patrick Hand are bundled locally with their existing notices.
 [Final creative checkpoint](../../../docs/final-creative-checkpoint.md) ·
 [Font notices](../../review/fonts/)
 
-Run `npm test -- tests/m6e-staging.spec.ts tests/m6e-production.spec.ts` for the scoped Firefox and Chromium suite. The draft PR records capture paths, regression results and limitations.
+Run `npm test -- tests/m6e-staging.spec.ts tests/m6e-production.spec.ts` for the scoped Firefox and Chromium suite. The PR records capture paths, regression results and limitations.

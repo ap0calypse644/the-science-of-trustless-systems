@@ -1,0 +1,57 @@
+.m6f-sheet h1 {
+  top: 51px;
+  left: 72px;
+  right: 72px;
+  text-align: center;
+  font: 400 72px/1.1 Kalam, var(--support);
+}
+
+.m6f-sheet .art text {
+  fill: #25262b;
+  font: 550 30px var(--support);
+}
+
+.m6f-sheet .art .small { font-size: 25px; }
+.m6f-sheet .art .voice,
+.m6f-sheet .art .bubble-text { font: 400 37px var(--font); }
+.m6f-sheet .art .handwritten { font: 400 48px Kalam, var(--support); }
+.m6f-sheet .art .statement { font-weight: 660; }
+.m6f-sheet .art .muted { fill: #545963; }
+.m6f-sheet .art .blue-text { fill: #275a75; }
+.m6f-sheet .art .purple-text { fill: #604977; }
+.m6f-sheet .art .gold-text { fill: #765728; }
+.m6f-sheet .art .math { font: 570 50px var(--support); }
+.m6f-sheet .art .claim { font: 670 88px var(--support); }
+.m6f-sheet .art .symbol { font: 480 35px Georgia, "DejaVu Serif", serif; }
+.m6f-sheet .art .formula-prefix { font: 480 56px Georgia, "DejaVu Serif", serif; }
+.m6f-sheet .art .card-label { font-size: 23px; fill: #475c69; }
+.m6f-sheet .art .card-value { font: 650 33px var(--support); }
+.m6f-sheet .art .left { text-anchor: start; }
+
+.m6f-sheet .art .scene-floor,
+.m6f-sheet .art .field-rule {
+  fill: none;
+  stroke: #d5d9df;
+  stroke-width: 2.7px;
+}
+.m6f-sheet .art .ink-line { fill: none; stroke: #383a43; stroke-width: 3.2px; }
+.m6f-sheet .art .light-line { fill: none; stroke: #8f97a4; stroke-width: 3px; }
+.m6f-sheet .art .paper { fill: #fff8e8; stroke: #746348; stroke-width: 3.5px; }
+.m6f-sheet .art .credential { fill: #f7fbfd; stroke: #5b7b90; stroke-width: 3.5px; }
+.m6f-sheet .art .credential-detail { fill: #edf4f9; stroke: #b0c0cc; stroke-width: 2.4px; }
+.m6f-sheet .art .photo { fill: #e0eaf0; stroke: #91a6b4; stroke-width: 2.5px; }
+.m6f-sheet .art .redact { fill: #d6dce2; stroke: none; }
+.m6f-sheet .art .gold { fill: #f1d786; stroke: #886527; stroke-width: 3px; }
+.m6f-sheet .art .cloak-blue { fill: #c9dce6; stroke: #4c687e; stroke-width: 3.4px; }
+.m6f-sheet .art .cloak-plum { fill: #e1d2e8; stroke: #6c547e; stroke-width: 3.4px; }
+.m6f-sheet .art .scholar-ink { fill: none; stroke: #27282a; stroke-width: 3.8px; }
+.m6f-sheet .art .scholar-head { fill: #fff; stroke: #27282a; stroke-width: 3.8px; }
+.m6f-sheet .art .wood { fill: #f3e8d6; stroke: #75614c; stroke-width: 3.2px; }
+.m6f-sheet .art .formula-rule { fill: none; stroke: #30313a; stroke-width: 3px; }
+.m6f-sheet .art .icon-blue { fill: #e9f3f8; stroke: #456f87; stroke-width: 4px; }
+.m6f-sheet .art .icon-purple { fill: #f1e9f7; stroke: #795a89; stroke-width: 4px; }
+.m6f-sheet .art .icon-green { fill: #eaf3e9; stroke: #507651; stroke-width: 4px; }
+.m6f-sheet .art .inner-symbol { font-size: 29px; }
+.m6f-sheet .art .case-label { fill: #50616c; font-size: 24px; }
+.m6f-sheet .art .case-claim { font-weight: 670; font-size: 30px; }
+.m6f-sheet .art .case-limit { fill: #515660; font-size: 26px; }

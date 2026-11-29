@@ -1,6 +1,6 @@
 # Architecture
 
-> **Active checkpoint (30 Nov 2026)** - All 63 slide concepts are approved. Slides 1–48 and their print pages are merged. The owner approved the 26 M6e stills at `7916499` and authorized production for slides 49–53 in [draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087). M6e production is pending owner motion review and independent source review. The [final creative checkpoint](docs/final-creative-checkpoint.md) records the briefs for slides 49–63. Subsequent batches require separate authorization.
+> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [Issue #43](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/43) authorizes visual staging for slides 54–57 for owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
 
 M0.2 establishes the Reveal.js shell, local build, and shared Firefox and Chromium smoke tests. The scene and playback behavior below records approved requirements for later milestones. Module boundaries and implementation details remain proposals. Desktop Firefox is the primary presentation and development browser. Playwright's bundled Firefox build is the primary automated target. Chromium is the secondary compatibility target. Desktop Firefox on the presentation machine requires its own manual checks.
 
@@ -325,5 +325,8 @@ are fixed fixtures. The existing scene lifecycle owns playback and teardown.
 
 The five print compositions use editable SVG. Slides 50 and 53 draw the
 encrypted input and return arrows and show key custody and decryption in
-Alice’s lane. Production awaits owner motion review and independent source
-review in draft PR #42. [Review guide](src/talk/m6e/REVIEW.md)
+Alice’s lane. Production merged in PR #42 at `93d31f7`. [Review guide](src/talk/m6e/REVIEW.md)
+
+## M6f visual staging
+
+The isolated `/talk/m6f/` review entry has ten static compositions with speaker notes. Slide 56 uses SVG text and editable radical and fraction paths. The production and print registries contain the 53 approved entries. [Review guide](src/talk/m6f/REVIEW.md)
