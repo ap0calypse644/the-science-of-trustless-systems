@@ -3,9 +3,10 @@
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort`, then open
 the [staging deck](http://127.0.0.1:4175/talk/m6g/) in desktop Firefox. Use Left
 and Right to step through holds and S to open speaker notes. The route contains
-26 editable static holds for owner review. Each depicted challenge response on
+25 approved editable static holds. Each depicted challenge response on
 slide 60 has its own hold so the opened cells and the round boundary are visible.
-The proposed total was 25. [Issue #45](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/45)
+The owner removed the fourth hold on slide 61 and chose the return to the six
+applications as the ending. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
 
 Issue #45 and the checkout supplied the written briefs without M6g concept
 images. The staging uses the approved M2 characters, the exact six slide 57
@@ -41,7 +42,6 @@ and the existing local fonts. [Locked creative checkpoint](../../../docs/final-c
 | [61A](http://127.0.0.1:4175/talk/m6g/#/61-one-proof) | Recap the round counter and hold on Alice’s question. |
 | [61B](http://127.0.0.1:4175/talk/m6g/#/61-prove-and-verify) | The public relation and inputs reach both parties. Only the proof crosses between them. |
 | [61C](http://127.0.0.1:4175/talk/m6g/#/61-general-proof-system) | Six applications share a general-purpose proof system through their distinct constraints. |
-| [61D](http://127.0.0.1:4175/talk/m6g/#/61-proof-system-tradeoffs) | Name Groth16, PLONK and STARKs and introduce the trade-offs. |
 
 ## Proposed motion and print
 
@@ -53,7 +53,7 @@ production deck and print view each have 57 entries.
 | 58 | Keep the six icons in order, replace each claim with its predicate, transform the representations into different wired gates, and bring the outputs to one framework. Isolate `x` and `w` before revealing reducibility. | Six applications, corresponding circuits and the common framework. |
 | 59 | Hold on the puzzle handoff, zoom into each type of unit, focus on the blank cell for the two inputs, and return to the whole board as the constraint families appear. End with the public/private question. | Public board beside the cell, pair and clue equations. |
 | 60 | Keep the mapping in the Alice/audience lane. Show all cells covered before the first request. For each subsequent round show a fresh sealed board before its request, then open only the requested cells. Hold the five distinct answers, chart and properties. | Sealed board and a challenge next to completeness, soundness and zero knowledge. |
-| 61 | Advance 1, 20, 100, 200, 500 before the one-proof question. Send only π across the prove/verify diagram, then return to the six applications and close on the three system names. | The Prove/Verify workflow, including both public-input paths and Alice’s private witness. |
+| 61 | Advance 1, 20, 100, 200, 500 before the one-proof question. Send only π across the prove/verify diagram, then close the reducibility loop on the six applications, their distinct constraints and one general-purpose proof system. | The Prove/Verify workflow, including both public-input paths and Alice’s private witness. |
 
 ## Fixture and source audit
 
@@ -104,12 +104,14 @@ soundness. They explain the simulator intuition, the assumptions and why the
 public puzzle can determine the solution independently of the transcript.
 The Sudoku protocol checks Sudoku directly. The symbolic slide 61 workflow
 assumes system-specific parameters and suitable proving and verification
-material. [Groth16](https://eprint.iacr.org/2016/260) · [PLONK](https://eprint.iacr.org/2019/953) · [STARKs](https://eprint.iacr.org/2018/046)
+material. Its notes distinguish those workflow choices from the zero-knowledge
+property, which alone implies neither noninteractivity nor succinctness.
 
 ## Verification paths
 
 Run `npm run typecheck`, `npm run build`, and
 `npm test -- tests/m6g-staging.spec.ts`. Run `npm test` for the complete browser
 suite. Installed Firefox captures for all holds at 1920×1080, 1280×720 and
-1024×768 and verification logs are under `test-results/visual-review/m6g-staging/`.
+1024×768 and verification logs for the corrected deck are under
+`test-results/visual-review/m6g-61-ending/`.
 Physical projector and dual-display rehearsal are separate review steps.

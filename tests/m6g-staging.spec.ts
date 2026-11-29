@@ -11,7 +11,7 @@ const ids = [
   '59-constraint-view', '59-private-solution', '60-private-permutation', '60-sealed-board', '60-challenge-options',
   '60-first-row', '60-fifth-column', '60-bottom-left-box', '60-original-clues', '60-third-column',
   '60-soundness-bound', '60-zero-knowledge-proof', '61-one-proof', '61-prove-and-verify',
-  '61-general-proof-system', '61-proof-system-tradeoffs',
+  '61-general-proof-system',
 ];
 const pageSection = (id: string) => `.slides > section[id="${id}"]`;
 const current = (page: Page) => page.locator('.reveal.ready section.present');
@@ -37,7 +37,7 @@ async function loadedFonts(element: Element): Promise<void> {
 }
 
 for (const [width, height] of [[1920, 1080], [1280, 720], [1024, 768]]) {
-  test(`all 26 static holds fit and navigate offline at ${width} × ${height}`, async ({ page, context, baseURL }) => {
+  test(`all 25 static holds fit and navigate offline at ${width} × ${height}`, async ({ page, context, baseURL }) => {
     const failures = await prepareOffline(context, baseURL!);
     await page.setViewportSize({ width, height });
     await page.goto(route);
@@ -69,6 +69,8 @@ for (const [width, height] of [[1920, 1080], [1280, 720], [1024, 768]]) {
       expect(metrics.art[3], id).toBeLessThanOrEqual(878);
       expect(metrics.paper).toBe('rgb(255, 255, 255)');
     }
+    await page.keyboard.press('ArrowRight');
+    await expect(current(page)).toHaveAttribute('id', '61-general-proof-system');
     await page.keyboard.press('ArrowLeft');
     await expect(current(page)).toHaveAttribute('id', ids.at(-2)!);
     await expect(page).toHaveURL(`${baseURL}${route}#/${ids.at(-2)}`);
@@ -234,7 +236,9 @@ test('the log chart, properties and one-proof diagram communicate the scoped gua
   await expect(flow.locator('[data-transmitted]')).toHaveCount(1);
   await expect(flow.locator('[data-transmitted]')).toHaveAttribute('data-transmitted', 'proof');
   await expect(flow.locator('[data-transmitted]')).not.toContainText('Private witness');
-  await expect(page.locator('[data-proof-system] .large')).toHaveText(['Groth16', 'PLONK', 'STARKs']);
+  await expect(flow.locator('.notes')).toContainText('suitable setup, parameters, and proving and verification material');
+  await expect(flow.locator('.notes')).toContainText('Zero knowledge alone does not require noninteractivity or succinctness.');
+  await expect(page.locator('.slides > section').last().locator('[data-proof-framework]')).toHaveText('General-purpose proof system');
 });
 
 test('speaker preview, production, print, archives and diagnostics work offline', async ({ page, context, baseURL }) => {

@@ -33,7 +33,7 @@ Owner approves creative direction, visual results and milestones. ChatGPT is the
 - The 26 approved M6e stills remain at `/talk/m6e/`. Production for slides 49–53 and their print pages merged in [PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. Issue #41 closed. The [M6e review guide](src/talk/m6e/REVIEW.md) records approved holds, playback timings and print layouts.
 
 - M6f archives the 10 approved holds for slides 54–57 at `/talk/m6f/`. The [M6f review guide](src/talk/m6f/REVIEW.md) links the holds and lists the playback timings and print compositions for merged PR #44. Issue #43 closed.
-- M6g visual staging at /talk/m6g/ covers slides 58–61 in 26 holds. The [M6g review guide](src/talk/m6g/REVIEW.md) records the authored fixtures and review links. Owner visual review gates later motion and print implementation.
+- M6g visual staging at /talk/m6g/ covers slides 58–61 in 25 approved holds and ends on the six applications returning as distinct constraints. The [M6g review guide](src/talk/m6g/REVIEW.md) records the authored fixtures and review links. Motion and print implementation await separate authorization. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
 
 ## Visual rules (approved)
 

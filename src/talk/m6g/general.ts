@@ -5,9 +5,7 @@ import { repetitionCounts } from './fixtures';
 import { convergingApplications } from './reduction';
 
 const title = 'From Sudoku to Anything';
-const notes = `Say aloud that the discussion and proof exchange are authored and symbolic. The 500-round count recaps the staged Sudoku soundness example rather than running any rounds. This workflow illustrates one general-purpose noninteractive proof system. The verifier reuses the same public relation C and public inputs x as the prover, and receives the proof π. The witness w stays with Alice. The workflow assumes suitable setup, parameters, and proving and verification material for the chosen system. Zero knowledge alone does not require noninteractivity or succinctness.
-
-The examples of proof systems are Groth16, PLONK and STARKs. Discuss trade-offs in proving time, proof size, verification cost and assumptions, including setup where applicable. Their names are examples; they do not imply identical costs or guarantees. Primary references: https://eprint.iacr.org/2016/260, https://eprint.iacr.org/2019/953 and https://eprint.iacr.org/2018/046.`;
+const notes = `Say aloud that the discussion and proof exchange are authored and symbolic. The 500-round count recaps the staged Sudoku soundness example rather than running any rounds. This workflow illustrates one general-purpose noninteractive proof system. The verifier reuses the same public relation C and public inputs x as the prover, and receives the proof π. The witness w stays with Alice. The workflow assumes suitable setup, parameters, and proving and verification material for the chosen system. Zero knowledge alone does not require noninteractivity or succinctness.`;
 
 const exhausted = `${text(800, 206, 'Sudoku rounds', 'annotation muted')}
   ${repetitionCounts.map((count, index) => {
@@ -52,18 +50,10 @@ const workflow = `<g data-public-inputs>
     ${text(1183, 689, 'Verify(C, x, π) = True', 'valid-text')}
   </g>`;
 
-const systems = ['Groth16', 'PLONK', 'STARKs'].map((system, index) => {
-  const x = 330 + index * 470;
-  return `<g data-proof-system="${system}">${text(x, 422, system, 'large public-text')}
-      ${floor(x - 99, x + 99, 464)}</g>`;
-}).join('') + text(800, 623, 'Proving time · Proof size · Verification cost · Assumptions', 'annotation');
-
 export const generalStills = [
   still('61-one-proof', title, 'After hundreds of rounds an exhausted Charlie hears Alice ask for one proof.', exhausted, notes),
   still('61-prove-and-verify', title, 'Both parties use the public relation and inputs. Only the proof goes to Charlie.',
     workflow, notes),
   still('61-general-proof-system', title, 'The six applications now share a general proof system through their distinct constraints.',
     convergingApplications(true), notes),
-  still('61-proof-system-tradeoffs', title, 'Name three proof systems and compare the kinds of trade-offs they make.',
-    systems, notes),
 ] as const;

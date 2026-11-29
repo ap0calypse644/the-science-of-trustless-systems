@@ -46,6 +46,6 @@ These are planning briefs, not open issues or implementation authorization. Keep
 | M6d (#38) | 45–48 | 17 staging holds approved at `f1d3ac1`. M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed. |
 | M6e (#41) | 49–53 | Production and print merged in PR #42 at `93d31f7`. Issue #41 closed. |
 | M6f (#43) | 54–57 | Production and print merged in PR #44 at `2a338e7`. Issue #43 closed. |
-| M6g (#45) | 58–61 | 26 static holds staged for owner visual review. |
+| M6g (#45) | 58–61 | 25 remaining holds approved in draft PR #46. Production awaits separate authorization. |
 
 Shared acceptance: preserve diagnostics and presenter engine; offline local assets; deterministic playback, clean reset/seek/navigation; fixed example consistency and disclosure of authored outputs in notes and verbally; print compositions and desktop Firefox screenshots for owner review. The [canonical M6 checkpoint](docs/m6-creative-checkpoint.md) defines slides 33–48 and the approval gates for later batches. Timing remains flexible within nominal two-hour talk.

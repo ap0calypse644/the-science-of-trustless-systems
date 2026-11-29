@@ -539,7 +539,7 @@ gives the exact cue times and print layouts. [Merged PR #44](https://github.com/
 
 ### M6g visual staging review
 
-Build and start the same preview server, then open the [26 staging holds](http://127.0.0.1:4175/talk/m6g/)
+Build and start the same preview server, then open the [25 staging holds](http://127.0.0.1:4175/talk/m6g/)
 in desktop Firefox. Left and Right step between holds and S opens speaker notes.
 The [M6g review guide](src/talk/m6g/REVIEW.md) links the individual holds, fixture
 audit and proposed motion and print compositions.

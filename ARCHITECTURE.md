@@ -333,7 +333,7 @@ The isolated `/talk/m6f/` review entry has ten static compositions with speaker 
 
 ## M6g visual staging
 
-The separate /talk/m6g/ entry loads 26 static SVG compositions and speaker
+The separate /talk/m6g/ entry loads 25 static SVG compositions and speaker
 notes through the existing staging loader. Shared Sudoku fixtures specify
 the public clues, fixed solution, challenge sets, five staged rounds and
 soundness values. The verifier artwork draws values only for the selected
