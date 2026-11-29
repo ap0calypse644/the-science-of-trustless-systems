@@ -170,12 +170,20 @@ test('historical wirings independently reproduce the staged trace and all five E
     contacts[3], contacts[4], contacts[2], contacts[5], contacts[1], contacts[6],
     contacts[0], contacts[7], contacts[0], contacts[7], contacts[0], contacts[7],
   ]);
+  const signal = page.locator(section('41-signal-path'));
+  const plugboard = signal.locator('[data-component="Plugboard"]');
+  await expect(plugboard.locator('text')).toHaveText(['Plugboard']);
+  await expect(plugboard.locator('.signal-component')).toHaveCount(1);
+  await expect(signal.locator('aside.notes')).toContainText('no plugboard cables');
+  await expect(page.locator(section('41-five-keypresses')).locator('svg.art > .small'))
+    .toHaveText('I · II · III / Reflector B / Rings AAA');
   const press = page.locator('[data-press]');
   await expect(press.locator('.strong')).toHaveText(Array.from(five, (lamp, i) => ['A', 'AA' + alphabet[i + 1], lamp]).flat());
   await expect(page.locator(section('41-recover-message'))).toContainText('Reset to AAA first');
   await expect(page.locator(section('41-recover-message'))).toContainText('Bob recovers AAAAA');
+  await expect(page.locator('[data-setting] .label')).toHaveText(['Rotors · left to right', 'Reflector', 'Starting windows', 'Ring settings']);
   await expect(page.locator('[data-setting] .code')).toHaveText([
-    'I II III', 'I II III', '=', 'B', 'B', '=', 'AAA', 'AAA', '=', 'AAA', 'AAA', '=', 'No cables', 'No cables', '=',
+    'I II III', 'I II III', '=', 'B', 'B', '=', 'AAA', 'AAA', '=', 'AAA', 'AAA', '=',
   ]);
   for (const id of ['40-enigma-reveal', '41-machine-open']) {
     for (const kind of ['key', 'lamp', 'plug']) {
@@ -187,7 +195,8 @@ test('historical wirings independently reproduce the staged trace and all five E
   await expect(page.locator(section('40-fixed-substitution')).locator('[data-letter-row="output"] text')).toHaveText([...'TTTTT']);
   const toy = page.locator(section('40-rotating-substitution'));
   await expect(toy.locator('[data-letter-row="output"] text')).toHaveText([...'TXKRB']);
-  await expect(toy).toContainText('not Enigma ciphertext');
+  await expect(toy.locator('.art')).not.toContainText('not Enigma ciphertext');
+  await expect(toy.locator('aside.notes')).toContainText('T X K R B is not actual Enigma output');
 });
 
 test('speaker notes and the 41-slide production, print, diagnostics and earlier staging routes remain available', async ({ page, context, baseURL }) => {

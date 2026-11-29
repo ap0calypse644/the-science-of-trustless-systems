@@ -61,7 +61,7 @@ export const rotorHolds: readonly Hold[] = [
       const output = ease(advances, i + .59, i + .92);
       move(node, (770 - (400 + i * 185)) * (1 - output), -183 * (1 - output), output);
     });
-    view.all('[data-to-frame] > .caption').forEach((node, i) => arrive(node, ease(p, i === 2 ? .24 : .15, i === 2 ? .49 : .37), 0, 15));
+    view.all('[data-to-frame] > .caption').forEach((node) => arrive(node, ease(p, .15, .37), 0, 15));
     arrive(view.one('[data-to-frame] [data-character="eve"]'), ease(p, .72, .93), 48, 20);
   } },
   { time: 22.5, label: 'Metal wheels, keys and cabinet', still: assembly, motion(view, p) {

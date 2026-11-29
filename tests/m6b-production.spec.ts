@@ -171,9 +171,11 @@ test('fixed E mapping advances to five toy steps, then the paper wheel becomes a
   await seek(page, 10.4);
   await expect(wheel).not.toHaveAttribute('transform', position!);
   await expect(active(page).locator('[data-to-frame] [data-letter-row="output"] [data-slot]').last()).toHaveCSS('opacity', '0');
+  await expect(active(page).locator('svg.art')).not.toContainText('not Enigma ciphertext');
   await seek(page, 15);
   await expect(active(page).locator('[data-letter-row="output"] .strong')).toHaveText([...'TXKRB']);
-  await expect(active(page)).toContainText('not Enigma ciphertext');
+  await expect(active(page).locator('svg.art')).not.toContainText('not Enigma ciphertext');
+  await expect(current(page).locator('aside.notes')).toContainText('T X K R B is not actual Enigma output');
   await seek(page, 25.5);
   await expect(active(page).locator('[data-enigma-machine]')).not.toHaveAttribute('transform', 'translate(535 172) scale(1.08)');
 });
@@ -186,6 +188,7 @@ test('Enigma steps before the signal, takes the inverse route, and lights the or
   await expect(scene.locator('[data-outgoing]')).toHaveCSS('opacity', '0');
   await expect(scene.locator('[data-signal-pulse]')).toHaveCSS('opacity', '0');
   await seek(page, 18);
+  await expect(scene.locator('[data-component="Plugboard"] text')).toHaveText(['Plugboard']);
   await expect(scene.locator('[data-signal-pulse]')).toHaveClass('signal-dot');
   await expect(scene.locator('[data-signal-pulse]')).not.toHaveAttribute('cx', '1442');
   await seek(page, 21.25);
@@ -193,7 +196,11 @@ test('Enigma steps before the signal, takes the inverse route, and lights the or
   await expect(scene.locator('[data-signal-pulse]')).toHaveAttribute('cx', '145');
   await seek(page, 25.5);
   await expect(scene.locator('[data-signal-pulse]')).toHaveClass('signal-dot returning');
+  await seek(page, 28);
+  await expect(scene.locator('[data-component="Plugboard"] text')).toHaveText(['Plugboard']);
+  await expect(current(page).locator('aside.notes')).toContainText('no plugboard cables');
   await seek(page, 31.95);
+  await expect(scene.locator('[data-to-frame] > .small')).toHaveText('I · II · III / Reflector B / Rings AAA');
   const firstPress = scene.locator('[data-press="1"] .strong');
   await expect(firstPress.nth(1)).toHaveText('AAB');
   await expect(firstPress.nth(2)).toHaveCSS('opacity', '0');
@@ -206,6 +213,10 @@ test('Enigma steps before the signal, takes the inverse route, and lights the or
   await expect(scene.locator('[data-reset-window] text')).toHaveText('AAA');
   await seek(page, 56);
   await expect(scene).toContainText('Bob recovers AAAAA');
+  for (const time of [61.8, 65]) {
+    await seek(page, time);
+    await expect(scene.locator('[data-setting] .label')).toHaveText(['Rotors · left to right', 'Reflector', 'Starting windows', 'Ring settings']);
+  }
 });
 
 test('production controls, note receivers, offline assets and 41-sheet print work', async ({ page, context, baseURL }) => {
@@ -258,12 +269,16 @@ test('production controls, note receivers, offline assets and 41-sheet print wor
   await page.goto('/talk/?print');
   await page.emulateMedia({ media: 'print' });
   await expect(page.locator('.print-deck section')).toHaveCount(41);
-  const evidence = ['26! = 403,291', 'Google Books English', 'ZIT → T_E → THE', 'Toy outputs · not Enigma ciphertext', 'AAF'];
+  const evidence = ['26! = 403,291', 'Google Books English', 'ZIT → T_E → THE', 'Toy rotating mechanism', 'AAF'];
   for (const [i, { id }] of slides.entries()) {
     const section = page.locator(`[id="${id}"]`);
     await expect(section).toContainText(evidence[i]);
     const bounds = (await section.locator('.talk-sheet').boundingBox())!;
     expect(bounds.width / bounds.height).toBeCloseTo(16 / 9);
   }
+  await expect(page.locator('[id="40-changing-cipher"]')).not.toContainText('not Enigma ciphertext');
+  const enigmaPrint = page.locator('[id="41-enigma-machine"]');
+  await expect(enigmaPrint.locator('[data-component="Plugboard"] text')).toHaveText(['Plugboard']);
+  await expect(enigmaPrint).not.toContainText(/no (?:plugboard )?cables/i);
   expect(failures).toEqual([]);
 });

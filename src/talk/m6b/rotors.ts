@@ -48,9 +48,8 @@ export const rotorStills = [
       ${text(1000, 425, 'A different mapping', 'caption start')}
       ${text(1000, 469, 'after each step', 'caption start')}
       ${letters(toyRotorLetters, 683, 'gold-tile', 'output')}
-      ${text(800, 794, 'Toy wheel outputs · not Enigma ciphertext', 'caption')}
       ${eve(1358, 568, 1.12, 'confused', 'left')}`,
-    `${history}\n\nPoint out why Eve’s old assumption fails once the mapping changes at each position.`),
+    `${history}\n\nThe illustrative sequence T X K R B is not actual Enigma output. Point out why Eve’s old assumption fails once the mapping changes at each position.`),
   still('40-machine-assembly', title40, 'An exploded drawing links the previous wheel idea to a stylized metal rotor bank and cabinet. Alice appears as a radio operator.',
     `<path class="template" d="M525 305q106 59 106 190 m120-254v260 m213-170q-86 61-117 155 M1133 438q-97 42-134 86"/>
       ${rotorSpool(543, 296, .83)}${rotorSpool(752, 260, .84)}${rotorSpool(963, 301, .85)}
@@ -93,7 +92,7 @@ function trace(): string {
     ${signalComponent(337, 145, 'Rotor I', rotorSpool(337, 509, .40))}
     ${signalComponent(572, 145, 'Rotor II', rotorSpool(572, 509, .40))}
     ${signalComponent(805, 145, 'Rotor III', rotorSpool(805, 509, .40))}
-    ${signalComponent(1059, 177, 'Plugboard', text(1059, 515, 'No cables', 'small'))}
+    ${signalComponent(1059, 177, 'Plugboard')}
     ${text(1408, 373, 'Keyboard', 'label')}${text(1408, 649, 'Lampboard', 'label')}
     <path class="forward" d="M1442 421H145 M156 411l-14 10 14 10"/>
     <path class="returning" d="M145 421Q101 421 101 504T145 587H1442"/>
@@ -144,7 +143,7 @@ export const enigmaStills = [
     `${enigmaNotes}\n\nRead the upper rail from right to left and the dashed lower rail left to right. At the external contacts the forward sequence is A through the plugboard, C after III, D after II, F after I. The reflector returns S. The inverse rotors produce S, then E, then B. The second pass through the uncabled plugboard preserves B and that lamp lights.`),
   still('41-five-keypresses', title41, 'Five A presses start from AAA. The windows advance through AAB, AAC, AAD, AAE and AAF. The lamps spell BDZGO.',
     `${text(800, 240, 'Start at AAA', 'subtitle')}
-      ${text(800, 297, 'I · II · III     /     Reflector B     /     Rings AAA     /     No plugboard cables', 'small')}
+      ${text(800, 297, 'I · II · III     /     Reflector B     /     Rings AAA', 'small')}
       ${pressSequence()}`,
     `${enigmaNotes}\n\nPause after the first press and invite a prediction. In the motion pass, step the window before revealing the lamp for each press.`),
   still('41-recover-message', title41, 'Alice sends BDZGO. Eve hears those letters. Bob resets to identical settings, types the received letters, and reads AAAAA.',
@@ -161,7 +160,7 @@ export const enigmaStills = [
     `${enigmaNotes}\n\nAlice types ${sampleInput} and sends ${sampleOutput}. Bob uses the same rotor and ring settings, resets his window display to AAA and types BDZGO. The lamps return AAAAA because each position’s signal follows the same reciprocal route at the same stepped position. Eve hears the ciphertext.`),
   still('41-matching-settings', title41, 'Alice and Bob start with the same rotor order, reflector, window positions, ring settings and plugboard configuration.',
     `${text(862, 241, 'Alice', 'subtitle')}${text(1265, 241, 'Bob', 'subtitle')}
-      ${settings.map(([label, value], i) => {
+      ${settings.filter(([label]) => label !== 'Plugboard').map(([label, value], i) => {
         const y = 305 + i * 95;
         return `<g data-setting="${label}">
           <path class="rail" d="M163 ${y + 63}H1438"/>

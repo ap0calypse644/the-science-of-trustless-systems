@@ -32,14 +32,13 @@ export const rotorPrint = still('40-changing-cipher', 'What If the Cipher Keeps 
     ${text(395, 533, [...fixedLetter].join('  '), 'strong')}
     ${text(395, 639, 'Toy rotating mechanism', 'label')}
     ${text(395, 712, [...toyRotorLetters].join('  '), 'strong')}
-    ${text(395, 781, 'Toy outputs · not Enigma ciphertext', 'small')}
     ${machine(784, 266, .85)}
     ${text(1134, 779, 'Enigma', 'subtitle')}`, '').composition;
 
 export const enigmaPrint = still('41-enigma-machine', 'The Enigma Machine',
   'The first signal route and all five keypresses with the approved starting settings.',
   `<g transform="translate(120 -30) scale(.85)">${svgArt(enigmaStills[1])}</g>
-    ${text(800, 662, 'Start AAA · Rotors I II III · Reflector B · Rings AAA · No cables', 'label')}
+    ${text(800, 662, 'Start AAA · Rotors I II III · Reflector B · Rings AAA', 'label')}
     ${text(109, 722, 'A press', 'small start')}
     ${text(109, 769, 'Windows', 'small start')}
     ${text(109, 817, 'Lamp', 'small start')}

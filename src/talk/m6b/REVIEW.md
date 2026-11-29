@@ -26,14 +26,14 @@ intended production beats for review.
 | [39D · Plaintext reveal](http://127.0.0.1:4175/talk/m6b/#/39-plaintext-reveal) | Resolve to all five lines, then hold Eve’s question and Alice’s facepalm. |
 | [39E · Same patterns](http://127.0.0.1:4175/talk/m6b/#/39-same-patterns) | Carry the bar lengths over while the labels change. The six leaders remain 42, 35, 13, 12, 12 and 11. |
 | [40A · Fixed substitution](http://127.0.0.1:4175/talk/m6b/#/40-fixed-substitution) | Lift five E tokens from the previous plaintext. Apply the same substitution to each and hold five T tokens. |
-| [40B · Rotating substitution](http://127.0.0.1:4175/talk/m6b/#/40-rotating-substitution) | Step the toy wheel between the five mappings. Reveal T X K R B and keep the illustrative-output caveat visible. |
+| [40B · Rotating substitution](http://127.0.0.1:4175/talk/m6b/#/40-rotating-substitution) | Step the toy wheel between the five mappings. Reveal T X K R B and disclose aloud that the sequence is illustrative. |
 | [40C · Machine assembly](http://127.0.0.1:4175/talk/m6b/#/40-machine-assembly) | Assemble the wheels, wiring, keys and cabinet. Alice changes into a radio operator as the era changes. |
 | [40D · Enigma reveal](http://127.0.0.1:4175/talk/m6b/#/40-enigma-reveal) | Hold the complete machine and shift attention to the three window letters. |
 | [41A · Open machine](http://127.0.0.1:4175/talk/m6b/#/41-machine-open) | Open the same cabinet, identify the four components, and preview the step before signal. |
 | [41B · Signal path](http://127.0.0.1:4175/talk/m6b/#/41-signal-path) | Advance the window to AAB, trace the blue outgoing rail through the uncabled plugboard and rotors III–II–I, then the dashed return through I–II–III to lamp B. |
 | [41C · Five keypresses](http://127.0.0.1:4175/talk/m6b/#/41-five-keypresses) | Begin at AAA. For each A, show the new window first, then the lamp. Land on windows AAB through AAF and output BDZGO. |
 | [41D · Recover message](http://127.0.0.1:4175/talk/m6b/#/41-recover-message) | Send BDZGO. Eve hears it while Bob resets his matching machine to AAA and recovers AAAAA. |
-| [41E · Matching settings](http://127.0.0.1:4175/talk/m6b/#/41-matching-settings) | Line up both operators’ settings, then ask verbally how they share them. |
+| [41E · Matching settings](http://127.0.0.1:4175/talk/m6b/#/41-matching-settings) | Line up rotor order, reflector, starting windows and ring settings. Explain the uncabled plugboard aloud, then ask how the operators share settings. |
 
 ## Print candidates
 
