@@ -1,5 +1,7 @@
 # Architecture
 
+> **Active checkpoint (30 Nov 2026)** - All 63 lecture slide concepts are approved. Slides 1-48 and their print pages remain implemented, approved and merged at baseline `8a905ad`. Slides 49-63 are concept-approved only; see [final creative checkpoint](docs/final-creative-checkpoint.md) for their locked briefs. MPC ends at 48; deleted field-theory slide must not return. Resume M6e visual staging (49-53) on owner authorization, then separately gated M6f (54-57), M6g (58-61), M7 (62-63 and AMA/references), M8 rehearsal/delivery. No new slides implemented yet. Older provisional numbering and status below are historical where conflicting.
+
 M0.2 establishes the Reveal.js shell, local build, and shared Firefox and Chromium smoke tests. The scene and playback behavior below records approved requirements for later milestones. Module boundaries and implementation details remain proposals. Desktop Firefox is the primary presentation and development browser. Playwright's bundled Firefox build is the primary automated target. Chromium is the secondary compatibility target. Desktop Firefox on the presentation machine requires its own manual checks.
 
 ## Presentation policy
