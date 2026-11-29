@@ -5,7 +5,7 @@ const route = '/talk/m6d/';
 const ids = [
   '45-cafe-salaries', '45-trusted-accountant',
   '46-alice-splits', '46-all-three-split', '46-private-exchange', '46-local-sums', '46-announce-sums', '46-same-numbers',
-  '47-three-locks', '47-charlie-on-holiday', '47-any-two',
+  '47-three-locks', '47-any-two',
   '48-bold-cubic', '48-one-point', '48-two-points', '48-three-points', '48-four-points', '48-seven-points', '48-five-remain',
 ];
 const section = (id: string) => `.slides > section[id="${id}"]`;
@@ -34,7 +34,7 @@ async function offline(context: BrowserContext, baseURL: string): Promise<string
 }
 
 for (const [width, height] of [[1920, 1080], [1280, 720], [1024, 768]]) {
-  test(`18 stills navigate offline and fit at ${width} × ${height}`, async ({ page, context, baseURL }) => {
+  test(`17 stills navigate offline and fit at ${width} × ${height}`, async ({ page, context, baseURL }) => {
     const failures = await offline(context, baseURL!);
     await page.setViewportSize({ width, height });
     await page.goto(route);
@@ -145,18 +145,17 @@ test('all shares and private routes have the approved ownership and each share i
   ));
 });
 
-test('Charlie’s remaining lock keeps the chest shut and all three distinct pairs satisfy the desired rule', async ({ page }) => {
+test('the three-lock chest leads directly to the any-two policy', async ({ page }) => {
   await page.goto(`${route}#/47-three-locks`);
+  const present = page.locator('section.present');
   const first = page.locator(section('47-three-locks'));
+  await expect(present).toHaveAttribute('id', '47-three-locks');
   await expect(first.locator('[data-chest-lock][data-lock-state="closed"]')).toHaveCount(3);
   const shapes = await first.locator('[data-key-owner] > path:first-child').evaluateAll((nodes) => nodes.map((node) => node.getAttribute('d')));
   expect(new Set(shapes).size).toBe(3);
-  const holiday = page.locator(section('47-charlie-on-holiday'));
-  await expect(holiday.locator('[data-chest]')).toHaveAttribute('data-chest', 'closed');
-  await expect(holiday.locator('[data-chest-lock][data-lock-state="open"]')).toHaveCount(2);
-  await expect(holiday.locator('[data-chest-lock][data-lock-state="closed"]')).toHaveAttribute('data-chest-lock', 'Charlie');
-  await expect(holiday.locator('[data-beach] [data-key-owner]')).toHaveAttribute('data-key-owner', 'Charlie');
-  await expect(holiday.locator('[data-vacationer="Charlie"] .sunglasses')).toHaveCount(1);
+  await expect(page.locator(section('47-charlie-on-holiday'))).toHaveCount(0);
+  await page.keyboard.press('ArrowRight');
+  await expect(present).toHaveAttribute('id', '47-any-two');
   const policy = page.locator(section('47-any-two'));
   await expect(policy.locator('[data-chest-lock][data-lock-state="closed"]')).toHaveCount(3);
   expect(await policy.locator('[data-allowed-pair]').evaluateAll((nodes) => nodes.map((node) =>
@@ -164,6 +163,9 @@ test('Charlie’s remaining lock keeps the chest shut and all three distinct pai
     ['Alice', 'Bob'], ['Alice', 'Charlie'], ['Bob', 'Charlie'],
   ]);
   await expect(policy.locator('.art')).toContainText('One person alone is insufficient.');
+  await expect(policy.locator('.notes')).toContainText('if one key were unavailable');
+  await page.keyboard.press('ArrowLeft');
+  await expect(present).toHaveAttribute('id', '47-three-locks');
 });
 
 test('exact polynomial coefficients prove every intersection and all four-point subsets are unique', () => {

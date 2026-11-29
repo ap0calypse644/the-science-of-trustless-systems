@@ -28,7 +28,7 @@ Owner approves creative direction, visual results and milestones. ChatGPT is the
 
 - M6c production and the speaker-preview synchronization fix merged in PR #37 at `16f1bb1`. Issue #36 closed. The nine approved [M6c review stills](src/talk/m6c/REVIEW.md) remain at `/talk/m6c/`.
 
-- Issue #38 authorizes 18 M6d stills for slides 45–48 at `/talk/m6d/`. The [review guide](src/talk/m6d/REVIEW.md) includes the exact graph sequence and motion and print proposals. Owner visual approval gates production.
+- The owner approved the 17 retained M6d stills for slides 45–48 at `/talk/m6d/`. The [review guide](src/talk/m6d/REVIEW.md) includes the exact graph sequence and motion and print proposals. Production requires separate authorization.
 
 ## Visual rules (approved)
 

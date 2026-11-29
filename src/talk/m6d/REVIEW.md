@@ -2,7 +2,7 @@
 
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort`, then open the
 [staging deck](http://127.0.0.1:4175/talk/m6d/) in desktop Firefox. Left and Right move
-through the 18 stills. S opens the speaker notes. [Owner authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38)
+through the 17 stills. S opens the speaker notes. [Staging authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) · [Owner approval and correction](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257167034)
 
 | Hold | Visual beat |
 | --- | --- |
@@ -15,8 +15,7 @@ through the 18 stills. S opens the speaker notes. [Owner authorization](https://
 | [46E](http://127.0.0.1:4175/talk/m6d/#/46-announce-sums) | They announce their local totals, which add to 12000 for an average of 4000. |
 | [46F](http://127.0.0.1:4175/talk/m6d/#/46-same-numbers) | Regroup the same cards by origin. The original totals still add to 12000. |
 | [47A](http://127.0.0.1:4175/talk/m6d/#/47-three-locks) | Three distinct keys match three independently required padlocks. |
-| [47B](http://127.0.0.1:4175/talk/m6d/#/47-charlie-on-holiday) | Alice and Bob unlock theirs. Charlie is on holiday in sunglasses, and his lock still keeps the chest shut. |
-| [47C](http://127.0.0.1:4175/talk/m6d/#/47-any-two) | The chest requires all three. The desired policy accepts any pair. |
+| [47B](http://127.0.0.1:4175/talk/m6d/#/47-any-two) | The chest requires all three. The desired policy accepts any pair. |
 | [48A](http://127.0.0.1:4175/talk/m6d/#/48-bold-cubic) | One bold cubic with zero marked points. |
 | [48B](http://127.0.0.1:4175/talk/m6d/#/48-one-point) | One marked point and eight dotted alternatives. |
 | [48C](http://127.0.0.1:4175/talk/m6d/#/48-two-points) | Two marked points and six new dotted alternatives through both. |
@@ -29,7 +28,7 @@ through the 18 stills. S opens the speaker notes. [Owner authorization](https://
 
 - **45** Let the private thoughts appear while Bob proposes the average. Pause on the refusal, then route three envelopes privately to the accountant. Reveal their receipt sheet and the spoken average, then Alice’s question. Print the café problem beside the intermediary.
 - **46** Split Alice’s number into three and repeat for Bob and Charlie. Use the same nine labeled cards during the six private sends, leaving the diagonal cards with their owners. Pause for a verbal prediction before displaying the local sums. Move only the local totals into the public calculation, then bring back the same cards grouped by origin. Print the exchange matrix and totals.
-- **47** Show the three individual locks and keys, then open Alice’s and Bob’s locks while the lid stays shut. Reveal Charlie at the beach. Keep the physical chest on the all-three side while revealing each permitted pair on the desired-policy side. Print the chest and holiday beside the threshold contrast.
+- **47** Show the three keys and their matching locks on the closed chest. Move directly to the threshold comparison with the closed chest on the all-three side and the three permitted pairs on the desired-policy side. Print the closed chest and distinct keys beside the threshold comparison.
 - **48** Draw the bold curve once and keep it in every hold. Before adding the second, third or fourth marker, clear all dotted curves from the preceding hold. Draw the new dotted set only after the corresponding marker is in place. At four points keep the bold curve alone, add three markers on it, then remove the two pre-existing markers at x = −2 and x = 3. Print the fan-to-uniqueness progression and the 7→5 comparison.
 
 ## Interpolation and teaching notes
@@ -55,8 +54,8 @@ threshold over real numbers. [Ben-Or, Goldwasser and Wigderson, STOC 1988](https
 Original concept images were unavailable in the repository and issue. The
 stills follow the approved written checkpoint. The café, recurring characters,
 envelopes and local Kalam and Patrick Hand fonts are from the existing
-illustration library. The accountant worksheet, routing diagrams, chest,
-beach vignette and graph are original editable SVG. [Canonical checkpoint](../../../docs/m6-creative-checkpoint.md) · [Font notices](../../review/fonts/)
+illustration library. The accountant worksheet, routing diagrams, chest
+and graph are original editable SVG. [Canonical checkpoint](../../../docs/m6-creative-checkpoint.md) · [Font notices](../../review/fonts/)
 
 Run `npm test -- tests/m6d-staging.spec.ts` for Firefox and Chromium checks.
 The draft PR records the capture locations, regression results and review limits.

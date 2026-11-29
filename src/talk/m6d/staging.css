@@ -52,16 +52,6 @@
 .m6d-sheet .art .chest-pin { fill: #5a6070; stroke: none; }
 .m6d-sheet .art .policy-shackle { stroke: #5d6268; stroke-width: 10px; }
 .m6d-sheet .art .token-cut { fill: white; stroke: var(--origin); stroke-width: 3px; }
-.m6d-sheet .art .beach-line { stroke: #b3a58e; stroke-width: 3.5px; }
-.m6d-sheet .art .beach-wave { stroke: #6d93a9; stroke-width: 3.5px; }
-.m6d-sheet .art .umbrella { fill: #e8def0; stroke: #69537c; }
-.m6d-sheet .art .umbrella-rib { stroke: #69537c; stroke-width: 4px; }
-.m6d-sheet .art .lounger { stroke: #806443; stroke-width: 8px; }
-.m6d-sheet .art .reclining-pose { stroke-width: 5px; }
-.m6d-sheet .art .sunglasses { fill: #242637; stroke: #242637; stroke-width: 4px; }
-.m6d-sheet .art [data-vacationer] [data-part="torso"],
-.m6d-sheet .art [data-vacationer] [data-part$="-arm"],
-.m6d-sheet .art [data-vacationer] [data-part$="-leg"] { display: none; }
 
 .m6d-sheet .art .graph-grid { stroke: #e0e2e6; stroke-width: 2px; }
 .m6d-sheet .art .graph-axis { stroke: #9da1aa; stroke-width: 2.8px; }

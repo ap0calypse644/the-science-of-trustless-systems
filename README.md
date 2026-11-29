@@ -480,7 +480,7 @@ for the internal pauses and print compositions. Production merged in PR #37. [Me
 ### M6d visual staging review
 
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort`.
-Open the [18 M6d stills](http://127.0.0.1:4175/talk/m6d/) in desktop Firefox.
+Open the [17 M6d stills](http://127.0.0.1:4175/talk/m6d/) in desktop Firefox.
 Left and Right change holds. S opens speaker notes. The [review guide](src/talk/m6d/REVIEW.md)
 links each hold and records the interpolation data, motion plan and print candidates.
-Owner visual approval gates production. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38)
+The owner approved the retained stills. Production requires separate authorization. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) · [Owner approval and correction](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257167034)

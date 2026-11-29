@@ -43,6 +43,6 @@ These are planning briefs, not open issues or implementation authorization. Keep
 | M6a (#32) | 33–36 | Owner-approved production merged in PR #33 at `bf7088b`. Issue #32 closed. |
 | M6b (#34) | 37–41 | Stills approved at `8725006`. Production merged in PR #35 at `68b94df`. Issue #34 closed. |
 | M6c (#36) | 42–44 | Stills approved at `ab43727`. Production and the speaker-preview synchronization fix merged in PR #37 at `16f1bb1`. Issue #36 closed. |
-| M6d (#38) | 45–48 | 18 visual staging holds for salary splitting, threshold intuition and cubic interpolation. Owner visual approval gates production. |
+| M6d (#38) | 45–48 | 17 approved visual staging holds for salary splitting, threshold intuition and cubic interpolation. Production requires separate authorization. |
 
 Shared acceptance: preserve diagnostics and presenter engine; offline local assets; deterministic playback, clean reset/seek/navigation; fixed example consistency and disclosure of authored outputs in notes and verbally; print compositions and desktop Firefox screenshots for owner review. The [canonical M6 checkpoint](docs/m6-creative-checkpoint.md) defines slides 33–48 and the approval gates for later batches. Timing remains flexible within nominal two-hour talk.
