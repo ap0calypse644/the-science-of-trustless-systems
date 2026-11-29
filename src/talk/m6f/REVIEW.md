@@ -6,9 +6,10 @@ and Right move between holds. S opens notes. [Issue #43](https://github.com/ap0c
 
 The ten stills follow the proposed 3 + 5 + 1 + 1 grouping. Slide 55 gives the
 first substitution its own hold before the remaining examples and the tally.
-Slide 56 uses one static, fully expanded formula with the compatibility
-condition under it. The original approved concept images were unavailable
-in the checkout and task inputs. The stills follow the locked written brief.
+Slide 56 uses one static, fully expanded expression for a root. Its branch
+pairing and exceptional cases are in the speaker notes. The original approved
+concept images were unavailable in the checkout and task inputs. The stills
+follow the locked written brief.
 [Final creative checkpoint](../../../docs/final-creative-checkpoint.md)
 
 | Hold | Visual beat |
@@ -30,7 +31,7 @@ in the checkout and task inputs. The stills follow the locked written brief.
 | --- | --- | --- |
 | 54 | Pause after the request. Bring the full card forward, then fade its values and portrait as the age predicate takes focus. Leave the question open. | Final age dilemma with the muted ID silhouette and predicate. |
 | 55 | Present the challenge, then stage the desk struggle, lightbulb, quill and locking beats. Hold the first verified substitution, accelerate the later answers and tally, and settle on the two figures with the method sealed. | Fior’s challenge beside the first verified classroom example and the locked method. |
-| 56 | Use the static composition, with any brief reveal subject to later approval. | Full expanded formula and visible branch rule. |
+| 56 | Use the static composition, with any brief reveal subject to later approval. | The fully expanded formula and the two small figures. |
 | 57 | Use the static six-case composition. | Same six claims and privacy captions. |
 
 ## Technical and historical notes

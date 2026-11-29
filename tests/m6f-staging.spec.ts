@@ -143,15 +143,17 @@ test('expanded formula solves nonmonic, repeated, zero-radicand, and complex cas
   await page.goto(`${route}#/56-expanded-cubic-formula`);
   const art = page.locator(section('56-expanded-cubic-formula'));
   await expect(art.locator('[data-general-cubic]')).toContainText('ax³ + bx² + cx + d = 0');
-  await expect(art.locator('[data-cubic-term="plus"] .symbol').first()).toHaveText('−b + ωᵏ');
-  await expect(art.locator('[data-cubic-term="minus"] .symbol').first()).toHaveText('+ ω⁻ᵏ');
+  await expect(art.locator('[data-cubic-term="plus"] .symbol').first()).toHaveText('−b +');
+  await expect(art.locator('[data-cubic-term="minus"] .symbol').first()).toHaveText('+');
   for (const [i, sign] of ['+', '−'].entries()) {
     await expect(art.locator('[data-cubic-radicand]').nth(i).locator('text')).toHaveText([
       '−2b³ + 9abc − 27a²d', sign, '(2b³ − 9abc + 27a²d)² − 4(b² − 3ac)³', '2',
     ]);
   }
-  await expect(art.locator('[data-expanded-formula] > .formula-prefix')).toHaveText(['xₖ =', '3a']);
-  await expect(art.locator('[data-branch-rule]')).toContainText('product is b² − 3ac');
+  await expect(art.locator('[data-expanded-formula] > .formula-prefix')).toHaveText(['x =', '3a']);
+  await expect(art.locator('.art')).not.toContainText(/Δ|ω|xₖ|Choose the two cube roots|k = 0/);
+  await expect(art.locator('[data-scholar="Tartaglia"], [data-scholar="Fior"]')).toHaveCount(2);
+  await expect(art.locator('.notes')).toContainText('UV=Δ₀');
   await expect(art.locator('.notes')).toContainText('uv=−p/3');
   await expect(art.locator('.notes')).toContainText('both radicands are zero');
   await expect(art.locator('.notes')).toContainText('repeated roots');
