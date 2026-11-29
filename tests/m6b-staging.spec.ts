@@ -199,7 +199,7 @@ test('historical wirings independently reproduce the staged trace and all five E
   await expect(toy.locator('aside.notes')).toContainText('T X K R B is not actual Enigma output');
 });
 
-test('speaker notes and the 41-slide production, print, diagnostics and earlier staging routes remain available', async ({ page, context, baseURL }) => {
+test('speaker notes and the 44-slide production, print, diagnostics and earlier staging routes remain available', async ({ page, context, baseURL }) => {
   const failures = await offline(context, baseURL!);
   const current = page.locator('section.present');
   await page.goto(`${route}#/41-signal-path`);
@@ -211,9 +211,9 @@ test('speaker notes and the 41-slide production, print, diagnostics and earlier 
   await speaker.close();
   await page.goto('/talk/#/36-caesar-cipher');
   await expect(current).toHaveAttribute('id', '36-caesar-cipher');
-  await expect(page.locator('.slides > section')).toHaveCount(41);
+  await expect(page.locator('.slides > section')).toHaveCount(44);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(41);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(44);
   for (const path of ['/', '/review/', '/library/', '/engine/']) {
     const response = await page.goto(path);
     expect(response?.ok(), path).toBe(true);

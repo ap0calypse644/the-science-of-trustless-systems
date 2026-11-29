@@ -1,7 +1,7 @@
 import { expressions, poses } from '../../illustration/geometry';
 import type { Expression } from '../../illustration/character';
 
-type EveExpression = Extract<Expression, 'suspicious' | 'confused' | 'excited'>;
+type EveExpression = Extract<Expression, 'suspicious' | 'confused' | 'excited' | 'stand'>;
 
 /** The hood and triangular clasp identify Eve independently of color and pose. */
 export function eve(x: number, y: number, scale: number, expression: EveExpression, facing: 'left' | 'right' = 'right'): string {

@@ -325,9 +325,46 @@ test('production runs offline with local fonts and synchronized speaker previews
   await page.keyboard.press('ArrowRight');
   await expect(speaker.getByText(/Inspection diagnostic: seek backwards/)).toBeVisible();
   await expect(preview.locator('section.present')).toHaveAttribute('id', 'ledger');
+  await expect(page.locator('section.present')).toHaveAttribute('id', 'ledger');
   await expect(preview.locator('.presenter')).toBeHidden();
   await speaker.close();
   expect(unexpected).toEqual([]);
+});
+
+test('speaker snapshots do not echo navigation, while deliberate preview navigation still reaches the presenter', async ({ page }) => {
+  await openEngine(page);
+  const opened = page.waitForEvent('popup');
+  await page.keyboard.press('s');
+  const speaker = await opened;
+  await expect(speaker.getByText(/Delivery diagnostic: use the named beats/)).toBeVisible();
+  const preview = speaker.frameLocator('#current-slide iframe');
+  await expect(preview.locator('section.present')).toHaveAttribute('id', 'envelope');
+
+  const echoed = await speaker.evaluate(() => new Promise<string[]>((resolve) => {
+    const iframe = document.querySelector<HTMLIFrameElement>('#current-slide iframe')!;
+    const events: string[] = [];
+    const observe = (event: MessageEvent) => {
+      if (event.source !== iframe.contentWindow || typeof event.data !== 'string') return;
+      const { eventName, method } = JSON.parse(event.data);
+      if (eventName === 'callback' && method === 'getState') {
+        window.removeEventListener('message', observe);
+        resolve(events);
+      } else if (eventName === 'slidechanged') events.push(eventName);
+    };
+    const send = (method: string, args: unknown[]) => iframe.contentWindow!.postMessage(JSON.stringify({ method, args }), location.origin);
+    window.addEventListener('message', observe);
+    send('setState', [{ indexh: 1, indexv: 0 }]);
+    send('getState', []);
+  }));
+  expect(echoed).toEqual([]);
+  await expect(preview.locator('section.present')).toHaveAttribute('id', 'static');
+  await expect(page.locator('section.present')).toHaveAttribute('id', 'envelope');
+
+  await speaker.evaluate(() => document.querySelector<HTMLIFrameElement>('#current-slide iframe')!.contentWindow!
+    .postMessage(JSON.stringify({ method: 'right', args: [] }), location.origin));
+  await expect(page.locator('section.present')).toHaveAttribute('id', 'ledger');
+  await expect(speaker.getByText(/Inspection diagnostic: seek backwards/)).toBeVisible();
+  await speaker.close();
 });
 
 for (const size of [{ width: 1920, height: 1080 }, { width: 1280, height: 720 }, { width: 1024, height: 768 }]) {

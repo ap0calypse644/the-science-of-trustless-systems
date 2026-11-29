@@ -26,13 +26,17 @@ function wheelRing(radius: number, turns: number, kind: 'outer' | 'inner', marke
   </g>`;
 }
 
-function wheel(shifted: boolean): string {
-  return `<g data-wheel transform="translate(533 490)">
-    <circle class="outer-rim" r="328"/><circle class="inner-rim" r="257"/><circle class="hub-ring" r="181"/>
+export function wheelFace(shifted: boolean): string {
+  return `<circle class="outer-rim" r="328"/><circle class="inner-rim" r="257"/><circle class="hub-ring" r="181"/>
     ${wheelRing(295, 0, 'outer', shifted ? [0, 1, 2, 23] : [0, 1, 2])}
     ${wheelRing(219, shifted ? 3 : 0, 'inner', shifted ? [0, 3, 4, 5] : [0, 1, 2])}
     <path class="wheel-index" d="M-8-334 0-322 8-334Z"/>
-    ${text(0, 18, shifted ? 'Key = 3' : 'Key = 0', 'wheel-key')}
+    ${text(0, 18, shifted ? 'Key = 3' : 'Key = 0', 'wheel-key')}`;
+}
+
+function wheel(shifted: boolean): string {
+  return `<g data-wheel transform="translate(533 490)">
+    ${wheelFace(shifted)}
   </g>
   <path class="legend-out" d="M865 339h72"/>${text(967, 353, 'Outer ring · plaintext', 'legend start')}
   <path class="legend-in" d="M865 414h72"/>${text(967, 428, 'Inner ring · ciphertext', 'legend start')}

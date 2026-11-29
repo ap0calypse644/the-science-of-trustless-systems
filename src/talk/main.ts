@@ -16,7 +16,8 @@ const staging = root.hasAttribute('data-staging');
 const print = !staging && params.has('print');
 const stage = root.dataset.staging;
 const m5a = stage === 'm5a' ? await import('./m5a/stills') : undefined;
-const review = stage === 'm6b' ? await import('./m6b/stills')
+const review = stage === 'm6c' ? await import('./m6c/stills')
+  : stage === 'm6b' ? await import('./m6b/stills')
   : stage === 'm6a' ? await import('./m6a/stills')
   : stage === 'm5h' ? await import('./m5h/stills')
   : stage === 'm5g' ? await import('./m5g/stills')
