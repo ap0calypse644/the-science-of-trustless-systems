@@ -47,14 +47,17 @@ for (const [width, height] of [[1920, 1080], [1280, 720], [1024, 768]]) {
     for (const [index, id] of ids.entries()) {
       if (index) await page.keyboard.press('ArrowRight');
       await expect(present).toHaveAttribute('id', id);
+      await expect(present.locator('.m6d-sheet > h1')).toHaveCount(id.startsWith('45-') ? 0 : 1);
       const size = await present.locator('.m6d-sheet').evaluate((sheet) => {
         const canvas = sheet.getBoundingClientRect();
-        const title = sheet.querySelector('h1')!.getBoundingClientRect();
+        const title = sheet.querySelector('h1')?.getBoundingClientRect();
         const art = sheet.querySelector('svg')!.getBBox();
         return {
           canvas: [canvas.left, canvas.top, canvas.right, canvas.bottom],
-          titleSides: [title.left - canvas.left, canvas.right - title.right],
-          titleBottom: 900 * (title.bottom - canvas.top) / canvas.height,
+          title: title ? {
+            sides: [title.left - canvas.left, canvas.right - title.right],
+            bottom: 900 * (title.bottom - canvas.top) / canvas.height,
+          } : null,
           art: [art.x, art.y, art.x + art.width, art.y + art.height],
           background: getComputedStyle(sheet).backgroundColor,
         };
@@ -62,9 +65,9 @@ for (const [width, height] of [[1920, 1080], [1280, 720], [1024, 768]]) {
       expect(Math.min(size.canvas[0], size.canvas[1]), id).toBeGreaterThanOrEqual(-1);
       expect(size.canvas[2], id).toBeLessThanOrEqual(width + 1);
       expect(size.canvas[3], id).toBeLessThanOrEqual(height + 1);
-      expect(Math.min(...size.titleSides), id).toBeGreaterThan(12);
+      if (size.title) expect(Math.min(...size.title.sides), id).toBeGreaterThan(12);
       expect(size.art[0], id).toBeGreaterThan(55);
-      expect(size.art[1], id).toBeGreaterThan(size.titleBottom + 15);
+      expect(size.art[1], id).toBeGreaterThan((size.title?.bottom ?? 110) + 15);
       expect(size.art[2], id).toBeLessThan(1545);
       expect(size.art[3], id).toBeLessThan(879);
       expect(size.background).toBe('rgb(255, 255, 255)');

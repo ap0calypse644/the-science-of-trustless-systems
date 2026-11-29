@@ -4,7 +4,6 @@ import { cafeRoom, cafeTable, speech } from '../m5c/art';
 import { still, text } from './art';
 import { average, participants, salaries } from './salaries';
 
-const title = 'How Much Do You Earn?';
 const notes = `Disclose aloud that the salaries, the café story and the average are authored in neutral units. The audience sees all three thought bubbles. Alice, Bob and Charlie only see their own numbers. The trusted accountant receives all three inputs privately and announces only the average.
 
 Ask what the accountant has learned, then ask who else could derive a salary from the average. Someone who already knows the other two salaries can calculate the third. Even a correct aggregate can reveal information. Leave Alice’s question open.`;
@@ -79,6 +78,6 @@ function accountant(): string {
 }
 
 export const salaryStills = [
-  still('45-cafe-salaries', title, 'Bob proposes finding their average salary. Alice and Charlie keep their salaries private. The three thought bubbles are visible only to the audience.', cafe(), notes),
-  still('45-trusted-accountant', title, 'The accountant privately receives all three salaries and announces 4000. The group sees that the accountant now knows every salary, and Alice asks if they can calculate the average without revealing the individual amounts.', accountant(), notes),
+  still('45-cafe-salaries', null, 'Bob proposes finding their average salary. Alice and Charlie keep their salaries private. The three thought bubbles are visible only to the audience.', cafe(), notes),
+  still('45-trusted-accountant', null, 'The accountant privately receives all three salaries and announces 4000. The group sees that the accountant now knows every salary, and Alice asks if they can calculate the average without revealing the individual amounts.', accountant(), notes),
 ] as const;
