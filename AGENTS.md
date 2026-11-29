@@ -1,6 +1,6 @@
 # Repository agent instructions
 
-> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. The owner approved all 16 M6a staging stills and authorized production of slides 33–36 in [draft PR #33](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/33#issuecomment-7249086739). Production is pending owner visual and motion approval and technical review. Earlier Part II numbering and implementation gates below are historical. Later batches require separate authorization.
+> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088b`. The owner approved all 20 M6b stills at `8725006` and authorized production of slides 37–41. Production awaits owner visual and motion approval and technical review. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/35#issuecomment-7254600563) Earlier implementation gates below are historical. Later batches require separate authorization.
 
 
 ## Scope and review gates

@@ -4,7 +4,7 @@ M0.2 establishes the Reveal.js shell, local build, and shared Firefox and Chromi
 
 ## Presentation policy
 
-Owner decision (25 Nov 2026): the lecture uses static or presenter-paced scripted animated slides only. No live audience/presenter inputs that change the educational model, branching buttons, live cryptographic computations or worker searches are required. Preserve ordinary playback/navigation/seek/reset controls, verbal audience predictions, local offline operation and editable art. Use internally consistent authored examples. Identify simulated outputs in speaker notes and prompt the presenter to disclose them verbally. Keep substantive technical labels and essential toy-model caveats on slides. This supersedes earlier interactive and real-computation requirements. Issue #18 covers the separately reviewed scripted conversion of slide 6 and preserves archived diagnostic and staging routes. M5d is approved and merged in PR #21; #20 closed. M5e production is approved and merged in PR #23; #22 closed. M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production is in draft PR #33 for review. Later batches require separate authorization.
+Owner decision (25 Nov 2026): the lecture uses static or presenter-paced scripted animated slides only. No live audience/presenter inputs that change the educational model, branching buttons, live cryptographic computations or worker searches are required. Preserve ordinary playback/navigation/seek/reset controls, verbal audience predictions, local offline operation and editable art. Use internally consistent authored examples. Identify simulated outputs in speaker notes and prompt the presenter to disclose them verbally. Keep substantive technical labels and essential toy-model caveats on slides. This supersedes earlier interactive and real-computation requirements. Issue #18 covers the separately reviewed scripted conversion of slide 6 and preserves archived diagnostic and staging routes. M5d is approved and merged in PR #21; #20 closed. M5e production is approved and merged in PR #23; #22 closed. M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production merged in PR #33. M6b production is in draft PR #35 for owner visual and motion review. Later batches require separate authorization.
 
 ## Responsibilities
 
@@ -290,8 +290,8 @@ their groups move. The presenter engine still owns playback and teardown.
 
 ## M6a production review
 
-Draft PR #33 registers the static board and three animated scenes in the
-36-slide presentation. The independent `/talk/m6a/` route remains a
+PR #33 added the static board and three animated scenes to the
+presentation. The independent `/talk/m6a/` route remains a
 16-still reference. Both routes use the same editable art and local styles.
 The scenes use the existing checkpoint renderer and playback lifecycle.
 Between holds, the first ledger column moves while the shared rows stay
@@ -300,3 +300,14 @@ moves the individual ring and strip letters. The traces reveal fixed message
 glyphs and authored inverse trials from absolute elapsed time. The board and
 linked ledger serve as print compositions. Slides 35 and 36 use dedicated
 story and cipher summaries. [Production review](README.md#m6a-production-review)
+
+## M6b production review
+
+Five scenes use the existing absolute-time checkpoint renderer. The
+20 approved compositions stay available in the independent `/talk/m6b/`
+deck and match the named primary production holds. The scripted
+intermediate frames move letter tiles and cabinet parts, read an authored
+counting prefix, carry equivalent bar widths, and step through fixed
+Enigma contacts. Interior pauses use the same time-derived renderer.
+The five print compositions use the existing print scaling.
+[Production timing and review](README.md#m6b-production-review)

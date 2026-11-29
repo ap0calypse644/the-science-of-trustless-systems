@@ -1,0 +1,66 @@
+.talk-sheet.m6b-sheet h1 {
+  top: 38px;
+  font-size: 80px;
+  white-space: nowrap;
+}
+
+.m6b-sheet .art { --stroke: 4px; }
+.m6b-sheet .art .start { text-anchor: start; }
+.m6b-sheet .art .end { text-anchor: end; }
+.m6b-sheet .art .label { font: 600 29px var(--support); }
+.m6b-sheet .art .caption { font-size: 36px; }
+.m6b-sheet .art .subtitle { font: 400 46px Kalam, var(--support); }
+.m6b-sheet .art .small { font: 500 24px var(--support); }
+.m6b-sheet .art .strong { font: 700 48px var(--support); }
+.m6b-sheet .art .equation { font: 600 58px var(--support); }
+.m6b-sheet .art .glyph { font: 600 28px ui-monospace, monospace; }
+.m6b-sheet .art .code { font: 600 36px ui-monospace, monospace; }
+.m6b-sheet .art .message-line { font: 500 33px ui-monospace, monospace; }
+.m6b-sheet .art .compact { font-size: 27px; }
+.m6b-sheet .art .letter-mark { fill: #865313; font-weight: 800; text-decoration: underline; }
+.m6b-sheet .art .blue-letters { fill: #304f70; }
+.m6b-sheet .art .letter-page { fill: #fffaf0; stroke: #ad957b; stroke-width: 3px; }
+.m6b-sheet .art .scrap { fill: #f5ecd9; stroke: #9b876f; stroke-width: 2.7px; }
+.m6b-sheet .art .guide { stroke: #55718a; stroke-width: 3px; }
+.m6b-sheet .art .shuffle-guide { stroke: #9b7938; stroke-width: 3px; }
+.m6b-sheet .art .template { stroke: #aba7a0; stroke-dasharray: 6 6; }
+.m6b-sheet .art .rail { stroke: #b6b1ab; stroke-width: 2px; }
+.m6b-sheet .art .neutral { fill: #f1efeb; stroke: #a09a91; stroke-width: 2px; }
+.m6b-sheet .art .blue-tile { fill: #e8f1f8; stroke: #7791a7; stroke-width: 2px; }
+.m6b-sheet .art .gold-tile { fill: #f9e5ad; stroke: #a58142; stroke-width: 2.5px; }
+.m6b-sheet .art .violet-tile { fill: #efe9f5; stroke: #8b76a4; stroke-width: 2.5px; }
+.m6b-sheet .art .grid { stroke: #dedbd6; stroke-width: 2px; }
+.m6b-sheet .art .bar-blue { fill: #6e91b1; stroke: none; }
+.m6b-sheet .art .bar-gold { fill: #c49647; stroke: none; }
+.m6b-sheet .art .bar-muted { fill: #959fac; stroke: none; }
+.m6b-sheet .art .bar-zero { stroke: #959fac; stroke-width: 3px; }
+.m6b-sheet .art .chart-count { font: 600 25px var(--support); font-variant-numeric: tabular-nums; }
+.m6b-sheet .art .book { fill: #ece6da; stroke: #71675b; stroke-width: 3px; }
+.m6b-sheet .art .book-edge { fill: #e4edf5; stroke: #687e91; stroke-width: 3px; }
+.m6b-sheet .art .bulb { fill: #fff0b7; stroke: #9d732a; stroke-width: 3px; }
+.m6b-sheet .art .casing { fill: #bf9d76; stroke: #5b4735; }
+.m6b-sheet .art .wood-side { fill: #9c7857; stroke: #5b4735; }
+.m6b-sheet .art .metal { fill: #d1d8d8; stroke: #525c5e; }
+.m6b-sheet .art .dark-metal { fill: #535b5c; stroke: #3c4143; }
+.m6b-sheet .art .metal-detail { stroke: #535e63; stroke-width: 3px; }
+.m6b-sheet .art .dark-detail { stroke: #b6bcbd; stroke-width: 2px; }
+.m6b-sheet .art .wheel-cover { fill: #a8b2b3; stroke: #525c5e; }
+.m6b-sheet .art .key-face { fill: #ecede9; stroke: #3e494e; stroke-width: 2px; }
+.m6b-sheet .art .lamp-face { fill: #d7dfdb; stroke: #485355; stroke-width: 2px; }
+.m6b-sheet .art .machine-glyph { font: 700 23px var(--support); }
+.m6b-sheet .art .plug { fill: #333a3c; stroke: #646c6e; stroke-width: 1.6px; }
+.m6b-sheet .art .forward { stroke: #426d96; stroke-width: 5px; }
+.m6b-sheet .art .returning { stroke: #865998; stroke-width: 5px; stroke-dasharray: 8 6; }
+.m6b-sheet .art .contact { font: 700 31px ui-monospace, monospace; }
+.m6b-sheet .art .signal-component { fill: #f1f3f1; stroke: #7c8584; stroke-width: 2.5px; }
+.m6b-sheet .art .step-cell { fill: #edf3f7; stroke: #819aaa; stroke-width: 2.5px; }
+.m6b-sheet .art .eve-hood { fill: #c6d5d7; stroke: #374f56; }
+.m6b-sheet .art .eve-clasp { fill: #f2ce81; stroke-width: 3px; }
+.m6b-sheet .art .lens { fill: #e4f3f8; fill-opacity: .78; stroke: #354e66; stroke-width: 5px; }
+.m6b-sheet .art .lens-handle { fill: #735741; }
+.m6b-sheet .art .lens-glint { stroke: #6091aa; stroke-width: 2.5px; }
+
+.m6b-sheet [data-aligned-start] > :not([data-strip="plaintext"], [data-strip="aligned"]) { display: none; }
+.m6b-sheet .art .scan-current { fill: #764b94; font-weight: 800; text-decoration: underline; }
+.m6b-sheet .art .signal-dot { fill: #426d96; stroke: #fff; stroke-width: 3px; }
+.m6b-sheet .art .signal-dot.returning { fill: #865998; stroke: #fff; stroke-dasharray: none; }

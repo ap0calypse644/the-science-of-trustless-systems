@@ -13,6 +13,7 @@ const ids = [
   '27-electricity-bill', '28-proof-of-stake', '29-stake-weighted-voting',
   '30-blockchain-beyond-currency', '31-agree-on', '32-privacy-bridge',
   '33-evidence-board', '34-whats-in-a-name', '35-caesar-messenger', '36-caesar-cipher',
+  '37-better-secret', '38-patterns-never-lie', '39-frequency-analysis', '40-changing-cipher', '41-enigma-machine',
 ];
 
 async function openTalk(page: Page): Promise<void> {
