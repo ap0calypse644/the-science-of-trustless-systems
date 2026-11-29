@@ -18,6 +18,7 @@ const ids = [
   '45-salary-problem', '46-splitting-a-secret', '47-secret-sharing', '48-points-determine-curve',
   '49-can-you-calculate', '50-add-first-decrypt-later', '51-textbook-rsa',
   '52-fully-homomorphic-encryption', '53-fhe-in-the-real-world',
+  '54-prove-it-without-showing-it', '55-mathematical-duel', '56-cubic-formula', '57-what-can-you-prove',
 ];
 const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem', '49-can-you-calculate']);
 

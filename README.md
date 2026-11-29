@@ -1,6 +1,6 @@
 # The Science of Trustless Systems
 
-> **Active checkpoint (30 Nov 2026)** - All 63 slide concepts are approved. Slides 1–48 and their print pages are merged. The owner approved the 26 M6e stills at `7916499` and authorized production for slides 49–53 in [draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087). M6e production is pending owner motion review and independent source review. The [final creative checkpoint](docs/final-creative-checkpoint.md) records the briefs for slides 49–63. Subsequent batches require separate authorization.
+> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [The owner’s approval in draft PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7262756292) locks the ten M6f holds and authorizes production for slides 54–57. The production changes are in draft PR #44 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
 
 
 A browser-based college guest lecture on how distributed systems reach agreement and how cryptography changes what participants need to reveal. The deck supports a live speaker with hand-drawn diagrams, short comics, and presenter-paced demonstrations.
@@ -513,11 +513,27 @@ and print proposals. [Issue #41](https://github.com/ap0calypse644/the-science-of
 ### M6e production review
 
 After building and starting the same preview, open
-[slide 49 in the 53-slide deck](http://127.0.0.1:4175/talk/#/49-can-you-calculate)
-or the [53-page print view](http://127.0.0.1:4175/talk/?print). Space plays to the
+[slide 49 in the production deck](http://127.0.0.1:4175/talk/#/49-can-you-calculate)
+or the [print view](http://127.0.0.1:4175/talk/?print). Space plays to the
 next pause, J/K step between checkpoints, R resets, and S opens speaker notes.
 
 The [M6e review guide](src/talk/m6e/REVIEW.md) links slides 49–53 and lists all 26
-approved checkpoint times and the five print compositions. Production awaits
-owner visual and motion review and independent source review.
-[Draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42)
+approved checkpoint times and the five print compositions. Production merged at
+`93d31f7`. [Merged PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42)
+
+### M6f visual staging review
+
+Run `npm run build` and `npm run preview -- --port 4175 --strictPort`, then open
+the [ten M6f holds](http://127.0.0.1:4175/talk/m6f/) in desktop Firefox. Left and
+Right move between holds. S opens speaker notes. The
+[review guide](src/talk/m6f/REVIEW.md) links each hold and records the
+references and formula checks. [Issue #43](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/43)
+
+### M6f production review
+
+Use the same preview server to open [slide 54 in the production deck](http://127.0.0.1:4175/talk/#/54-prove-it-without-showing-it)
+or the [57-page print view](http://127.0.0.1:4175/talk/?print). Space plays to
+the next pause, J/K step between checkpoints, R resets, and S opens speaker
+notes. Slides 56 and 57 are static. The [M6f review guide](src/talk/m6f/REVIEW.md)
+gives the exact cue times and print layouts. Production awaits independent
+and owner review. [Draft PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44)

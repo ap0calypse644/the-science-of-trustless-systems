@@ -1,6 +1,6 @@
 # Project continuation - 30 November 2026
 
-> **Active checkpoint (30 Nov 2026)** - All 63 slide concepts are approved. Slides 1–48 and their print pages are merged. The owner approved the 26 M6e stills at `7916499` and authorized production for slides 49–53 in [draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087). M6e production is pending owner motion review and independent source review. The [final creative checkpoint](docs/final-creative-checkpoint.md) records the briefs for slides 49–63. Subsequent batches require separate authorization.
+> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [The owner’s approval in draft PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7262756292) locks the ten M6f holds and authorizes production for slides 54–57. The production changes are in draft PR #44 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
 
 
 This is the canonical restart point for a new ChatGPT or local Codex session. Read [AGENTS.md](AGENTS.md), [README.md](README.md), [ROADMAP.md](ROADMAP.md), [DESIGN.md](DESIGN.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [STORYBOARD.md](STORYBOARD.md). This file records owner-approved creative decisions and supersedes conflicting older prototype visual ideas. It is a planning checkpoint, not permission to implement everything.
@@ -30,7 +30,9 @@ Owner approves creative direction, visual results and milestones. ChatGPT is the
 
 - The owner approved the 17 retained M6d stills for slides 45–48 at `/talk/m6d/`. The [review guide](src/talk/m6d/REVIEW.md) includes the exact graph sequence, playback timings and print compositions. M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed.
 
-- The 26 approved M6e stills remain at `/talk/m6e/`. Slides 49–53 add presenter-paced production and five print sheets in draft PR #42. The [M6e review guide](src/talk/m6e/REVIEW.md) records the exact approved holds, playback timings and print layouts. Owner motion review and independent source review are pending.
+- The 26 approved M6e stills remain at `/talk/m6e/`. Production for slides 49–53 and their print pages merged in [PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. Issue #41 closed. The [M6e review guide](src/talk/m6e/REVIEW.md) records approved holds, playback timings and print layouts.
+
+- M6f archives the 10 approved holds for slides 54–57 at `/talk/m6f/`. The [M6f review guide](src/talk/m6f/REVIEW.md) links the holds and lists the playback timings and print compositions for draft PR #44. Production stops at slide 57 pending independent and owner review.
 
 ## Visual rules (approved)
 
@@ -319,4 +321,4 @@ The [M5i integration report](docs/m5i-part-i-review.md) records the review of al
 
 ## Active restart - final creative checkpoint (30 Nov 2026)
 
-All 63 concepts are locked. Read [the final creative checkpoint](docs/final-creative-checkpoint.md) for 49-63; [the earlier checkpoint](docs/m6-creative-checkpoint.md) for 33-48. No code/staging changes in this checkpoint. Begin M6e (49-53) visual staging only on the owner's next request; create a scoped GitHub issue, use local Codex, inspect its draft PR and stills, obtain owner approval before production animation. Do not implement 54+ until separately authorized. Preserve all 48 production slides, print pages and staging/diagnostic routes. No company name or logo in slide 62. Slide 63 exact approved closing in final checkpoint. AMA and references remain to be planned.
+All 63 concepts are locked. Read [the final creative checkpoint](docs/final-creative-checkpoint.md) for 49-63; [the earlier checkpoint](docs/m6-creative-checkpoint.md) for 33-48. M6e is merged at `93d31f7`. The owner approved the ten M6f holds and authorized production for slides 54–57 in draft PR #44. The four production and print additions await independent and owner review. M6g requires separate authorization. No company name or logo in slide 62. Slide 63 exact approved closing in final checkpoint. AMA and references remain to be planned.
