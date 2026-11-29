@@ -1,4 +1,4 @@
-import { character } from '../../illustration/character';
+import { character, poses } from '../../illustration/character';
 import { coffee } from '../m5c/art';
 import { arrow, magnifier, still, text } from './art';
 
@@ -21,16 +21,23 @@ const addressRows = [
   purchases[4],
 ];
 
-function detective(x: number, y: number, scale: number, facing: 'left' | 'right' = 'right'): string {
-  const direction = facing === 'left' ? -1 : 1;
+function detective(x: number, y: number, scale: number, stance: 'board' | 'inspect' = 'board'): string {
+  const inspecting = stance === 'inspect';
+  const facing = inspecting ? 'left' : 'right';
+  const direction = inspecting ? -1 : 1;
+  const armAngle = inspecting ? -15 : 0;
+  const magnifierAngle = inspecting ? -28 : 9;
+  const { rightHand, rightShoulder } = poses.point;
   return `<g transform="translate(${x} ${y}) scale(${scale})">
-    ${character('charlie', { pose: 'point', expression: 'suspicious', facing })}
+    ${character('charlie', { pose: 'point', expression: 'suspicious', facing, angles: { rightArm: armAngle } })}
     <g data-prop="detective-hat" transform="scale(${direction} 1) rotate(-7)">
       <path class="detective-hat" d="M-43-32 Q-53-51-30-58 Q-16-77 13-66 Q35-66 41-42
         Q62-42 67-33 Q56-20 22-27 Q-6-19-49-23 Q-64-26-43-32Z"/>
       <path class="fine" d="M-38-34 Q-5-45 34-41 M-3-66 Q17-54 14-42"/>
     </g>
-    ${magnifier(direction * 75, 30, .76, facing === 'left' ? 189 : 9)}
+    <g transform="scale(${direction} 1) rotate(${armAngle} ${rightShoulder.join(' ')})">
+      ${magnifier(...rightHand, .76, magnifierAngle)}
+    </g>
   </g>`;
 }
 
@@ -99,7 +106,7 @@ export const privacyStills = [
       ${text(893, 780, 'Address', 'record-address')}`,
     addressNotes),
   still('34-reused-address', title34, 'Replacing names with addresses leaves a repeated address on the coffee, transport and salary rows. Charlie highlights all three.',
-    `${addressLedger('matches')}${detective(1383, 507, 1.21, 'left')}
+    `${addressLedger('matches')}${detective(1383, 507, 1.21, 'inspect')}
       ${text(777, 787, 'One address, three records', 'annotation')}`,
     addressNotes),
   still('34-coffee-clue', title34, 'The known $345 coffee purchase supplies an outside clue that links the repeated address to Alice.',
@@ -109,7 +116,7 @@ export const privacyStills = [
       <path class="inference-slip" d="M1133 229 L1517 221 1522 455 1139 462Z"/>
       ${text(1327, 289, 'Outside clue', 'column-title')}
       ${coffee(1327, 348, .72)}${text(1327, 434, 'Alice paid $345 for coffee.', 'annotation')}
-      ${detective(1294, 589, 1.13, 'left')}`,
+      ${detective(1294, 589, 1.13, 'inspect')}`,
     addressNotes),
   still('34-linked-records', title34, 'Red strings link the three matching records to Alice, who facepalms while Charlie smiles.',
     `${addressLedger('linked')}
