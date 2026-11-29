@@ -224,7 +224,7 @@ test('the six cases pair the approved claims, privacy captions and icons', async
   await expect(art.locator('.notes')).toContainText('fresh session');
 });
 
-test('speaker notes follow staging and 57 production slides, print pages, archives and diagnostics remain available offline', async ({ page, context, baseURL }) => {
+test('speaker notes follow staging and 61 production slides, print pages, archives and diagnostics remain available offline', async ({ page, context, baseURL }) => {
   const failures = await offline(context, baseURL!);
   await page.goto(`${route}#/55-knowledge-withheld`);
   const current = page.locator('.reveal.ready section.present');
@@ -245,7 +245,7 @@ test('speaker notes follow staging and 57 production slides, print pages, archiv
   await speaker.close();
 
   await page.goto('/talk/#/53-fhe-in-the-real-world');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(57);
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(61);
   await expect(current).toHaveAttribute('id', '53-fhe-in-the-real-world');
   await expect(current.locator('.scene-root')).toHaveAttribute('data-m6e-frame', '53-client-document');
   await page.keyboard.press('k');
@@ -254,8 +254,8 @@ test('speaker notes follow staging and 57 production slides, print pages, archiv
   await expect(current.locator('.scene-root')).toHaveAttribute('data-m6e-frame', '53-client-document');
   await current.locator('.scene-root .talk-sheet').evaluate(fontsReady);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
-  await expect(page.locator('.print-deck section').last()).toHaveAttribute('id', '57-what-can-you-prove');
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(61);
+  await expect(page.locator('.print-deck section').last()).toHaveAttribute('id', '61-from-sudoku-to-anything');
   await expect(page.locator('.print-deck .m6f-sheet')).toHaveCount(4);
   await page.locator('.print-deck').evaluate(fontsReady);
 

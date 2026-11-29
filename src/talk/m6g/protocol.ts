@@ -50,13 +50,13 @@ const choose = `<g data-view="verifier">${coveredBoard}
   ${text(1128, 753, 'Each of the ' + challenges.length + ' choices is equally likely', 'annotation muted')}
   </g>`;
 
-const labels = ['First row', 'Fifth column', 'Bottom-left box', 'Original clues', 'Third column'] as const;
+export const challengeLabels = ['First row', 'Fifth column', 'Bottom-left box', 'Original clues', 'Third column'] as const;
 
-function unitReveal(round: typeof rounds[number]): string {
+function unitReveal(round: typeof rounds[number], liftSeals = false): string {
   return `<g data-view="verifier" data-round="${round.number}">
-    ${board(197, 230, 500, { kind: 'committed', round: round.number, openings: openings(round) })}
+    ${board(197, 230, 500, { kind: 'committed', round: round.number, openings: openings(round), liftSeals })}
     ${text(447, 799, 'Round ' + round.number + ' · Fresh commitments', 'annotation muted')}
-    ${text(1114, 350, labels[round.number - 1], 'handwritten')}
+    ${text(1114, 350, challengeLabels[round.number - 1], 'handwritten')}
     ${text(1114, 467, 'Open only these nine cells', 'public-text')}
     ${text(1114, 565, 'The opened cells contain', 'annotation')}
     ${text(1114, 617, '1–9 exactly once ✓', 'valid-text')}
@@ -64,15 +64,21 @@ function unitReveal(round: typeof rounds[number]): string {
 }
 
 const clueRound = rounds[3];
-const clueReveal = `<g data-view="verifier" data-round="${clueRound.number}">
+function clueReveal(liftSeals = false): string {
+  return `<g data-view="verifier" data-round="${clueRound.number}">
   ${text(411, 230, 'Original clues', 'public-text')}
   ${text(1187, 230, 'Open only the clue cells', 'public-text')}
   ${board(185, 264, 452, { kind: 'puzzle' })}
   ${arrow(694, 492, 906, 492)}
-  ${board(962, 264, 452, { kind: 'committed', round: clueRound.number, openings: openings(clueRound) })}
+  ${board(962, 264, 452, { kind: 'committed', round: clueRound.number, openings: openings(clueRound), liftSeals })}
   ${text(800, 780, 'Equal clues stay equal. Different clues stay different.', 'valid-text')}
   ${text(800, 836, 'Round 4 · Fresh commitments', 'annotation muted')}
   </g>`;
+}
+
+export function liftingSeals(round: typeof rounds[number]): string {
+  return round.challenge.kind === 'clues' ? clueReveal(true) : unitReveal(round, true);
+}
 
 const chartTicks = [
   [100, '100%'], [1, '1%'], [.01, '0.01%'], [.0001, '0.0001%'], [.000001, '0.000001%'],
@@ -132,7 +138,7 @@ export const protocolStills = [
   still('60-bottom-left-box', title, 'A fresh round opens only the bottom-left box.',
     unitReveal(rounds[2]), notes),
   still('60-original-clues', title, 'The opened clue cells preserve the equality and inequality pattern of the public clues.',
-    clueReveal, notes),
+    clueReveal(), notes),
   still('60-third-column', title, 'A new permutation and set of commitments precede the third-column challenge.',
     unitReveal(rounds[4]), notes),
   still('60-soundness-bound', title, 'An upper bound for acceptance of a false statement falls with independent rounds.',

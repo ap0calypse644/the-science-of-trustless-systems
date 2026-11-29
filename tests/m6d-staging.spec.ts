@@ -236,7 +236,7 @@ test('the whiteboard renders the exact 0–1–2–3–4–7–5 sequence and dr
   await expect(boards.last().locator('.rule-line')).toHaveText('d + 1 points with distinct x determine a polynomial of degree at most d');
 });
 
-test('staging speaker notes follow navigation while all prior entry points and 57 production and print sheets load offline', async ({ page, context, baseURL }) => {
+test('staging speaker notes follow navigation while all prior entry points and 61 production and print sheets load offline', async ({ page, context, baseURL }) => {
   const failures = await offline(context, baseURL!);
   await page.goto(`${route}#/48-four-points`);
   await expect(page.locator('.reveal.ready section.present')).toHaveAttribute('id', '48-four-points');
@@ -250,12 +250,12 @@ test('staging speaker notes follow navigation while all prior entry points and 5
   await speaker.close();
 
   await page.goto('/talk/#/44-caesar-to-cyberspace');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(57);
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(61);
   await expect(page.locator('section.present')).toHaveAttribute('id', '44-caesar-to-cyberspace');
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(57);
+  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(61);
   await expect(page.locator('.m6d-sheet')).toHaveCount(4);
-  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '57-what-can-you-prove');
+  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '61-from-sudoku-to-anything');
 
   for (const path of ['/', '/review/', '/library/', '/engine/']) {
     const response = await page.goto(path);

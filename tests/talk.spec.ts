@@ -19,6 +19,7 @@ const ids = [
   '49-can-you-calculate', '50-add-first-decrypt-later', '51-textbook-rsa',
   '52-fully-homomorphic-encryption', '53-fhe-in-the-real-world',
   '54-prove-it-without-showing-it', '55-mathematical-duel', '56-cubic-formula', '57-what-can-you-prove',
+  '58-different-problems-same-problem', '59-prove-youve-solved-it', '60-how-do-you-prove-it', '61-from-sudoku-to-anything',
 ];
 const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem', '49-can-you-calculate']);
 

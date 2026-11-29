@@ -1,6 +1,6 @@
 # Final creative checkpoint - 30 November 2026
 
-> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Issue #45](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/45) authorizes M6g visual staging for slides 58–61. Production and later slides require separate authorization. The briefs below record the locked concepts.
+> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Owner authorization in draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) locks the 25 M6g holds and authorizes production for slides 58–61. Production is in draft PR #46 for independent and owner review. The briefs below record the locked concepts.
 
 Owner approved all 63 lecture concepts. Slides 1-48 remain locked, implemented and merged at baseline 8a905ad604e95a09770ea2b87158b1c25a3cb906. Read [the earlier M6 checkpoint](m6-creative-checkpoint.md) for 33-48 and CONTINUATION.md for Part I. MPC ends at 48; deleted field-theory slide is not deferred. New slides 49-63 are concept-approved ONLY. No visual staging or production motion has been implemented. The owner requested this documentation checkpoint and a fresh chat before production.
 
@@ -72,4 +72,4 @@ That's the power of cryptography.
 Keep caveats implicit from prior lecture; cryptography works alongside distributed systems assumptions. Print same. Then verbal AMA; AMA and references still require planning/approval, not additional approved numbered slide concepts.
 
 ## Production resume
-M6e (49–53) and M6f (54–57) have merged. M6g (58–61) is in visual staging under issue #45. Owner visual approval gates production. M7 covers 62–63 and separate AMA and reference planning. M8 covers integrated review, physical projector and dual-display rehearsal, and offline/PDF delivery. Follow the current repository instructions and keep the separate review gates for later scopes.
+M6e (49–53) and M6f (54–57) have merged. M6g (58–61) production is in draft PR #46 and awaits independent and owner review. M7 covers 62–63 and separate AMA and reference planning. M8 covers integrated review, physical projector and dual-display rehearsal, and offline/PDF delivery. Follow the current repository instructions and keep the separate review gates for later scopes.

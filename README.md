@@ -1,6 +1,6 @@
 # The Science of Trustless Systems
 
-> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Issue #45](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/45) authorizes M6g visual staging for slides 58–61. Production and later slides require separate authorization. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
+> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Owner authorization in draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) locks the 25 M6g holds and authorizes production for slides 58–61. Production is in draft PR #46 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
 
 
 A browser-based college guest lecture on how distributed systems reach agreement and how cryptography changes what participants need to reveal. The deck supports a live speaker with hand-drawn diagrams, short comics, and presenter-paced demonstrations.
@@ -11,7 +11,7 @@ A browser-based college guest lecture on how distributed systems reach agreement
 | II — The Problem of Privacy | 45 min | Privacy properties, cryptographic history, MPC, homomorphic encryption, and zero-knowledge proofs |
 | III — Ask Me Anything | 30 min | Audience questions, closing, and references |
 
-Main contains 57 approved production slides through M6f. All 63 lecture concepts are approved. Slides 58–63 have separate production review gates. Timing remains flexible.
+Main contains 57 approved production slides through M6f. All 63 lecture concepts are approved. Slides 58–61 are in production review in draft PR #46. Slides 62–63 retain their separate review gate. Timing remains flexible.
 
 ## Presentation policy
 
@@ -532,7 +532,7 @@ references and formula checks. [Issue #43](https://github.com/ap0calypse644/the-
 ### M6f production review
 
 Use the same preview server to open [slide 54 in the production deck](http://127.0.0.1:4175/talk/#/54-prove-it-without-showing-it)
-or the [57-page print view](http://127.0.0.1:4175/talk/?print). Space plays to
+or the [print view](http://127.0.0.1:4175/talk/?print). Space plays to
 the next pause, J/K step between checkpoints, R resets, and S opens speaker
 notes. Slides 56 and 57 are static. The [M6f review guide](src/talk/m6f/REVIEW.md)
 gives the exact cue times and print layouts. [Merged PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44)
@@ -542,4 +542,12 @@ gives the exact cue times and print layouts. [Merged PR #44](https://github.com/
 Build and start the same preview server, then open the [25 staging holds](http://127.0.0.1:4175/talk/m6g/)
 in desktop Firefox. Left and Right step between holds and S opens speaker notes.
 The [M6g review guide](src/talk/m6g/REVIEW.md) links the individual holds, fixture
-audit and proposed motion and print compositions.
+audit, production checkpoint timings and print compositions.
+
+### M6g production review
+
+Open [slide 58 in the production deck](http://127.0.0.1:4175/talk/#/58-different-problems-same-problem)
+or the [61-page print view](http://127.0.0.1:4175/talk/?print). Space plays to
+the next pause, J/K step between checkpoints, R resets, and S opens notes.
+The [M6g review guide](src/talk/m6g/REVIEW.md) links slides 58–61 and records
+the five sealed-board sequences. [Draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46)

@@ -263,15 +263,15 @@ test('speaker preview, production, print, archives and diagnostics work offline'
 
   await page.goto('/talk/#/55-mathematical-duel');
   await expect(current(page)).toHaveAttribute('id', '55-mathematical-duel');
-  await expect(page.locator('.slides > section')).toHaveCount(57);
-  await expect(page.locator('.m6g-sheet')).toHaveCount(0);
+  await expect(page.locator('.slides > section')).toHaveCount(61);
+  await expect(page.locator('.m6g-sheet')).toHaveCount(4);
   await page.keyboard.press('k');
   await expect(current(page).locator('.scene-root')).toHaveAttribute('data-m6f-frame', '55-thirty-problems');
   await current(page).locator('.scene-root .talk-sheet').evaluate(loadedFonts);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .slides > section')).toHaveCount(57);
-  await expect(page.locator('.print-deck section').last()).toHaveAttribute('id', '57-what-can-you-prove');
-  await expect(page.locator('.m6g-sheet')).toHaveCount(0);
+  await expect(page.locator('.print-deck .slides > section')).toHaveCount(61);
+  await expect(page.locator('.print-deck section').last()).toHaveAttribute('id', '61-from-sudoku-to-anything');
+  await expect(page.locator('.m6g-sheet')).toHaveCount(4);
   await page.locator('.print-deck').evaluate(loadedFonts);
   const routes = ['/', '/review/', '/library/', '/engine/', ...[
     'staging', 'm5a', 'm5b', 'm5c', 'm5d', 'm5e', 'm5f', 'm5g', 'm5h', 'm6a', 'm6b', 'm6c', 'm6d', 'm6e', 'm6f',

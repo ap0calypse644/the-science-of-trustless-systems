@@ -24,7 +24,7 @@
 .m6g-sheet .art .icon-purple, .m6g-sheet .art .private-card { fill: #f1e9f7; stroke: #795a89; stroke-width: 3.5px; }
 .m6g-sheet .art .icon-green, .m6g-sheet .art .valid-card { fill: #e8f2ea; stroke: #507651; stroke-width: 3.5px; }
 .m6g-sheet .art .paper { fill: #fff8e8; stroke: #746348; stroke-width: 3.5px; }
-.m6g-sheet .art .gold { fill: #f1d786; stroke: #886527; stroke-width: 3px; }
+.talk-sheet.m6g-sheet .art .gold { fill: #f1d786; stroke: #886527; stroke-width: 3px; }
 .m6g-sheet .art .flow { fill: none; stroke: #647588; stroke-width: 3.5px; stroke-linecap: round; stroke-linejoin: round; }
 .m6g-sheet .art .rule { fill: none; stroke: #c0c9d3; stroke-width: 2.5px; }
 .m6g-sheet .art .boundary { fill: none; stroke: #8c7b9a; stroke-width: 2.5px; stroke-dasharray: 8 8; }

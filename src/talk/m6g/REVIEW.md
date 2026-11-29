@@ -1,4 +1,4 @@
-# M6g visual staging · slides 58–61
+# M6g production review · slides 58–61
 
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort`, then open
 the [staging deck](http://127.0.0.1:4175/talk/m6g/) in desktop Firefox. Use Left
@@ -6,7 +6,7 @@ and Right to step through holds and S to open speaker notes. The route contains
 25 approved editable static holds. Each depicted challenge response on
 slide 60 has its own hold so the opened cells and the round boundary are visible.
 The owner removed the fourth hold on slide 61 and chose the return to the six
-applications as the ending. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
+applications as the ending. Production awaits independent and owner review. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
 
 Issue #45 and the checkout supplied the written briefs without M6g concept
 images. The staging uses the approved M2 characters, the exact six slide 57
@@ -43,17 +43,45 @@ and the existing local fonts. [Locked creative checkpoint](../../../docs/final-c
 | [61B](http://127.0.0.1:4175/talk/m6g/#/61-prove-and-verify) | The public relation and inputs reach both parties. Only the proof crosses between them. |
 | [61C](http://127.0.0.1:4175/talk/m6g/#/61-general-proof-system) | Six applications share a general-purpose proof system through their distinct constraints. |
 
-## Proposed motion and print
+## Production checkpoints and print
 
-These are review proposals for a later authorized production pass. The
-production deck and print view each have 57 entries.
+Space plays to the next checkpoint, J/K step back and forward, R resets, and
+S opens speaker notes. Slides enter and revisit in a paused state. The
+presenter advances to the next slide. Each named review hold exactly matches
+the staging artwork. The deck and its print view each have 61 entries.
+[Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) · [Print view](http://127.0.0.1:4175/talk/?print)
 
-| Slide | Choreography proposal | Print proposal |
+| Production slide | Checkpoints in seconds | Print composition |
 | --- | --- | --- |
-| 58 | Keep the six icons in order, replace each claim with its predicate, transform the representations into different wired gates, and bring the outputs to one framework. Isolate `x` and `w` before revealing reducibility. | Six applications, corresponding circuits and the common framework. |
-| 59 | Hold on the puzzle handoff, zoom into each type of unit, focus on the blank cell for the two inputs, and return to the whole board as the constraint families appear. End with the public/private question. | Public board beside the cell, pair and clue equations. |
-| 60 | Keep the mapping in the Alice/audience lane. Show all cells covered before the first request. For each subsequent round show a fresh sealed board before its request, then open only the requested cells. Hold the five distinct answers, chart and properties. | Sealed board and a challenge next to completeness, soundness and zero knowledge. |
-| 61 | Advance 1, 20, 100, 200, 500 before the one-proof question. Send only π across the prove/verify diagram, then close the reducibility loop on the six applications, their distinct constraints and one general-purpose proof system. | The Prove/Verify workflow, including both public-input paths and Alice’s private witness. |
+| [58](http://127.0.0.1:4175/talk/#/58-different-problems-same-problem) | 0 six applications, 7 predicates, 17 converging circuits, 26 public and private inputs, 33 reducibility. | Exact application, circuit and framework hold. |
+| [59](http://127.0.0.1:4175/talk/#/59-prove-youve-solved-it) | 0 puzzle arrives, 6 public puzzle, 14 unit highlights, 22 cell takes 4, 28 cell takes 12, 37 distinct pair and clue, 45 constraints overview, 53 private-solution question. | Exact public board and constraints overview. |
+| [60](http://127.0.0.1:4175/talk/#/60-how-do-you-prove-it) | 0 private-view opening, 5 relabeling, 12 sealed board, 19 challenge menu, 27 first row, 36 fifth column, 45 bottom-left box, 54 original clues, 63 third column, 73 chart, 81 proof properties. | An 81-cell sealed board, the challenge choices and the three properties. |
+| [61](http://127.0.0.1:4175/talk/#/61-from-sudoku-to-anything) | 0 round recap starts, 6 Alice’s one-proof question, 19 prove and verify, 30 applications converge. | Exact Prove/Verify hold showing both public-input paths and Alice’s private witness. |
+
+The icons keep their identity through the predicate change and move into
+a row as the separate gate diagrams are drawn. Slide 59 presents the puzzle,
+focuses on unit checks and the selected blank, compares the two products,
+then pulls back to the three families of constraints. On slide 61 the two
+public inputs split toward both parties, the private input enters Alice’s
+prover, and π travels to Charlie before verification appears.
+
+On slide 60 the audience-only mapping leaves before the first board arrives.
+Round 1 seals its board by 12 s and presents the challenge menu at 19 s. Each
+round then stages the fully sealed board, Charlie’s specific request, and the
+ordered lifting of seals over the selected cells. At a round boundary the old
+board exits before the new board enters. The opening phase uses the same IDs as
+that round’s sealed board. Clock values below are rounded to 0.01 s.
+
+| Round | Board shown | Request starts | Seals begin lifting | Approved result |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 20.32 | 22.21 | 24.33 | 27 |
+| 2 | 28.47 | 30.60 | 32.99 | 36 |
+| 3 | 37.47 | 39.60 | 41.99 | 45 |
+| 4 | 46.47 | 48.60 | 50.99 | 54 |
+| 5 | 55.47 | 57.60 | 59.99 | 63 |
+
+The chart reveals one categorical round count at a time. Speaker notes
+explain the horizontal spacing and logarithmic vertical scale.
 
 ## Fixture and source audit
 
@@ -110,8 +138,7 @@ property, which alone implies neither noninteractivity nor succinctness.
 ## Verification paths
 
 Run `npm run typecheck`, `npm run build`, and
-`npm test -- tests/m6g-staging.spec.ts`. Run `npm test` for the complete browser
-suite. Installed Firefox captures for all holds at 1920×1080, 1280×720 and
-1024×768 and verification logs for the corrected deck are under
-`test-results/visual-review/m6g-61-ending/`.
+`npm test -- tests/m6g-staging.spec.ts tests/m6g-production.spec.ts`. Run `npm test`
+for the complete browser suite. Installed Firefox captures, the 61-page print
+proof and verification logs are under `test-results/visual-review/m6g-production/`.
 Physical projector and dual-display rehearsal are separate review steps.
