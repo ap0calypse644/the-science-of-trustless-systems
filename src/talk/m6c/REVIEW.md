@@ -33,7 +33,7 @@ speaker notes. The seek slider accepts intermediate positions.
 - **43** At 0 s Bob offers the open snap-lock. It moves toward Alice and the three identical copies fan out from Bob. The same moving box loads, closes, changes hands, and opens for Bob. Presenter pauses at 28 s (locked box) and 36.5 s (Eve's failed attempt) sit inside the box sequence. The recovered message, padlock, and key move into the final flow.
 - **44** The panorama is static. Use the closing question in notes as a verbal transition.
 
-Owner visual approval of the nine stills is recorded in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37#issuecomment-7255698112). Production awaits visual and motion review and technical approval. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37#issuecomment-7255708865)
+Owner visual approval of the nine stills is recorded in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37#issuecomment-7255698112). Production merged in PR #37 at `16f1bb1`. Issue #36 closed. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37#issuecomment-7255708865)
 
 ## Artwork and teaching notes
 
