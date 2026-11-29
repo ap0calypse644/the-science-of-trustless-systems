@@ -5,7 +5,7 @@ the [staging deck](http://127.0.0.1:4175/talk/m6f/) in desktop Firefox. Left
 and Right move between holds. S opens notes. [Issue #43](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/43)
 
 The owner locked ten holds across slides 54–57 at `37d627f`.
-Production in draft PR #44 awaits independent and owner review. Slide 55 gives the
+Production merged in PR #44 at `2a338e7`. Slide 55 gives the
 first substitution its own hold before the remaining examples and the tally.
 Slide 56 uses one static, fully expanded expression for a root. Its branch
 pairing and exceptional cases are in the speaker notes. The original approved
