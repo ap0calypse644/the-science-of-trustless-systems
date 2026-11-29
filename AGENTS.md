@@ -1,6 +1,6 @@
 # Repository agent instructions
 
-> **Active checkpoint (29 Nov 2026)** · All 48 approved production slides and 48 print pages are merged. Part I (1–32), M6a (33–36), M6b (37–41), M6c (42–44), and M6d (45–48) are complete. M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed. The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) locks slides 33–48. MPC ends at slide 48; the former proposed slide 49 (field theory) is deleted, not deferred. Resume creative planning for FHE and ZKP only on owner request; any new numbering starts after 48. No further implementation is authorized. Older provisional storyboard numbering and implementation gates are historical.
+> **Active checkpoint (30 Nov 2026)** - All 63 lecture slide concepts are approved. Slides 1-48 and their print pages remain implemented, approved and merged at baseline `8a905ad`. Slides 49-63 are concept-approved only; see [final creative checkpoint](docs/final-creative-checkpoint.md) for their locked briefs. MPC ends at 48; deleted field-theory slide must not return. Resume M6e visual staging (49-53) on owner authorization, then separately gated M6f (54-57), M6g (58-61), M7 (62-63 and AMA/references), M8 rehearsal/delivery. No new slides implemented yet. Older provisional numbering and status below are historical where conflicting.
 
 
 ## Scope and review gates
