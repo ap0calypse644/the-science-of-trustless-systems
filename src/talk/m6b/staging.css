@@ -59,3 +59,8 @@
 .m6b-sheet .art .lens { fill: #e4f3f8; fill-opacity: .78; stroke: #354e66; stroke-width: 5px; }
 .m6b-sheet .art .lens-handle { fill: #735741; }
 .m6b-sheet .art .lens-glint { stroke: #6091aa; stroke-width: 2.5px; }
+
+.m6b-sheet [data-aligned-start] > :not([data-strip="plaintext"], [data-strip="aligned"]) { display: none; }
+.m6b-sheet .art .scan-current { fill: #764b94; font-weight: 800; text-decoration: underline; }
+.m6b-sheet .art .signal-dot { fill: #426d96; stroke: #fff; stroke-width: 3px; }
+.m6b-sheet .art .signal-dot.returning { fill: #865998; stroke: #fff; stroke-dasharray: none; }

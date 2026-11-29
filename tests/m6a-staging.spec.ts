@@ -161,10 +161,10 @@ test('Charlie holds the raised magnifier by its handle in both approved ledger s
 test('Part I production, print, diagnostics and all archived staging routes are available', async ({ page }) => {
   await page.goto('/talk/');
   await expect(page.locator('.reveal')).toHaveClass(/ready/);
-  await expect(page.locator('.slides > section')).toHaveCount(36);
+  await expect(page.locator('.slides > section')).toHaveCount(41);
   await expect(page.locator('.slides > section').nth(31)).toHaveAttribute('id', '32-privacy-bridge');
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(36);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(41);
   for (const diagnostic of ['/', '/review/', '/library/', '/engine/']) {
     const response = await page.goto(diagnostic);
     expect(response?.ok(), diagnostic).toBe(true);

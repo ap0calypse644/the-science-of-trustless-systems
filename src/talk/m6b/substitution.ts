@@ -5,11 +5,11 @@ import { arrow, scraps, still, text } from './art';
 import { alphabet, substitution } from './examples';
 
 const title = 'A Better Secret';
-const permutation = '403,291,461,126,605,635,584,000,000';
+export const permutation = '403,291,461,126,605,635,584,000,000';
 const notes = `Disclose aloud that the 26-letter permutation is an authored classroom key. Each plaintext letter has one unique ciphertext letter. The first position has 26 choices, the second 25, and so on to one choice. The resulting 26! includes the identity. The Caesar comparison counts its 25 nontrivial shifts. A larger keyspace frustrates a naive search, while the same substitution still preserves repetitions.`;
 const letterX = (index: number) => 332 + 45 * index;
 
-function strip(letters: string, y: number, kind: string, label: string, tile: string): string {
+export function strip(letters: string, y: number, kind: string, label: string, tile: string): string {
   return `<g data-strip="${kind}">${text(105, y + 36, label, 'label start')}
     ${Array.from(letters, (letter, index) => {
       const x = letterX(index);

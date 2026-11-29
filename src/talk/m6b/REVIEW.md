@@ -1,7 +1,9 @@
 # M6b visual staging · slides 37–41
 
-The 20 editable stills are ready for owner visual review. The production deck on
-this branch contains the 36 approved slides through M6a. This review follows
+The owner approved the 20 editable stills at `8725006`. The production deck on
+this branch contains 41 slides. M6b motion and print await owner review.
+See the [production review instructions](../../../README.md#m6b-production-review)
+for direct slide URLs, timings and additional pauses. This review follows
 the written checkpoint and existing approved character art. Original concept
 images were unavailable in the checkout. [Issue #34](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/34) · [Creative checkpoint](../../../docs/m6-creative-checkpoint.md)
 
@@ -67,3 +69,15 @@ Run `npm test -- tests/m6b-staging.spec.ts` for the Firefox and Chromium checks.
 The installed Firefox captures and logs are saved locally under
 `test-results/visual-review/m6b-staging/`. Physical projector and audience-distance
 readability await rehearsal.
+
+## Production files and checks
+
+`substitution-motion.ts`, `frequency-motion.ts`, `rotor-motion.ts` and
+`enigma-motion.ts` render from elapsed time using the existing scene
+controller. `production.ts` defines the named pauses and `print.ts` defines
+the five print compositions. The approved staging art remains the source
+for all primary hold frames. `tests/m6b-production.spec.ts` compares those
+frames against staging and verifies the intermediate states and controls.
+
+Local installed Firefox captures, the PDF and logs are under
+`test-results/visual-review/m6b-production/`.

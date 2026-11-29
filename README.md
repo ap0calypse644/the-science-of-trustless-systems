@@ -1,6 +1,6 @@
 # The Science of Trustless Systems
 
-> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088bd7d5b4318a9e94d0b3edbbd36d909236d`. Issue #32 is closed. Issue #34 authorizes M6b visual staging for slides 37–41. The 20 stills await owner visual approval.
+> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088b`. The owner approved all 20 M6b stills at `8725006` and authorized production of slides 37–41. Production awaits owner visual and motion approval and technical review. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/35#issuecomment-7254600563) Earlier implementation gates below are historical. Later batches require separate authorization.
 
 
 A browser-based college guest lecture on how distributed systems reach agreement and how cryptography changes what participants need to reveal. The deck supports a live speaker with hand-drawn diagrams, short comics, and presenter-paced demonstrations.
@@ -15,11 +15,11 @@ Main contains all 32 approved Part I slides and the four M6a production slides. 
 
 ## Presentation policy
 
-Owner decision (25 Nov 2026): the lecture uses static or presenter-paced scripted animated slides only. No live audience/presenter inputs that change the educational model, branching buttons, live cryptographic computations or worker searches are required. Preserve ordinary playback/navigation/seek/reset controls, verbal audience predictions, local offline operation and editable art. Use internally consistent authored examples. Identify simulated outputs in speaker notes and prompt the presenter to disclose them verbally. Keep substantive technical labels and essential toy-model caveats on slides. This supersedes earlier interactive and real-computation requirements. Issue #18 covers the separately reviewed scripted conversion of slide 6 and preserves archived diagnostic and staging routes. M5d is approved and merged in PR #21; #20 closed. M5e production is approved and merged in PR #23; #22 closed. M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production was approved and merged in PR #33. M6b visual staging is pending owner review. Later batches require separate authorization.
+Owner decision (25 Nov 2026): the lecture uses static or presenter-paced scripted animated slides only. No live audience/presenter inputs that change the educational model, branching buttons, live cryptographic computations or worker searches are required. Preserve ordinary playback/navigation/seek/reset controls, verbal audience predictions, local offline operation and editable art. Use internally consistent authored examples. Identify simulated outputs in speaker notes and prompt the presenter to disclose them verbally. Keep substantive technical labels and essential toy-model caveats on slides. This supersedes earlier interactive and real-computation requirements. Issue #18 covers the separately reviewed scripted conversion of slide 6 and preserves archived diagnostic and staging routes. M5d is approved and merged in PR #21; #20 closed. M5e production is approved and merged in PR #23; #22 closed. M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production was approved and merged in PR #33. M6b production is in draft PR #35 for owner visual and motion review. Later batches require separate authorization.
 
 ## Development status
 
-M0 is approved. The owner approved D — Expressive Minimalism on pure white. M1 merged in PR #3. The M2 illustration library merged in PR #5. The M3 playback engine and diagnostic deck merged in PR #7 after owner review. The owner approved M4a and PR #9 is merged. M4b is owner-approved and merged in PR #11, completing M4. The owner approved M5a and PR #13 is merged. The owner approved M5b and PR #15 is merged. The owner approved M5c staging and production, and PR #17 is merged. M5d staging and production approved and merged in PR #21. Main contains production slides 1–36. M5e production approved and merged in PR #23; M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production was approved and merged in PR #33. M6b visual staging is pending owner review. The other treatments remain archived for comparison. The project preserves the three-slide engineering diagnostic deck. The framework uses Reveal.js, TypeScript, Vite, Playwright, and npm. M2 uses deterministic authored SVG paths. M3 uses a local GSAP clock for presenter-paced diagnostics.
+M0 is approved. The owner approved D — Expressive Minimalism on pure white. M1 merged in PR #3. The M2 illustration library merged in PR #5. The M3 playback engine and diagnostic deck merged in PR #7 after owner review. The owner approved M4a and PR #9 is merged. M4b is owner-approved and merged in PR #11, completing M4. The owner approved M5a and PR #13 is merged. The owner approved M5b and PR #15 is merged. The owner approved M5c staging and production, and PR #17 is merged. M5d staging and production approved and merged in PR #21. Main contains production slides 1–36. M5e production approved and merged in PR #23; M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production was approved and merged in PR #33. M6b production is in draft PR #35 for owner visual and motion review. The other treatments remain archived for comparison. The project preserves the three-slide engineering diagnostic deck. The framework uses Reveal.js, TypeScript, Vite, Playwright, and npm. M2 uses deterministic authored SVG paths. M3 uses a local GSAP clock for presenter-paced diagnostics.
 
 The target is a 16:9 deck with responsive scaling, classroom-projector readability, independent slide and animation controls, and offline operation using bundled assets. A static PDF fallback is an M8 deliverable.
 
@@ -401,8 +401,8 @@ See [the M6a review guide](src/talk/m6a/REVIEW.md) for direct hold links, source
 ### M6a production review
 
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort` for
-the [36-slide production deck](http://127.0.0.1:4175/talk/) and
-[36-sheet print deck](http://127.0.0.1:4175/talk/?print). In desktop Firefox,
+the [production deck](http://127.0.0.1:4175/talk/) and
+[print deck](http://127.0.0.1:4175/talk/?print). In desktop Firefox,
 use Space to play to the next hold or pause, J/K to step backward or forward,
 R to reset, and S for speaker notes. The seek slider accepts intermediate times.
 
@@ -424,4 +424,31 @@ Firefox. Left/Right changes holds and S opens synchronized notes. The 20
 editable stills cover substitution, frequency analysis and Enigma on slides
 37–41. See the [review guide](src/talk/m6b/REVIEW.md) for direct hold links,
 intended motion and print candidates. Run `npm test -- tests/m6b-staging.spec.ts`
-for the scoped checks. The stills await owner visual approval. [Issue #34](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/34)
+for the scoped checks. The owner approved the 20 stills at `8725006`. [Issue #34](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/34)
+
+### M6b production review
+
+Run `npm run build` and `npm run preview -- --port 4175 --strictPort`.
+Open the [41-slide production deck](http://127.0.0.1:4175/talk/) or
+[41-sheet print deck](http://127.0.0.1:4175/talk/?print). Space plays to the
+next pause or pauses playback. J/K move between pauses, R resets, S opens
+notes, and the seek slider accepts intermediate positions.
+
+| Production slide | Approved holds at elapsed seconds |
+| --- | --- |
+| [37 A Better Secret](http://127.0.0.1:4175/talk/#/37-better-secret) | 7.5 Shuffled alphabet · 14 Keyspace · 22 Eve’s reply |
+| [38 Patterns Never Lie](http://127.0.0.1:4175/talk/#/38-patterns-never-lie) | 0 Repeated symbols · 8 Library tally · 16 Frequency comparison |
+| [39 Frequency Analysis](http://127.0.0.1:4175/talk/#/39-frequency-analysis) | 0 Intercepted message · 10 Counts · 24 Word deductions · 34 Plaintext · 41 Renamed counts |
+| [40 What If the Cipher Keeps Changing?](http://127.0.0.1:4175/talk/#/40-changing-cipher) | 6.5 Fixed substitution · 15 Rotating toy · 22.5 Assembly · 29 Enigma |
+| [41 The Enigma Machine](http://127.0.0.1:4175/talk/#/41-enigma-machine) | 5.5 Open cabinet · 28 Signal path · 45 Five presses · 56 Recovery · 65 Matching settings |
+
+Slides 37, 40 and 41 open at 0 seconds with the aligned rows, the plaintext,
+and the previous slide’s cabinet, respectively. Slide 39 pauses within its
+deduction at 15.3 seconds for `T_E` and 17.6 for `THE` and the `I → H`
+hypothesis. Slide 41 pauses within its trace at 12.5 seconds after the rotor
+step and 21.25 at the reflector. It pauses again at 33.25 after the first
+lamp in the five-press sequence.
+
+See the [review guide](src/talk/m6b/REVIEW.md) and run
+`npm test -- tests/m6b-production.spec.ts tests/m6b-staging.spec.ts`. Motion
+and print await owner review. [Draft PR #35](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/35)

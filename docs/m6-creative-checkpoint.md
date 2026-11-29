@@ -2,7 +2,7 @@
 
 Owner-approved concepts: slides 33–48 only. Part I (1–32) is locked at e1f49f5e13d844a3ebc5b8da70f4a3b22c2a02aa. Owner rejected proposed slide 49 (Shamir finite-field walkthrough) and explicitly ended the MPC section at slide 48. No dedicated field theory, modular arithmetic, Shamir reconstruction or further MPC slide. Future FHE, ZKP and combined-application acts remain provisional; resume creative planning at 49 only after this production tranche, not during it. No fixed final slide count. This document supersedes all conflicting prior Part II numbering and concepts. The owner authorized starting production of the designed slides through separate visual staging and motion review gates, not blanket approval of finished work.
 
-The owner approved M6a visuals and production for slides 33–36. PR #33 merged at `bf7088bd7d5b4318a9e94d0b3edbbd36d909236d` and issue #32 closed. The owner authorized M6b visual staging for slides 37–41. The 20 stills await owner approval. [Merged PR #33](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/33) · [Issue #34](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/34)
+The owner approved M6a visuals and production for slides 33–36. PR #33 merged at `bf7088bd7d5b4318a9e94d0b3edbbd36d909236d` and issue #32 closed. The owner approved all 20 M6b stills at `8725006` and authorized production of slides 37–41. Production awaits owner visual and motion approval and technical review. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/35#issuecomment-7254600563) [Merged PR #33](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/33) · [Issue #34](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/34)
 
 ## Common rules
 
@@ -81,5 +81,5 @@ No characters, no narrative props, pure whiteboard mathematical composition. Sta
 
 ## Implementation tranche and gates
 
-M6a 33–36 (privacy bridge + Caesar); M6b 37–41 (substitution/frequency/Enigma); M6c 42–44 (key distribution/public-key/history recap); M6d 45–48 (MPC intuition/threshold). Stage each batch separately, owner approves stills before production motion, owner approves rendered result plus technical review before merge, next batch separately authorized. M6a production is merged. M6b visual staging is under review. M6b production and later batches require separate authorization. Remaining parts can be renumbered when creative review resumes.
+M6a 33–36 (privacy bridge + Caesar); M6b 37–41 (substitution/frequency/Enigma); M6c 42–44 (key distribution/public-key/history recap); M6d 45–48 (MPC intuition/threshold). Stage each batch separately, owner approves stills before production motion, owner approves rendered result plus technical review before merge, next batch separately authorized. M6a production is merged. The owner approved M6b staging and authorized production. The draft awaits owner visual and motion approval and technical review. Later batches require separate authorization. Remaining parts can be renumbered when creative review resumes.
 
