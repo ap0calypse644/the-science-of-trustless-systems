@@ -20,8 +20,9 @@ const ids = [
   '52-fully-homomorphic-encryption', '53-fhe-in-the-real-world',
   '54-prove-it-without-showing-it', '55-mathematical-duel', '56-cubic-formula', '57-what-can-you-prove',
   '58-different-problems-same-problem', '59-prove-youve-solved-it', '60-how-do-you-prove-it', '61-from-sudoku-to-anything',
+  '62-confidential-transfers', '63-closing',
 ];
-const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem', '49-can-you-calculate']);
+const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem', '49-can-you-calculate', '63-closing']);
 
 async function openTalk(page: Page): Promise<void> {
   await page.goto('/talk/');

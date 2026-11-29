@@ -321,9 +321,9 @@ test('presenter controls, speaker preview and the 61-page print view work offlin
   expect(exactArt).toHaveLength(3);
   await current(page).locator('.talk-sheet').evaluate(fontsReady);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck section')).toHaveCount(61);
+  await expect(page.locator('.print-deck section')).toHaveCount(63);
   await expect(page.locator('.print-deck .m6g-sheet')).toHaveCount(4);
-  await expect(page.locator('.print-deck section').last()).toHaveAttribute('id', ids[3]);
+  await expect(page.locator('.print-deck section').nth(60)).toHaveAttribute('id', ids[3]);
   const tryPrint = page.locator([ids[0], ids[1], ids[3]].map((id) => section(id) + ' .talk-sheet').join(', '));
   expect(await tryPrint.evaluateAll((sheets) => sheets.map((sheet) => sheet.outerHTML))).toEqual(exactArt);
   const protocol = page.locator(section(ids[2]));

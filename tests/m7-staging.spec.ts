@@ -197,17 +197,16 @@ test('notes, production, print, earlier archives and diagnostics stay available 
 
   await page.goto('/talk/#/61-from-sudoku-to-anything');
   await expect(current(page)).toHaveAttribute('id', '61-from-sudoku-to-anything');
-  await expect(page.locator('.slides > section')).toHaveCount(61);
-  await expect(page.locator('.m7-sheet')).toHaveCount(0);
+  await expect(page.locator('.slides > section')).toHaveCount(63);
   await page.keyboard.press('k');
   await expect(current(page).locator('.scene-root')).toHaveAttribute('data-m6g-frame', '61-one-proof');
   await page.keyboard.press('ArrowRight');
-  await expect(current(page)).toHaveAttribute('id', '61-from-sudoku-to-anything');
+  await expect(current(page)).toHaveAttribute('id', '62-confidential-transfers');
+  await expect(current(page).locator('.scene-root')).toHaveAttribute('data-m7-frame', '62-decentralized-settlement');
   await current(page).locator('.scene-root').evaluate(loadedFonts);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .slides > section')).toHaveCount(61);
-  await expect(page.locator('.print-deck section').last()).toHaveAttribute('id', '61-from-sudoku-to-anything');
-  await expect(page.locator('.m7-sheet')).toHaveCount(0);
+  await expect(page.locator('.print-deck .slides > section')).toHaveCount(63);
+  await expect(page.locator('.print-deck section').nth(60)).toHaveAttribute('id', '61-from-sudoku-to-anything');
   await page.locator('.print-deck').evaluate(loadedFonts);
   const paths = ['/', '/review/', '/library/', '/engine/', ...[
     'staging','m5a','m5b','m5c','m5d','m5e','m5f','m5g','m5h','m6a','m6b','m6c','m6d','m6e','m6f','m6g',
