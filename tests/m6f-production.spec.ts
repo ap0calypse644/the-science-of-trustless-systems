@@ -246,7 +246,7 @@ test('keyboard playback, speaker preview and complete print pages work with off-
   expect(printStills).toHaveLength(3);
 
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(61);
   await expect(page.locator('.m6f-sheet')).toHaveCount(4);
   const duel = page.locator(section(ids[1]));
   await expect(duel.locator('[data-print-challenge] [data-problem-stack="30"]')).toBeVisible();

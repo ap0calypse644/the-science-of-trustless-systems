@@ -163,7 +163,7 @@ test('offline presenter controls and baseline preview survive rapid navigation; 
   await expect(page.locator('[id="30-blockchain-beyond-currency"] .scene-root')).toBeEmpty();
   await page.goto('/talk/?print');
   await page.emulateMedia({ media: 'print' });
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(61);
   for (const [index, id] of ids.entries()) {
     const sheet = page.locator(`[id="${id}"] .talk-sheet`);
     await expect(sheet).toContainText(['Coordination', 'no mutually trusted administrator', 'Personal data'][index]);

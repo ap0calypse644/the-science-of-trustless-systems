@@ -268,7 +268,7 @@ test('production controls, note receivers, offline assets and 48-sheet print wor
   await page.setViewportSize({ width: 1536, height: 864 });
   await page.goto('/talk/?print');
   await page.emulateMedia({ media: 'print' });
-  await expect(page.locator('.print-deck section')).toHaveCount(57);
+  await expect(page.locator('.print-deck section')).toHaveCount(61);
   const evidence = ['26! = 403,291', 'Google Books English', 'ZIT → T_E → THE', 'Toy rotating mechanism', 'AAF'];
   for (const [i, { id }] of slides.entries()) {
     const section = page.locator(`[id="${id}"]`);

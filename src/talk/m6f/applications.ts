@@ -50,3 +50,5 @@ export const applicationsStill = still('57-six-claims', 'What Can You Prove?',
   `Say aloud that these are illustrative claims, with actual guarantees depending on the statement and the system. Age and qualifications depend on authentic, issuer-backed credentials. Proof of funds needs a trusted or publicly committed balance and an amount defined by the verifier. A ballot or transaction is valid relative to the public rules and must be bound to the actual submitted ballot or transaction. A proof does not inherently hide metadata or prevent identity linkage.
 
 For authentication, a secret needs adequate entropy and a design that does not expose material usable for offline guessing. Bind authentication to a fresh session so it cannot simply be replayed. Explain the examples verbally without teaching a protocol on this slide. Credential data-minimization reference: https://www.w3.org/TR/vc-data-model-2.0/#data-minimization`);
+
+export { cases as applicationCases, icons as applicationIcons };

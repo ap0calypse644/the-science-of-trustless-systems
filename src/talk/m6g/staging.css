@@ -1,0 +1,43 @@
+.m6g-sheet h1 {
+  top: 51px;
+  left: 72px;
+  right: 72px;
+  text-align: center;
+  font: 400 72px/1.1 Kalam, var(--support);
+}
+.m6g-sheet .art text { fill: #25262b; font: 580 34px var(--support); }
+.m6g-sheet .art .handwritten { font: 400 54px Kalam, var(--support); }
+.m6g-sheet .art .large { font-size: 63px; font-weight: 670; }
+.m6g-sheet .art .small { font-size: 27px; }
+.m6g-sheet .art .annotation { font: 400 37px var(--font); }
+.m6g-sheet .art .math { font: 650 46px var(--support); }
+.m6g-sheet .art .left { text-anchor: start; }
+.m6g-sheet .art .right { text-anchor: end; }
+.m6g-sheet .art .muted { fill: #535d69; }
+.m6g-sheet .art .public-text { fill: #275a75; }
+.m6g-sheet .art .private-text { fill: #604977; }
+.m6g-sheet .art .accent-text { fill: #765728; }
+.m6g-sheet .art .valid-text { fill: #366049; }
+.m6g-sheet .art .invalid-text { fill: #8a483f; }
+.m6g-sheet .art .ink-line { fill: none; stroke: #383a43; stroke-width: 3.2px; }
+.m6g-sheet .art .icon-blue, .m6g-sheet .art .public-card { fill: #e9f3f8; stroke: #456f87; stroke-width: 3.5px; }
+.m6g-sheet .art .icon-purple, .m6g-sheet .art .private-card { fill: #f1e9f7; stroke: #795a89; stroke-width: 3.5px; }
+.m6g-sheet .art .icon-green, .m6g-sheet .art .valid-card { fill: #e8f2ea; stroke: #507651; stroke-width: 3.5px; }
+.m6g-sheet .art .paper { fill: #fff8e8; stroke: #746348; stroke-width: 3.5px; }
+.talk-sheet.m6g-sheet .art .gold { fill: #f1d786; stroke: #886527; stroke-width: 3px; }
+.m6g-sheet .art .flow { fill: none; stroke: #647588; stroke-width: 3.5px; stroke-linecap: round; stroke-linejoin: round; }
+.m6g-sheet .art .rule { fill: none; stroke: #c0c9d3; stroke-width: 2.5px; }
+.m6g-sheet .art .boundary { fill: none; stroke: #8c7b9a; stroke-width: 2.5px; stroke-dasharray: 8 8; }
+.m6g-sheet .art .axis { fill: none; stroke: #566677; stroke-width: 3px; }
+.m6g-sheet .art .grid-paper { fill: #fff; }
+.m6g-sheet .art .given { fill: #e9eff4; }
+.m6g-sheet .art .selected { fill: #f5e9c7; }
+.m6g-sheet .art .opened { fill: #e6f2e9; }
+.m6g-sheet .art :is(.grid-paper, .given, .selected, .opened) { stroke: none; }
+.m6g-sheet .art .grid-line { fill: none; stroke: #aab6c2; stroke-width: 1; }
+.m6g-sheet .art .box-line { fill: none; stroke: #435160; stroke-width: 3; }
+.m6g-sheet .art .digit { font-size: 36px; font-weight: 610; }
+.m6g-sheet .art .sealed { fill: #ece6f3; stroke: #766487; stroke-width: 1.4px; }
+.m6g-sheet .art .seal-mark { fill: #795a89; stroke: none; }
+.m6g-sheet .art .gate-sign { font-size: 29px; font-weight: 670; }
+.m6g-sheet .art .digit-strip { white-space: pre; }

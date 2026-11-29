@@ -214,7 +214,7 @@ test('the moving message and keys become the approved encryption flow and print 
   await page.keyboard.press('Space');
   await expect(current(page)).toHaveAttribute('id', panorama);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(61);
   await expect(page.locator('[data-print-wrap]')).toHaveCount(3);
   await expect(page.locator('[data-print-key-mountain] [data-key-pile]')).toHaveCount(1);
   expect(await page.locator(`[id="${asymmetric}"] .talk-sheet`).evaluate((node) => node.outerHTML)).toBe(flow);
@@ -260,6 +260,6 @@ test('presenter beats, real keyboard controls and notes work offline through sli
   await expect(preview.locator('section.present')).toHaveAttribute('id', panorama);
   await expect(speaker.getByText(/Transition aloud: Secure communication/)).toBeVisible();
   await speaker.close();
-  await expect(page.locator('.slides > section')).toHaveCount(57);
+  await expect(page.locator('.slides > section')).toHaveCount(61);
   expect(unexpected).toEqual([]);
 });

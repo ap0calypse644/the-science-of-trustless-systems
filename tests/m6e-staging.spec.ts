@@ -241,7 +241,7 @@ test('speaker preview follows direct staging navigation and all prior deck entri
   await speaker.close();
 
   await page.goto('/talk/#/48-points-determine-curve');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(57);
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(61);
   await expect(page.locator('section.present')).toHaveAttribute('id', '48-points-determine-curve');
   await page.keyboard.press('k');
   await expect(page.locator('.playback-state')).toContainText('One bold cubic');
@@ -249,8 +249,8 @@ test('speaker preview follows direct staging navigation and all prior deck entri
   await expect(page.locator('.playback-state')).toContainText('0.00 /');
   await page.locator('section.present .talk-sheet:visible').evaluate(loadedFonts);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
-  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '57-what-can-you-prove');
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(61);
+  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '61-from-sudoku-to-anything');
   await expect(page.locator('.m6e-sheet')).toHaveCount(5);
   await page.locator('.print-deck').evaluate(loadedFonts);
   for (const path of ['/', '/review/', '/library/', '/engine/']) {
