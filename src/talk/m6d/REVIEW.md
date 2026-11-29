@@ -49,8 +49,7 @@ at 18.7, 30.7 and 42.7 s. The two remaining fans start at 20.1 and 32.1 s.
 Markers at x = −3, −1 and 1 appear in that order starting at 50, 52.55 and 55.1 s.
 Removal of x = −2 starts at 61.2 s and removal of x = 3 starts at 64 s.
 
-Production awaits owner visual and motion review and source-level technical
-review. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257319686)
+M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257319686)
 
 ## Interpolation and teaching notes
 
