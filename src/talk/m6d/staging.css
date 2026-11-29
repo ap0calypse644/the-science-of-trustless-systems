@@ -1,0 +1,70 @@
+.talk-sheet.cafe-sheet.m6d-sheet h1 {
+  top: 42px;
+  font: 400 81px/1.1 Kalam, var(--support);
+  white-space: nowrap;
+}
+
+.m6d-sheet .art .story { font: 400 39px var(--font); }
+.m6d-sheet .art .detail-label { font: 600 30px var(--support); }
+.m6d-sheet .art .question-line { font: 400 37px var(--font); }
+.m6d-sheet .art .accountant-label { font: 400 35px var(--font); }
+.m6d-sheet .art .name { font: 400 42px var(--font); }
+.m6d-sheet .art .number { font: 700 51px var(--support); font-variant-numeric: tabular-nums; }
+.m6d-sheet .art .small-number { font-size: 37px; }
+.m6d-sheet .art .thought-paper { fill: #f5f7f9; stroke: #777987; stroke-width: 3px; }
+.m6d-sheet .art .cafe-guests [data-part$="-leg"] { display: none; }
+.m6d-sheet .art .table-leg { stroke: #8f7763; stroke-width: 6px; }
+.m6d-sheet .art .worksheet { fill: #fcf5df; stroke: #8a735c; }
+.m6d-sheet .art .private-line { stroke: #5b677f; stroke-width: 3.4px; stroke-dasharray: 7 8; }
+.m6d-sheet .art .flow-arrow { stroke: #596b80; stroke-width: 4.1px; }
+.m6d-sheet .art .name,
+.m6d-sheet .art .board-caption { font: 400 44px Kalam, var(--support); }
+
+.m6d-sheet .art .origin-alice { --origin: #3e6386; --origin-fill: #e6eff8; }
+.m6d-sheet .art .origin-bob { --origin: #35644e; --origin-fill: #e5f0e5; }
+.m6d-sheet .art .origin-charlie { --origin: #655180; --origin-fill: #f0e9f6; }
+.m6d-sheet .art .share-card, .m6d-sheet .art .sum-slip, .m6d-sheet .art .policy-metal {
+  fill: var(--origin-fill); stroke: var(--origin);
+}
+.m6d-sheet .art .share-tab { fill: var(--origin); stroke: var(--origin); }
+.m6d-sheet .art .share-initial { fill: white; font: 650 28px var(--support); }
+.m6d-sheet .art .card-number { font: 700 38px var(--support); font-variant-numeric: tabular-nums; }
+.m6d-sheet .art .column-name { font: 650 38px var(--support); }
+.m6d-sheet .art .equation { font: 650 47px var(--support); font-variant-numeric: tabular-nums; }
+.m6d-sheet .art .local-addends { font-size: 33px; }
+.m6d-sheet .art .sum-result { font: 700 51px var(--support); }
+.m6d-sheet .art .public-equation { font-size: 55px; }
+.m6d-sheet .art .mean-backdrop { fill: #fff2cc; stroke: #9a773d; }
+.m6d-sheet .art .route-label { font: 500 23px var(--support); }
+.m6d-sheet .art .matrix-rule { stroke: #b6b4b2; stroke-width: 3px; }
+.m6d-sheet .art .inbox-outline { stroke: #aaaeb6; stroke-width: 3px; fill: #fbfcfd; }
+.m6d-sheet .art .keep-mark { stroke: #35644e; stroke-width: 4.5px; }
+.m6d-sheet .art .toy-caveat { font: 600 27px var(--support); fill: #43434b; }
+
+.m6d-sheet .art .ground-mark { stroke: #bfb7ac; stroke-width: 3px; }
+.m6d-sheet .art .chest-shadow { fill: #f0ece7; stroke: none; }
+.m6d-sheet .art .wood-front { fill: #efd9af; stroke: #715838; }
+.m6d-sheet .art .wood-top { fill: #f5e5c9; stroke: #715838; }
+.m6d-sheet .art .wood-dark { fill: #c29e6a; stroke: #715838; }
+.m6d-sheet .art .chest-rim { stroke: #8f7351; stroke-width: 4.5px; }
+.m6d-sheet .art .wood-grain { stroke: #ad8c62; stroke-width: 3px; }
+.m6d-sheet .art .chest-strap { fill: #d6d8d9; stroke: #646975; }
+.m6d-sheet .art .chest-pin { fill: #5a6070; stroke: none; }
+.m6d-sheet .art .policy-shackle { stroke: #5d6268; stroke-width: 10px; }
+.m6d-sheet .art .token-cut { fill: white; stroke: var(--origin); stroke-width: 3px; }
+
+.m6d-sheet .art .graph-grid { stroke: #e0e2e6; stroke-width: 2px; }
+.m6d-sheet .art .graph-axis { stroke: #9da1aa; stroke-width: 2.8px; }
+.m6d-sheet .art .axis-name { font: italic 32px var(--support); }
+.m6d-sheet .art .main-cubic { stroke: #22252b; stroke-width: 8px; }
+.m6d-sheet .art .candidate { stroke: #59658d; stroke-width: 4.3px; stroke-dasharray: .12 11px; }
+.m6d-sheet .art .candidate-1 { stroke: #826382; stroke-dashoffset: 4.5px; }
+.m6d-sheet .art .known-point { fill: #f3c668; stroke: #282a30; stroke-width: 3.5px; }
+.m6d-sheet .art .rule-line { font: 550 31px var(--support); fill: #43434b; }
+
+.m6d-sheet .art [data-m6d-opening="salary"] > :is(g:has(> .dialogue), [data-thought], [data-refuses]),
+.m6d-sheet .art [data-m6d-opening="split"] :is([data-share-origin], .equation, .flow-arrow) {
+  opacity: 0;
+}
+
+.m6d-sheet .art .m6d-print-graph .rule-line { display: none; }

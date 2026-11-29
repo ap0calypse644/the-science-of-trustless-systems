@@ -8,6 +8,7 @@ import { m5hSlides } from './m5h/production';
 import { m6aSlides } from './m6a/production';
 import { m6bSlides } from './m6b/production';
 import { m6cSlides } from './m6c/production';
+import { m6dSlides } from './m6d/production';
 import { byzantineSlide } from './m5b/production';
 import { m5aSlides } from './m5a/production';
 import { baselineComposition, comparisonComposition, twoGenerals } from './two-generals/scene';
@@ -59,4 +60,5 @@ Source: Joseph Y. Halpern and Yoram Moses, Knowledge and Common Knowledge in a D
   ...m6aSlides,
   ...m6bSlides,
   ...m6cSlides,
+  ...m6dSlides,
 ];

@@ -15,7 +15,9 @@ const ids = [
   '33-evidence-board', '34-whats-in-a-name', '35-caesar-messenger', '36-caesar-cipher',
   '37-better-secret', '38-patterns-never-lie', '39-frequency-analysis', '40-changing-cipher', '41-enigma-machine',
   '42-key-distribution', '43-two-keys', '44-caesar-to-cyberspace',
+  '45-salary-problem', '46-splitting-a-secret', '47-secret-sharing', '48-points-determine-curve',
 ];
+const headingFree = new Set(['24-mining-work', '25-rewarding-miner', '26-bitcoin-reveal', '45-salary-problem']);
 
 async function openTalk(page: Page): Promise<void> {
   await page.goto('/talk/');
@@ -141,11 +143,10 @@ for (const size of [{ width: 1920, height: 1080 }, { width: 1280, height: 720 },
       expect(sheet.x + sheet.width).toBeLessThanOrEqual(size.width);
       expect(sheet.y + sheet.height).toBeLessThanOrEqual(size.height);
       expect(sheet.width / sheet.height).toBeCloseTo(16 / 9);
+      expect(heading === null, id).toBe(headingFree.has(id));
       if (heading) {
         expect(heading.x + heading.width).toBeLessThan(sheet.x + sheet.width);
         expect(heading.y + heading.height).toBeLessThan(sheet.y + sheet.height);
-      } else {
-        expect(ids.slice(23, 26)).toContain(id);
       }
       if (browserName === 'firefox' && index < 2) {
         const dir = `test-results/visual-review/m4a-reference-pass/${size.width}x${size.height}`;
