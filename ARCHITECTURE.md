@@ -1,6 +1,6 @@
 # Architecture
 
-> **Active checkpoint (30 Nov 2026)** - All 63 lecture slide concepts are approved. Slides 1-48 and their print pages remain implemented, approved and merged at baseline `8a905ad`. Slides 49-63 are concept-approved only; see [final creative checkpoint](docs/final-creative-checkpoint.md) for their locked briefs. MPC ends at 48; deleted field-theory slide must not return. Resume M6e visual staging (49-53) on owner authorization, then separately gated M6f (54-57), M6g (58-61), M7 (62-63 and AMA/references), M8 rehearsal/delivery. No new slides implemented yet. Older provisional numbering and status below are historical where conflicting.
+> **Active checkpoint (30 Nov 2026)** - All 63 slide concepts are approved. Slides 1–48 and their print pages are merged. The owner approved the 26 M6e stills at `7916499` and authorized production for slides 49–53 in [draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087). M6e production is pending owner motion review and independent source review. The [final creative checkpoint](docs/final-creative-checkpoint.md) records the briefs for slides 49–63. Subsequent batches require separate authorization.
 
 M0.2 establishes the Reveal.js shell, local build, and shared Firefox and Chromium smoke tests. The scene and playback behavior below records approved requirements for later milestones. Module boundaries and implementation details remain proposals. Desktop Firefox is the primary presentation and development browser. Playwright's bundled Firefox build is the primary automated target. Chromium is the secondary compatibility target. Desktop Firefox on the presentation machine requires its own manual checks.
 
@@ -313,3 +313,17 @@ counting prefix, carry equivalent bar widths, and step through fixed
 Enigma contacts. Interior pauses use the same time-derived renderer.
 The five print compositions use the existing print scaling.
 [Production timing and review](README.md#m6b-production-review)
+
+## M6e production review
+
+Slides 49–53 reuse the 26 approved compositions from `/talk/m6e/` at
+presenter checkpoints. Absolute-time renderers move the authored paper,
+ciphertext cards and diagrams between holds. Scene phases that share artwork
+have separate render keys so a seek can reconstruct each phase without
+inheriting another phase’s transforms. Raw RSA values and ciphertext examples
+are fixed fixtures. The existing scene lifecycle owns playback and teardown.
+
+The five print compositions use editable SVG. Slides 50 and 53 draw the
+encrypted input and return arrows and show key custody and decryption in
+Alice’s lane. Production awaits owner motion review and independent source
+review in draft PR #42. [Review guide](src/talk/m6e/REVIEW.md)

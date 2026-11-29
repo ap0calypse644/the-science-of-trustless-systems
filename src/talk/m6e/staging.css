@@ -1,0 +1,57 @@
+.m6e-sheet h1 {
+  top: 56px;
+  left: 72px;
+  right: 72px;
+  text-align: center;
+  font: 400 68px/1.1 Kalam, var(--support);
+}
+
+.m6e-sheet .art text {
+  fill: #22242b;
+  text-anchor: middle;
+  font: 590 32px/1.1 var(--support);
+}
+
+.m6e-sheet .art .small { font: 570 25px var(--support); }
+.m6e-sheet .art .section-label { font: 670 31px var(--support); }
+.m6e-sheet .art .number { font: 700 38px var(--support); }
+.m6e-sheet .art .handwritten { font: 400 49px Kalam, var(--support); }
+.m6e-sheet .art .story,
+.m6e-sheet .art .bubble-text { font: 400 35px var(--font); }
+.m6e-sheet .art .math { font: 550 64px var(--support); }
+.m6e-sheet .art .math-compact { font: 550 48px var(--support); }
+.m6e-sheet .art .cipher-code { font: 680 31px var(--support); fill: #453051; }
+.m6e-sheet .art .plain-label { fill: #204e6a; }
+.m6e-sheet .art .cipher-label { fill: #55396b; }
+.m6e-sheet .art .visible-risk { fill: #88413b; }
+.m6e-sheet .art .he-arrow,
+.m6e-sheet .art .he-outline {
+  fill: none;
+  stroke: #596270;
+  stroke-width: 4px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.m6e-sheet .art .he-arrow.encrypted { stroke: #6a4d83; }
+.m6e-sheet .art .he-arrow.exposed { stroke: #a0524b; }
+.m6e-sheet .art .privacy-boundary,
+.m6e-sheet .art .board-divider {
+  fill: none;
+  stroke: #87909b;
+  stroke-width: 2.2px;
+}
+.m6e-sheet .art .privacy-boundary { stroke-dasharray: 7 11; }
+.m6e-sheet .art .floor { stroke: #d8d5d0; stroke-width: 3px; stroke-linecap: round; }
+.m6e-sheet .art .he-chip,
+.m6e-sheet .art .he-box { stroke-width: 3px; }
+.m6e-sheet .art .plain { fill: #edf5f9; stroke: #54819b; }
+.m6e-sheet .art .cipher { fill: #f4eef9; stroke: #876d9e; }
+.m6e-sheet .art .paper { fill: #fffdf6; stroke: #554d44; stroke-width: 3px; stroke-linejoin: round; }
+.m6e-sheet .art .paper-rule { fill: none; stroke: #b1a796; stroke-width: 2px; stroke-linecap: round; }
+.m6e-sheet .art .audience-band { fill: #f6f4ed; stroke: #d2c7ac; stroke-width: 2px; }
+.m6e-sheet .art .key-shape { fill: #f2d47e; stroke: #694e24; stroke-width: 3px; }
+.m6e-sheet .art .key-hole { fill: #fff; stroke: #694e24; stroke-width: 2px; }
+.m6e-sheet .art .sum-gate { fill: #f0f5fa; stroke: #547996; stroke-width: 3px; }
+.m6e-sheet .art .product-gate { fill: #f6eff9; stroke: #896ca0; stroke-width: 3px; }
+.m6e-sheet .art .he-callout { fill: #fffbec; stroke: #9a8050; stroke-width: 2px; }

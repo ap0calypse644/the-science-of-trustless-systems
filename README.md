@@ -1,6 +1,6 @@
 # The Science of Trustless Systems
 
-> **Active checkpoint (30 Nov 2026)** - All 63 lecture slide concepts are approved. Slides 1-48 and their print pages remain implemented, approved and merged at baseline `8a905ad`. Slides 49-63 are concept-approved only; see [final creative checkpoint](docs/final-creative-checkpoint.md) for their locked briefs. MPC ends at 48; deleted field-theory slide must not return. Resume M6e visual staging (49-53) on owner authorization, then separately gated M6f (54-57), M6g (58-61), M7 (62-63 and AMA/references), M8 rehearsal/delivery. No new slides implemented yet. Older provisional numbering and status below are historical where conflicting.
+> **Active checkpoint (30 Nov 2026)** - All 63 slide concepts are approved. Slides 1–48 and their print pages are merged. The owner approved the 26 M6e stills at `7916499` and authorized production for slides 49–53 in [draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42#issuecomment-7261864087). M6e production is pending owner motion review and independent source review. The [final creative checkpoint](docs/final-creative-checkpoint.md) records the briefs for slides 49–63. Subsequent batches require separate authorization.
 
 
 A browser-based college guest lecture on how distributed systems reach agreement and how cryptography changes what participants need to reveal. The deck supports a live speaker with hand-drawn diagrams, short comics, and presenter-paced demonstrations.
@@ -501,3 +501,23 @@ preview. Space plays or pauses. J/K step between checkpoints, R resets and S ope
 Slide 45 has an internal pause at 17.1 s while the envelopes are in transit.
 See the [review guide](src/talk/m6d/REVIEW.md) for the graph sequence and
 print compositions. Production passed owner visual and motion review and independent source-level technical review. [Merged PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39)
+
+### M6e visual staging review
+
+Run `npm run build` and `npm run preview -- --port 4175 --strictPort`. Open the
+[26 M6e stills](http://127.0.0.1:4175/talk/m6e/) in desktop Firefox. Use Left and
+Right to move through the holds and S for speaker notes. The
+[review guide](src/talk/m6e/REVIEW.md) links each hold and records the motion
+and print proposals. [Issue #41](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/41)
+
+### M6e production review
+
+After building and starting the same preview, open
+[slide 49 in the 53-slide deck](http://127.0.0.1:4175/talk/#/49-can-you-calculate)
+or the [53-page print view](http://127.0.0.1:4175/talk/?print). Space plays to the
+next pause, J/K step between checkpoints, R resets, and S opens speaker notes.
+
+The [M6e review guide](src/talk/m6e/REVIEW.md) links slides 49–53 and lists all 26
+approved checkpoint times and the five print compositions. Production awaits
+owner visual and motion review and independent source review.
+[Draft PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42)
