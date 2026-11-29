@@ -61,3 +61,10 @@
 .m6d-sheet .art .candidate-1 { stroke: #826382; stroke-dashoffset: 4.5px; }
 .m6d-sheet .art .known-point { fill: #f3c668; stroke: #282a30; stroke-width: 3.5px; }
 .m6d-sheet .art .rule-line { font: 550 31px var(--support); fill: #43434b; }
+
+.m6d-sheet .art [data-m6d-opening="salary"] > :is(g:has(> .dialogue), [data-thought], [data-refuses]),
+.m6d-sheet .art [data-m6d-opening="split"] :is([data-share-origin], .equation, .flow-arrow) {
+  opacity: 0;
+}
+
+.m6d-sheet .art .m6d-print-graph .rule-line { display: none; }

@@ -1,6 +1,6 @@
 # The Science of Trustless Systems
 
-> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088b`. M6b production for slides 37–41 merged in PR #35 at `68b94df`, and issue #34 closed. M6c production for slides 42–44 and the speaker-preview synchronization fix merged in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37) at `16f1bb1`. Issue #36 closed. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) authorizes M6d visual staging for slides 45–48. Later batches require separate authorization.
+> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088b`. M6b production for slides 37–41 merged in PR #35 at `68b94df`, and issue #34 closed. M6c production for slides 42–44 and the speaker-preview synchronization fix merged in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37) at `16f1bb1`. Issue #36 closed. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) covers slides 45–48. The owner authorized production after approving 17 staging holds at `f1d3ac1`. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257319686) Later batches require separate authorization.
 
 
 A browser-based college guest lecture on how distributed systems reach agreement and how cryptography changes what participants need to reveal. The deck supports a live speaker with hand-drawn diagrams, short comics, and presenter-paced demonstrations.
@@ -482,5 +482,23 @@ for the internal pauses and print compositions. Production merged in PR #37. [Me
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort`.
 Open the [17 M6d stills](http://127.0.0.1:4175/talk/m6d/) in desktop Firefox.
 Left and Right change holds. S opens speaker notes. The [review guide](src/talk/m6d/REVIEW.md)
-links each hold and records the interpolation data, motion plan and print candidates.
-The owner approved the retained stills. Production requires separate authorization. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) · [Owner approval and correction](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257167034)
+links each hold and records the interpolation data, production timing and print compositions.
+The owner approved the retained stills. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) · [Owner approval and correction](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257167034)
+
+### M6d production review
+
+Open the [48-slide production deck](http://127.0.0.1:4175/talk/) or the
+[48-page print view](http://127.0.0.1:4175/talk/?print) after building and starting
+preview. Space plays or pauses. J/K step between checkpoints, R resets and S opens notes.
+
+| Slide | Primary holds at elapsed seconds |
+| --- | --- |
+| [45 Salary problem](http://127.0.0.1:4175/talk/#/45-salary-problem) | 8 Café refusal · 25 Accountant |
+| [46 Splitting a Secret](http://127.0.0.1:4175/talk/#/46-splitting-a-secret) | 7 Alice splits · 18 All three split · 38 Private exchange · 49 Local sums · 64 Public average · 80 Regroup |
+| [47 Secret Sharing](http://127.0.0.1:4175/talk/#/47-secret-sharing) | 0 Three locks · 12 Any two |
+| [48 How Many Points Determine a Curve?](http://127.0.0.1:4175/talk/#/48-points-determine-curve) | 5 Bold cubic · 15 One point · 27 Two points · 39 Three points · 48 Four points · 59 Seven points · 68 Five remain |
+
+Slide 45 has an internal pause at 17.1 s while the envelopes are in transit.
+See the [review guide](src/talk/m6d/REVIEW.md) for the graph sequence and
+print compositions. Production awaits owner visual and motion review and
+source-level technical review. [Draft PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39)

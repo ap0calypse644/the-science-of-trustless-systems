@@ -24,12 +24,33 @@ through the 17 stills. S opens the speaker notes. [Staging authorization](https:
 | [48F](http://127.0.0.1:4175/talk/m6d/#/48-seven-points) | Three further points bring the total to seven on the same curve. |
 | [48G](http://127.0.0.1:4175/talk/m6d/#/48-five-remain) | Two previous points disappear. The five remaining points still determine the polynomial. |
 
-## Motion and print proposals
+## Production motion and print
 
-- **45** Let the private thoughts appear while Bob proposes the average. Pause on the refusal, then route three envelopes privately to the accountant. Reveal their receipt sheet and the spoken average, then Alice’s question. Print the café problem beside the intermediary.
-- **46** Split Alice’s number into three and repeat for Bob and Charlie. Use the same nine labeled cards during the six private sends, leaving the diagonal cards with their owners. Pause for a verbal prediction before displaying the local sums. Move only the local totals into the public calculation, then bring back the same cards grouped by origin. Print the exchange matrix and totals.
-- **47** Show the three keys and their matching locks on the closed chest. Move directly to the threshold comparison with the closed chest on the all-three side and the three permitted pairs on the desired-policy side. Print the closed chest and distinct keys beside the threshold comparison.
-- **48** Draw the bold curve once and keep it in every hold. Before adding the second, third or fourth marker, clear all dotted curves from the preceding hold. Draw the new dotted set only after the corresponding marker is in place. At four points keep the bold curve alone, add three markers on it, then remove the two pre-existing markers at x = −2 and x = 3. Print the fan-to-uniqueness progression and the 7→5 comparison.
+Open the [48-slide production deck](http://127.0.0.1:4175/talk/) or
+[48-page print view](http://127.0.0.1:4175/talk/?print). Space plays to the next
+pause or pauses playback. J/K step between pauses, R resets and S opens notes.
+
+| Production slide | Approved holds at elapsed seconds | Print composition |
+| --- | --- | --- |
+| [45 Salary problem](http://127.0.0.1:4175/talk/#/45-salary-problem) | 8 Café refusal · 25 Accountant | Heading-free café and intermediary |
+| [46 Splitting a Secret](http://127.0.0.1:4175/talk/#/46-splitting-a-secret) | 7 Alice splits · 18 All three split · 38 Private exchange · 49 Local sums · 64 Public average · 80 Regroup | Exchange matrix, recipient totals and average |
+| [47 Secret Sharing](http://127.0.0.1:4175/talk/#/47-secret-sharing) | 0 Three locks · 12 Any two | Closed chest and keys with the threshold comparison |
+| [48 How Many Points Determine a Curve?](http://127.0.0.1:4175/talk/#/48-points-determine-curve) | 5 Bold cubic · 15 One point · 27 Two points · 39 Three points · 48 Four points · 59 Seven points · 68 Five remain | Three fan examples, four-point uniqueness and a 7→5 comparison |
+
+Slide 45 pauses at 17.1 s while private envelopes are in transit. The receipt
+and spoken average follow delivery. Slide 46 pauses at 38 s for a verbal
+prediction after six handoffs and before any local sums appear. Slide 47 moves
+the closed chest directly into the threshold comparison.
+
+On slide 48, the bold curve draws from 0.25 to 4.6 s and stays fixed through
+68 s. The first marker starts at 6.2 s and its fan starts at 7.7 s. Each later
+fan is cleared within the first 2.55 s after its hold. The next markers start
+at 18.7, 30.7 and 42.7 s. The two remaining fans start at 20.1 and 32.1 s.
+Markers at x = −3, −1 and 1 appear in that order starting at 50, 52.55 and 55.1 s.
+Removal of x = −2 starts at 61.2 s and removal of x = 3 starts at 64 s.
+
+Production awaits owner visual and motion review and source-level technical
+review. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257319686)
 
 ## Interpolation and teaching notes
 
@@ -57,5 +78,5 @@ envelopes and local Kalam and Patrick Hand fonts are from the existing
 illustration library. The accountant worksheet, routing diagrams, chest
 and graph are original editable SVG. [Canonical checkpoint](../../../docs/m6-creative-checkpoint.md) · [Font notices](../../review/fonts/)
 
-Run `npm test -- tests/m6d-staging.spec.ts` for Firefox and Chromium checks.
+Run `npm test -- tests/m6d-staging.spec.ts tests/m6d-production.spec.ts` for Firefox and Chromium checks.
 The draft PR records the capture locations, regression results and review limits.

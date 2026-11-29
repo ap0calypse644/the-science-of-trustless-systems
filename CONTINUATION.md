@@ -1,6 +1,6 @@
 # Project continuation - 26 November 2026
 
-> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088b`. M6b production for slides 37–41 merged in PR #35 at `68b94df`, and issue #34 closed. M6c production for slides 42–44 and the speaker-preview synchronization fix merged in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37) at `16f1bb1`. Issue #36 closed. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) authorizes M6d visual staging for slides 45–48. Later batches require separate authorization.
+> **Active M6 checkpoint (29 Nov 2026)** · The [canonical Part II checkpoint](docs/m6-creative-checkpoint.md) records approved concepts for slides 33–48. M6a production was approved and merged in PR #33 at `bf7088b`. M6b production for slides 37–41 merged in PR #35 at `68b94df`, and issue #34 closed. M6c production for slides 42–44 and the speaker-preview synchronization fix merged in [PR #37](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/37) at `16f1bb1`. Issue #36 closed. [Issue #38](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/38) covers slides 45–48. The owner authorized production after approving 17 staging holds at `f1d3ac1`. [Production authorization](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39#issuecomment-7257319686) Later batches require separate authorization.
 
 
 This is the canonical restart point for a new ChatGPT or local Codex session. Read [AGENTS.md](AGENTS.md), [README.md](README.md), [ROADMAP.md](ROADMAP.md), [DESIGN.md](DESIGN.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [STORYBOARD.md](STORYBOARD.md). This file records owner-approved creative decisions and supersedes conflicting older prototype visual ideas. It is a planning checkpoint, not permission to implement everything.
@@ -28,7 +28,7 @@ Owner approves creative direction, visual results and milestones. ChatGPT is the
 
 - M6c production and the speaker-preview synchronization fix merged in PR #37 at `16f1bb1`. Issue #36 closed. The nine approved [M6c review stills](src/talk/m6c/REVIEW.md) remain at `/talk/m6c/`.
 
-- The owner approved the 17 retained M6d stills for slides 45–48 at `/talk/m6d/`. The [review guide](src/talk/m6d/REVIEW.md) includes the exact graph sequence and motion and print proposals. Production requires separate authorization.
+- The owner approved the 17 retained M6d stills for slides 45–48 at `/talk/m6d/`. The [review guide](src/talk/m6d/REVIEW.md) includes the exact graph sequence, playback timings and print compositions. Production in draft PR #39 awaits owner visual and motion review and source-level technical review.
 
 ## Visual rules (approved)
 

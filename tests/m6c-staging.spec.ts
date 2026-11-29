@@ -137,10 +137,10 @@ test('the panorama connects four eras on one landscape', async ({ page }) => {
   await expect(present.locator('.notes')).toContainText('Secure communication is only the beginning.');
 });
 
-test('the speaker preview follows staging and production and print end at slide 44', async ({ page, context, baseURL }) => {
+test('the speaker preview follows staging and prior M6c compositions remain available', async ({ page, context, baseURL }) => {
   const failures = await offline(context, baseURL!);
   await page.goto(`${route}#/43-encrypt-and-decrypt`);
-  await expect(page.locator('section.present')).toHaveAttribute('id', '43-encrypt-and-decrypt');
+  await expect(page.locator('.reveal.ready section.present')).toHaveAttribute('id', '43-encrypt-and-decrypt');
   const opened = page.waitForEvent('popup');
   await page.keyboard.press('s');
   const speaker = await opened;
@@ -148,11 +148,11 @@ test('the speaker preview follows staging and production and print end at slide 
   await speaker.close();
 
   await page.goto('/talk/#/44-caesar-to-cyberspace');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(44);
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(48);
   await expect(page.locator('section.present')).toHaveAttribute('id', '44-caesar-to-cyberspace');
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(44);
-  await expect(page.locator('.print-deck .slides > section').last()).toHaveAttribute('id', '44-caesar-to-cyberspace');
+  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(48);
+  await expect(page.locator('.print-deck [id="44-caesar-to-cyberspace"] .m6c-sheet')).toHaveCount(1);
   await expect(page.locator('.m6c-sheet')).toHaveCount(3);
   expect(failures).toEqual([]);
 });

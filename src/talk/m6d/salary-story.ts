@@ -9,6 +9,11 @@ const notes = `Disclose aloud that the salaries, the café story and the average
 Ask what the accountant has learned, then ask who else could derive a salary from the average. Someone who already knows the other two salaries can calculate the third. Even a correct aggregate can reveal information. Leave Alice’s question open.`;
 
 const seats = [313, 800, 1287] as const;
+export const privateRoutes = [
+  'M402 303C424 397 559 463 690 500m-10-12 10 12-16 2',
+  'M889 303C920 421 843 475 767 500m10-12-10 12 16 2',
+  'M1376 303C1453 424 1380 447 854 500m12-11-12 11 16 5',
+] as const;
 
 function thought(x: number, name: typeof participants[number]): string {
   return `<g data-thought="${name}" transform="translate(${x} 324)">
@@ -40,11 +45,6 @@ function cafe(): string {
 }
 
 function accountant(): string {
-  const routes = [
-    'M402 303C424 397 559 463 690 500m-10-12 10 12-16 2',
-    'M889 303C920 421 843 475 767 500m10-12-10 12 16 2',
-    'M1376 303C1453 424 1380 447 854 500m12-11-12 11 16 5',
-  ];
   return `${participants.map((name, i) => {
     const x = seats[i];
     return `<g data-private-sender="${name}">
@@ -52,7 +52,7 @@ function accountant(): string {
         { x, y: 243, scale: .73, pose: 'point' })}
       ${text(x, 403, name, 'name')}
       ${envelope(x + 82, 274, .38, -7)}
-      <path class="private-line" d="${routes[i]}"/>
+      <path class="private-line" d="${privateRoutes[i]}"/>
     </g>`;
   }).join('')}
     ${text(586, 375, 'Private handoffs', 'detail-label')}

@@ -219,7 +219,7 @@ test('Enigma steps before the signal, takes the inverse route, and lights the or
   }
 });
 
-test('production controls, note receivers, offline assets and 44-sheet print work', async ({ page, context, baseURL }) => {
+test('production controls, note receivers, offline assets and 48-sheet print work', async ({ page, context, baseURL }) => {
   const origin = new URL(baseURL!).origin;
   const failures: string[] = [];
   await context.route('**/*', (route) => {
@@ -268,7 +268,7 @@ test('production controls, note receivers, offline assets and 44-sheet print wor
   await page.setViewportSize({ width: 1536, height: 864 });
   await page.goto('/talk/?print');
   await page.emulateMedia({ media: 'print' });
-  await expect(page.locator('.print-deck section')).toHaveCount(44);
+  await expect(page.locator('.print-deck section')).toHaveCount(48);
   const evidence = ['26! = 403,291', 'Google Books English', 'ZIT → T_E → THE', 'Toy rotating mechanism', 'AAF'];
   for (const [i, { id }] of slides.entries()) {
     const section = page.locator(`[id="${id}"]`);

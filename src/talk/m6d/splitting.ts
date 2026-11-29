@@ -9,11 +9,11 @@ This is a toy illustration of the goal of secure multiparty computation. Name th
 
 Regroup by origin to explain why the total stays the same. Changing the order and grouping of the same nine addends leaves the sum unchanged. Source for private channels and adversary assumptions: Ben-Or, Goldwasser and Wigderson, STOC 1988. https://doi.org/10.1145/62212.62213`;
 
-const caveat = text(800, 858, 'Toy positive-number splitting illustrates the idea. It gives no privacy guarantee.', 'toy-caveat');
-const inboxes = [358, 800, 1242] as const;
-const matrixColumns = [662, 985, 1308] as const;
+export const caveat = text(800, 858, 'Toy positive-number splitting illustrates the idea. It gives no privacy guarantee.', 'toy-caveat');
+export const inboxes = [358, 800, 1242] as const;
+export const matrixColumns = [662, 985, 1308] as const;
 
-function card(x: number, y: number, origin: Participant, recipient: Participant): string {
+export function card(x: number, y: number, origin: Participant, recipient: Participant): string {
   return `<g data-share-origin="${origin}" data-share-recipient="${recipient}" data-share-amount="${shares[origin][recipient]}"
       class="origin-${origin.toLowerCase()}" transform="translate(${x} ${y})">
     <path class="share-card" d="M-96-34 Q1-38 96-34 L96 34 Q2 36-96 34Z"/>
