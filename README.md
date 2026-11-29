@@ -501,3 +501,11 @@ preview. Space plays or pauses. J/K step between checkpoints, R resets and S ope
 Slide 45 has an internal pause at 17.1 s while the envelopes are in transit.
 See the [review guide](src/talk/m6d/REVIEW.md) for the graph sequence and
 print compositions. Production passed owner visual and motion review and independent source-level technical review. [Merged PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39)
+
+### M6e visual staging review
+
+Run `npm run build` and `npm run preview -- --port 4175 --strictPort`. Open the
+[26 M6e stills](http://127.0.0.1:4175/talk/m6e/) in desktop Firefox. Use Left and
+Right to move through the holds and S for speaker notes. The
+[review guide](src/talk/m6e/REVIEW.md) links each hold and records the motion
+and print proposals. [Issue #41](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/41)
