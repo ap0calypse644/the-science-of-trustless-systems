@@ -1,6 +1,6 @@
 # Architecture
 
-> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [Issue #43](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/43) authorizes visual staging for slides 54–57 for owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
+> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [The owner’s approval in draft PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7262756292) locks the ten M6f holds and authorizes production for slides 54–57. The production changes are in draft PR #44 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
 
 M0.2 establishes the Reveal.js shell, local build, and shared Firefox and Chromium smoke tests. The scene and playback behavior below records approved requirements for later milestones. Module boundaries and implementation details remain proposals. Desktop Firefox is the primary presentation and development browser. Playwright's bundled Firefox build is the primary automated target. Chromium is the secondary compatibility target. Desktop Firefox on the presentation machine requires its own manual checks.
 
@@ -327,6 +327,6 @@ The five print compositions use editable SVG. Slides 50 and 53 draw the
 encrypted input and return arrows and show key custody and decryption in
 Alice’s lane. Production merged in PR #42 at `93d31f7`. [Review guide](src/talk/m6e/REVIEW.md)
 
-## M6f visual staging
+## M6f production review
 
-The isolated `/talk/m6f/` review entry has ten static compositions with speaker notes. Slide 56 uses SVG text and editable radical and fraction paths. The production and print registries contain the 53 approved entries. [Review guide](src/talk/m6f/REVIEW.md)
+The isolated `/talk/m6f/` review entry has ten static compositions with speaker notes. Slide 56 uses SVG text and editable radical and fraction paths. On the review branch, the production and print registries add four entries to the 53 merged entries. Slides 54 and 55 use the shared absolute-time scene lifecycle and reuse their staged SVG at each checkpoint. Slides 56 and 57 reuse the static markup for playback and print. The age scenario prints its final dilemma. The duel prints the challenge, worked substitution and sealed method together. [Review guide](src/talk/m6f/REVIEW.md)

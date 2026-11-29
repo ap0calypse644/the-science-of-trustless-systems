@@ -1,6 +1,6 @@
 # Repository agent instructions
 
-> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [Issue #43](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/43) authorizes visual staging for slides 54–57 for owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
+> **Active checkpoint (30 Nov 2026)** - The 53 production slides and print pages are approved and merged through [M6e PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [The owner’s approval in draft PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7262756292) locks the ten M6f holds and authorizes production for slides 54–57. The production changes are in draft PR #44 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts. Later production scopes require separate authorization.
 
 
 ## Scope and review gates

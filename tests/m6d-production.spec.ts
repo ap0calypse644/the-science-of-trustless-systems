@@ -248,7 +248,7 @@ test('production controls, notes, and all print compositions work offline', asyn
   await speaker.close();
 
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(53);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
   const salary = page.locator(`[id="${ids[0]}"]`);
   await expect(salary.locator('h1')).toHaveCount(0);
   await expect(salary.locator('[data-print-accountant] [data-private-input]')).toHaveCount(3);

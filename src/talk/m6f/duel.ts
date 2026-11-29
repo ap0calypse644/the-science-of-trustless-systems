@@ -13,9 +13,9 @@ export const examples = [
   { coefficient: 7, result: 160, root: 5 },
 ] as const;
 
-const problem = (example: typeof examples[number]): string => `x³ + ${example.coefficient}x = ${example.result}`;
+export const problem = (example: typeof examples[number]): string => `x³ + ${example.coefficient}x = ${example.result}`;
 const first = examples[0];
-const substitution = `${first.root}³ + ${first.coefficient}(${first.root}) = ${first.result}`;
+export const substitution = `${first.root}³ + ${first.coefficient}(${first.root}) = ${first.result}`;
 const illustrative = text(800, 208, 'Illustrative modern equations · written for this lecture', 'small gold-text');
 
 function problemStack(): string {

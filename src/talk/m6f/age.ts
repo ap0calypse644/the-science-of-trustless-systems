@@ -38,7 +38,7 @@ function credential(x: number, y: number, scale: number, masked = false): string
   </g>`;
 }
 
-function cast(left: number, right: number, y: number, scale: number): string {
+export function cast(left: number, right: number, y: number, scale: number): string {
   return `${floor(left - 118, right + 118, y + 177 * scale)}
     ${character('alice', { x: left, y, scale, pose: 'point' })}
     ${character('charlie', { x: right, y, scale, facing: 'left', pose: 'point' })}

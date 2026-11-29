@@ -290,7 +290,7 @@ test('keyboard timing, speed, notes and both print flows work with external requ
   await speaker.close();
 
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(53);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(57);
   await expect(page.locator('.m6e-sheet')).toHaveCount(5);
   for (const i of [1, 4]) {
     const print = page.locator(`section[id="${ids[i]}"]`);

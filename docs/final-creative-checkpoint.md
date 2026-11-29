@@ -1,6 +1,6 @@
 # Final creative checkpoint - 30 November 2026
 
-> **Implementation status (30 Nov 2026)** - Slides 1–53 and their print pages are approved and merged through [PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. Issue #43 authorizes M6f visual staging only. The locked briefs below record the original concept checkpoint.
+> **Implementation status (30 Nov 2026)** - Slides 1–53 and their print pages are approved and merged through [PR #42](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/42) at `93d31f7`. [The owner’s approval in draft PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7262756292) locks the ten M6f holds and authorizes production for slides 54–57. Production awaits independent and owner review. The locked briefs below record the original concept checkpoint.
 
 Owner approved all 63 lecture concepts. Slides 1-48 remain locked, implemented and merged at baseline 8a905ad604e95a09770ea2b87158b1c25a3cb906. Read [the earlier M6 checkpoint](m6-creative-checkpoint.md) for 33-48 and CONTINUATION.md for Part I. MPC ends at 48; deleted field-theory slide is not deferred. New slides 49-63 are concept-approved ONLY. No visual staging or production motion has been implemented. The owner requested this documentation checkpoint and a fresh chat before production.
 

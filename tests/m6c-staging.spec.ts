@@ -148,10 +148,10 @@ test('the speaker preview follows staging and prior M6c compositions remain avai
   await speaker.close();
 
   await page.goto('/talk/#/44-caesar-to-cyberspace');
-  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(53);
+  await expect(page.locator('.reveal.ready .slides > section')).toHaveCount(57);
   await expect(page.locator('section.present')).toHaveAttribute('id', '44-caesar-to-cyberspace');
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(53);
+  await expect(page.locator('.print-deck .slides > section > .talk-sheet')).toHaveCount(57);
   await expect(page.locator('.print-deck [id="44-caesar-to-cyberspace"] .m6c-sheet')).toHaveCount(1);
   await expect(page.locator('.m6c-sheet')).toHaveCount(3);
   expect(failures).toEqual([]);

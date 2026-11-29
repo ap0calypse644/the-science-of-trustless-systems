@@ -1,16 +1,17 @@
-# M6f visual staging · slides 54–57
+# M6f production review · slides 54–57
 
 Run `npm run build` and `npm run preview -- --port 4175 --strictPort`. Open
 the [staging deck](http://127.0.0.1:4175/talk/m6f/) in desktop Firefox. Left
 and Right move between holds. S opens notes. [Issue #43](https://github.com/ap0calypse644/the-science-of-trustless-systems/issues/43)
 
-The ten stills follow the proposed 3 + 5 + 1 + 1 grouping. Slide 55 gives the
+The owner locked ten holds across slides 54–57 at `37d627f`.
+Production in draft PR #44 awaits independent and owner review. Slide 55 gives the
 first substitution its own hold before the remaining examples and the tally.
 Slide 56 uses one static, fully expanded expression for a root. Its branch
 pairing and exceptional cases are in the speaker notes. The original approved
 concept images were unavailable in the checkout and task inputs. The stills
 follow the locked written brief.
-[Final creative checkpoint](../../../docs/final-creative-checkpoint.md)
+[Owner approval](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44#issuecomment-7262756292) · [Final creative checkpoint](../../../docs/final-creative-checkpoint.md)
 
 | Hold | Visual beat |
 | --- | --- |
@@ -25,14 +26,20 @@ follow the locked written brief.
 | [56](http://127.0.0.1:4175/talk/m6f/#/56-expanded-cubic-formula) | The expanded formula takes up the canvas above the two small figures. |
 | [57](http://127.0.0.1:4175/talk/m6f/#/57-six-claims) | Six illustrated claims pair with their privacy goals. |
 
-## Proposed motion and print
+## Production playback and print
 
-| Slide | Later motion proposal | Print proposal |
+On slides 54 and 55, Space plays to the next checkpoint, J/K step back and
+forward, R resets and S opens speaker notes. Each animated slide opens and
+revisits paused at 0. Each finishing hold stays on screen until the presenter
+advances. Slides 56 and 57 appear complete on entry. The print deck contains
+57 pages. [Print view](http://127.0.0.1:4175/talk/?print)
+
+| Production slide | Checkpoints in seconds | Print composition |
 | --- | --- | --- |
-| 54 | Pause after the request. Bring the full card forward, then fade its values and portrait as the age predicate takes focus. Leave the question open. | Final age dilemma with the muted ID silhouette and predicate. |
-| 55 | Present the challenge, then stage the desk struggle, lightbulb, quill and locking beats. Hold the first verified substitution, accelerate the later answers and tally, and settle on the two figures with the method sealed. | Fior’s challenge beside the first verified classroom example and the locked method. |
-| 56 | Use the static composition, with any brief reveal subject to later approval. | The fully expanded formula and the two small figures. |
-| 57 | Use the static six-case composition. | Same six claims and privacy captions. |
+| [54](http://127.0.0.1:4175/talk/#/54-prove-it-without-showing-it) | 0 service opening, 6 request for ID, 16 five disclosed fields, 29 age predicate and question. | Final dilemma with the muted ID silhouette. |
+| [55](http://127.0.0.1:4175/talk/#/55-mathematical-duel) | 0 contest opening, 7 challenge stack, 24 method sealed at the desk, 32 first checked substitution, 42 four examples and reported tally, 52 locked method and closing lines. | Challenge beside the checked classroom example and the sealed method. |
+| [56](http://127.0.0.1:4175/talk/#/56-cubic-formula) | Static. | Same expanded formula and two small figures. |
+| [57](http://127.0.0.1:4175/talk/#/57-what-can-you-prove) | Static. | Same six claims, privacy captions and closing line. |
 
 ## Technical and historical notes
 
@@ -73,7 +80,8 @@ SVG. Kalam and Patrick Hand use the existing bundled font files. The math
 uses local serif fallback glyphs and authored radical and fraction paths.
 [Font notices](../../review/fonts/)
 
-Run `npm test -- tests/m6f-staging.spec.ts` for the focused checks. Native
-Firefox captures and verification logs are under
-`test-results/visual-review/m6f-staging/`. Physical projector rehearsal
-remains a separate review step.
+Run `npm test` for the full Firefox and Chromium regression. Use
+`npm test -- tests/m6f-staging.spec.ts tests/m6f-production.spec.ts` for
+focused checks. Installed Firefox captures, print proof and verification
+logs are under `test-results/visual-review/m6f-production/`. Physical
+projector and dual-display rehearsal remain separate review steps.
