@@ -1,6 +1,6 @@
 # The Science of Trustless Systems
 
-> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Owner authorization in draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) locks the 25 M6g holds and authorizes production for slides 58–61. Production is in draft PR #46 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
+> **Active checkpoint (30 Nov 2026)** - The 61 production slides and print pages are approved and merged through [M6g PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46) at `30634affb58f091eb434c6ffa9c0d00ee5c641ae`. Issue #45 is closed. The owner approved all seven M7 holds at `5d2c418` and [authorized production](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/48#issuecomment-7264255232) for slides 62–63. Production and print are in [draft PR #48](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/48) for independent source review and owner approval. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
 
 
 A browser-based college guest lecture on how distributed systems reach agreement and how cryptography changes what participants need to reveal. The deck supports a live speaker with hand-drawn diagrams, short comics, and presenter-paced demonstrations.
@@ -11,7 +11,7 @@ A browser-based college guest lecture on how distributed systems reach agreement
 | II — The Problem of Privacy | 45 min | Privacy properties, cryptographic history, MPC, homomorphic encryption, and zero-knowledge proofs |
 | III — Ask Me Anything | 30 min | Audience questions, closing, and references |
 
-Main contains 57 approved production slides through M6f. All 63 lecture concepts are approved. Slides 58–61 are in production review in draft PR #46. Slides 62–63 retain their separate review gate. Timing remains flexible.
+Main contains 61 approved production slides through M6g. The M7 production and print deck in draft PR #48 adds slides 62 and 63 and awaits independent and owner review. Slide 63 ends the numbered deck. Timing remains flexible.
 
 ## Presentation policy
 
@@ -19,7 +19,7 @@ Owner decision (25 Nov 2026): the lecture uses static or presenter-paced scripte
 
 ## Development status
 
-M0 is approved. The owner approved D — Expressive Minimalism on pure white. M1 merged in PR #3. The M2 illustration library merged in PR #5. The M3 playback engine and diagnostic deck merged in PR #7 after owner review. The owner approved M4a and PR #9 is merged. M4b is owner-approved and merged in PR #11, completing M4. The owner approved M5a and PR #13 is merged. The owner approved M5b and PR #15 is merged. The owner approved M5c staging and production, and PR #17 is merged. M5d staging and production approved and merged in PR #21. Main contains production slides 1–57. M5e production approved and merged in PR #23; M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production was approved and merged in PR #33. M6b production merged in PR #35. M6c production merged in PR #37. M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed. The other treatments remain archived for comparison. The project preserves the three-slide engineering diagnostic deck. The framework uses Reveal.js, TypeScript, Vite, Playwright, and npm. M2 uses deterministic authored SVG paths. M3 uses a local GSAP clock for presenter-paced diagnostics.
+M0 is approved. The owner approved D — Expressive Minimalism on pure white. M1 merged in PR #3. The M2 illustration library merged in PR #5. The M3 playback engine and diagnostic deck merged in PR #7 after owner review. The owner approved M4a and PR #9 is merged. M4b is owner-approved and merged in PR #11, completing M4. The owner approved M5a and PR #13 is merged. The owner approved M5b and PR #15 is merged. The owner approved M5c staging and production, and PR #17 is merged. M5d staging and production approved and merged in PR #21. Main contains production slides 1–61. M5e production approved and merged in PR #23; M5f production (22–26) is owner-approved and merged in PR #25; #24 closed. All 32 Part I slide concepts and production implementations are owner-approved and merged. M5g merged in PR #27 at `899e3529f4b80b33bbc0d4bceb5d6e258311079d`; #26 closed. M5h merged in PR #29 at `9508df8788c8ced442b634b633d53d2de8606e90`; #28 closed. M5i integrated Part I review owner-approved and merged in PR #31 at `2e1d13fff3bb0dfa852a2860a8aaad525f117262`; #30 closed. Part I checkpoint complete. M6a production was approved and merged in PR #33. M6b production merged in PR #35. M6c production merged in PR #37. M6d production approved and merged in [PR #39](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/39) at `dc11b28b2a6ee2eec218ee5b48813bb5a430898b`; issue #38 closed. The other treatments remain archived for comparison. The project preserves the three-slide engineering diagnostic deck. The framework uses Reveal.js, TypeScript, Vite, Playwright, and npm. M2 uses deterministic authored SVG paths. M3 uses a local GSAP clock for presenter-paced diagnostics.
 
 The target is a 16:9 deck with responsive scaling, classroom-projector readability, independent slide and animation controls, and offline operation using bundled assets. A static PDF fallback is an M8 deliverable.
 
@@ -547,7 +547,17 @@ audit, production checkpoint timings and print compositions.
 ### M6g production review
 
 Open [slide 58 in the production deck](http://127.0.0.1:4175/talk/#/58-different-problems-same-problem)
-or the [61-page print view](http://127.0.0.1:4175/talk/?print). Space plays to
+or the [print view](http://127.0.0.1:4175/talk/?print). Space plays to
 the next pause, J/K step between checkpoints, R resets, and S opens notes.
 The [M6g review guide](src/talk/m6g/REVIEW.md) links slides 58–61 and records
-the five sealed-board sequences. [Draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46)
+the five sealed-board sequences. [Merged PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46)
+
+### M7 production review
+
+Open [Confidential Transfers](http://127.0.0.1:4175/talk/#/62-confidential-transfers),
+the [static closing](http://127.0.0.1:4175/talk/#/63-closing), the
+[63-page print view](http://127.0.0.1:4175/talk/?print), or the
+[seven approved stills](http://127.0.0.1:4175/talk/m7/). Space plays to the next
+pause on slide 62, J/K step checkpoints, R resets, and S opens notes. The
+[M7 review guide](src/talk/m7/REVIEW.md) lists the checkpoint times and the
+two print compositions.

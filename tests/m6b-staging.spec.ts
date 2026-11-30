@@ -211,9 +211,9 @@ test('speaker notes and the 61-slide production, print, diagnostics and earlier 
   await speaker.close();
   await page.goto('/talk/#/36-caesar-cipher');
   await expect(current).toHaveAttribute('id', '36-caesar-cipher');
-  await expect(page.locator('.slides > section')).toHaveCount(61);
+  await expect(page.locator('.slides > section')).toHaveCount(63);
   await page.goto('/talk/?print');
-  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(61);
+  await expect(page.locator('.print-deck .talk-sheet')).toHaveCount(63);
   for (const path of ['/', '/review/', '/library/', '/engine/']) {
     const response = await page.goto(path);
     expect(response?.ok(), path).toBe(true);

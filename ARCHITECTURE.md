@@ -1,6 +1,6 @@
 # Architecture
 
-> **Active checkpoint (30 Nov 2026)** - The 57 production slides and print pages are approved and merged through [M6f PR #44](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/44) at `2a338e7db7c082ef229eaa98ccf81bfd94019285`. Issue #43 is closed. [Owner authorization in draft PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263622429) locks the 25 M6g holds and authorizes production for slides 58–61. Production is in draft PR #46 for independent and owner review. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
+> **Active checkpoint (30 Nov 2026)** - The 61 production slides and print pages are approved and merged through [M6g PR #46](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46) at `30634affb58f091eb434c6ffa9c0d00ee5c641ae`. Issue #45 is closed. The owner approved all seven M7 holds at `5d2c418` and [authorized production](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/48#issuecomment-7264255232) for slides 62–63. Production and print are in [draft PR #48](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/48) for independent source review and owner approval. The [final creative checkpoint](docs/final-creative-checkpoint.md) governs the locked concepts.
 
 M0.2 establishes the Reveal.js shell, local build, and shared Firefox and Chromium smoke tests. The scene and playback behavior below records approved requirements for later milestones. Module boundaries and implementation details remain proposals. Desktop Firefox is the primary presentation and development browser. Playwright's bundled Firefox build is the primary automated target. Chromium is the secondary compatibility target. Desktop Firefox on the presentation machine requires its own manual checks.
 
@@ -347,4 +347,14 @@ request against the same board, then replaces it with a composition with
 openings drawn from that round’s authored fixture. A direct seek selects its
 phase from elapsed time. The 61-entry print registry uses a dedicated
 commitment/challenge layout for slide 60 and approved artwork for the other
-three M6g pages. Production awaits independent and owner review.
+three M6g pages. Production merged through PR #46 at `30634af`.
+
+## M7 production and staging archive
+
+Slide 62 reuses the six approved SVG compositions in a presenter-paced scene.
+Its motion is derived from absolute elapsed time. The proposal stays provisional
+through proof verification, and audit approval precedes the three holder
+contributions and the selected record output. Slide 63 uses the exact closing
+composition on entry and in print. The production and print registries each
+contain 63 entries in draft PR #48. The separate /talk/m7/ route still loads
+the same seven static holds. [Review guide](src/talk/m7/REVIEW.md)

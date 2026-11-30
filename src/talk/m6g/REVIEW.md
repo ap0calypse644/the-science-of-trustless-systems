@@ -6,7 +6,7 @@ and Right to step through holds and S to open speaker notes. The route contains
 25 approved editable static holds. Each depicted challenge response on
 slide 60 has its own hold so the opened cells and the round boundary are visible.
 The owner removed the fourth hold on slide 61 and chose the return to the six
-applications as the ending. Production awaits independent and owner review. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
+applications as the ending. Production merged in PR #46 at `30634af`. [Owner visual review](https://github.com/ap0calypse644/the-science-of-trustless-systems/pull/46#issuecomment-7263540386)
 
 Issue #45 and the checkout supplied the written briefs without M6g concept
 images. The staging uses the approved M2 characters, the exact six slide 57
